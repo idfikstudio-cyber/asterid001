@@ -126,17 +126,17 @@ def frame(t):
         gy = 640
         soil(d, gy, [(160, SOIL_TOP, "tanah atas"), (300, SOIL_SOFT, "tanah lembut"), (240, SOIL_HARD, "tanah keras")])
         R(d, (120, gy - 60, 960, gy), fill=CONC_D, outline=INK, width=3 * S)   # tapak / pile cap
-        xs = [260, 420, 580, 740]
+        xs = [340, 490, 640, 790]
         tgt = 640 + 160 + 300 + 70 - gy
         for k, x in enumerate(xs):
             p = seg(t, 0.2 + 0.25 * k, 0.9 + 0.25 * k)
             piles(d, [x], gy, tgt * p, 1.0, w=46)
             if 0 < p < 1:   # hentakan kecil
                 d.line(((x - 40) * S, (gy - 8) * S, (x + 40) * S, (gy - 8) * S), fill=GREEN + (200,), width=6 * S)
-        arrow_v(d, 900, gy + 10, gy + tgt, seg(t, 1.7, 2.0))
-        label(d, 900, gy + tgt / 2 + 40, "DALAM", seg(t, 1.8, 2.1), 30)
-        arrow_h(d, 237, 283, gy + tgt + 60, seg(t, 2.0, 2.3))
-        label(d, 260, gy + tgt + 130, "KETEBALAN", seg(t, 2.1, 2.4), 30)
+        arrow_v(d, 960, gy + 10, gy + tgt, seg(t, 1.7, 2.0))
+        label(d, 960, gy + tgt / 2 + 40, "DALAM", seg(t, 1.8, 2.1), 30)
+        arrow_h(d, 317, 363, gy + tgt + 55, seg(t, 2.0, 2.3))
+        label(d, 560, gy + tgt + 55, "KETEBALAN", seg(t, 2.1, 2.4), 30)
         title(d, "BERAPA PILING?", seg(t, 0.0, 0.3))
     elif KIND == "groundbeam":
         gy = 820
@@ -158,8 +158,7 @@ def frame(t):
         if p_c > 0:
             R(d, (130, gy - 90, 130 + 820 * p_c, gy + 20), fill=CONC + (235,), outline=INK, width=3 * S)
         arrow_v(d, 1000, gy - 90, gy + 20, seg(t, 1.7, 2.0))
-        label(d, 540, gy - 190, "GROUND BEAM", seg(t, 1.5, 1.8), 44)
-        label(d, 540, gy + 560, "berapa tebal?", seg(t, 1.9, 2.2), 36, box=False)
+        label(d, 540, gy - 190, "BERAPA TEBAL?", seg(t, 1.8, 2.1), 44)
         title(d, "GROUND BEAM", seg(t, 0.0, 0.3))
     elif KIND == "extend":       # rumah landed + blok extend masuk dari kanan
         gy = 1080
@@ -248,7 +247,9 @@ def frame(t):
         R(d, (0, gy + 330, W, gy + 520), fill=SOIL_HARD)
         d.text((40 * S, (gy + 345) * S), "tanah keras", font=F("SemiBold", 30), fill=(255, 255, 255, 230))
         if not ok:
-            d.text((600 * S, (gy + 140) * S), "bekas tanah\nsungai / mendap", font=F("SemiBold", 30), fill=(255, 255, 255, 235))
+            label(d, 820, gy + 165, "TANAH APA YE?", seg(t, 0.2, 0.5), 30)
+            d.text((820 * S, (gy + 215) * S), "bekas tanah sungai?\ntanah mendap?", font=F("SemiBold", 30),
+                   fill=(255, 255, 255, int(235 * seg(t, 0.6, 0.9))), anchor="ma", align="center")
         # rumah asal atas piling
         piles(d, [150, 450], gy + 10, 330, 1.0, w=34)
         R(d, (110, gy - 10, 560, gy + 30), fill=CONC_D, outline=INK, width=3 * S)
