@@ -1,0 +1,607 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapOut,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H00454930,&H00000000,0,0,0,0,100,100,1,0,1,17,0,2,60,200,500,1
+Style: CapIn,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H00151515,&H00000000,0,0,0,0,100,100,1,0,1,6,0,2,60,200,500,1
+Style: CapKey,Montserrat Black,120,&H00FFFFFF,&H00FFFFFF,&H00454930,&H00000000,0,0,0,0,100,100,1,0,3,16,0,2,60,200,500,1
+Style: Label,Montserrat SemiBold,46,&H00FFFFFF,&H00FFFFFF,&H00454930,&H00000000,0,0,0,0,100,100,0.5,0,3,12,0,7,70,200,250,1
+Style: Point,Montserrat ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00454930,&H00000000,0,0,0,0,100,100,1,0,3,18,0,7,70,200,230,1
+Style: Num,Montserrat Black,150,&H00454930,&H00FFFFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,1,0,1,14,0,5,60,200,0,1
+Style: Hook,Montserrat Black,150,&H00454930,&H00FFFFFF,&H00FFFFFF,&H80000000,0,0,0,0,100,100,0,0,1,18,6,7,70,190,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.00,0:00:01.10,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 2,0:00:01.00,0:00:01.10,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 1,0:00:01.10,0:00:01.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 2,0:00:01.10,0:00:01.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 1,0:00:01.60,0:00:02.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs99}PUN SEBENARNYA
+Dialogue: 2,0:00:01.60,0:00:02.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs99}PUN SEBENARNYA
+Dialogue: 2,0:00:02.32,0:00:02.74,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH SALAH
+Dialogue: 1,0:00:02.74,0:00:03.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs98}DAH SEBENARNYA
+Dialogue: 2,0:00:02.74,0:00:03.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs98}DAH SEBENARNYA
+Dialogue: 1,0:00:03.56,0:00:03.92,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RAMAI
+Dialogue: 2,0:00:03.56,0:00:03.92,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RAMAI
+Dialogue: 1,0:00:03.92,0:00:04.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ORANG
+Dialogue: 2,0:00:03.92,0:00:04.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ORANG
+Dialogue: 1,0:00:04.00,0:00:04.28,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAPAT
+Dialogue: 2,0:00:04.00,0:00:04.28,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAPAT
+Dialogue: 1,0:00:04.28,0:00:04.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:00:04.28,0:00:04.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:00:04.48,0:00:04.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LANDED
+Dialogue: 2,0:00:04.48,0:00:04.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LANDED
+Dialogue: 1,0:00:04.94,0:00:05.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:00:04.94,0:00:05.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:00:05.22,0:00:05.86,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU DIA DECIDE
+Dialogue: 2,0:00:05.22,0:00:05.86,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU DIA DECIDE
+Dialogue: 1,0:00:05.86,0:00:06.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 2,0:00:05.86,0:00:06.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 1,0:00:06.06,0:00:06.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}EXTEND
+Dialogue: 2,0:00:06.06,0:00:06.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}EXTEND
+Dialogue: 1,0:00:06.36,0:00:06.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:00:06.36,0:00:06.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:00:06.92,0:00:07.20,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAK SAMPAI
+Dialogue: 2,0:00:06.92,0:00:07.20,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAK SAMPAI
+Dialogue: 1,0:00:07.20,0:00:07.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEBERAPA
+Dialogue: 2,0:00:07.20,0:00:07.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEBERAPA
+Dialogue: 1,0:00:07.42,0:00:07.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BULAN
+Dialogue: 2,0:00:07.42,0:00:07.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BULAN
+Dialogue: 1,0:00:07.78,0:00:08.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:00:07.78,0:00:08.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:00:08.06,0:00:08.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU JADI
+Dialogue: 2,0:00:08.06,0:00:08.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU JADI
+Dialogue: 2,0:00:08.38,0:00:08.60,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:00:08.60,0:00:09.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BAHAGIAN
+Dialogue: 2,0:00:08.60,0:00:09.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BAHAGIAN
+Dialogue: 1,0:00:09.18,0:00:09.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 2,0:00:09.18,0:00:09.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 1,0:00:09.34,0:00:09.62,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}EXTEND
+Dialogue: 2,0:00:09.34,0:00:09.62,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}EXTEND
+Dialogue: 1,0:00:09.62,0:00:09.94,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 2,0:00:09.62,0:00:09.94,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 1,0:00:10.08,0:00:10.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 2,0:00:10.08,0:00:10.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 1,0:00:10.22,0:00:10.68,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 2,0:00:10.22,0:00:10.68,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 1,0:00:10.68,0:00:11.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs99}PUN SEBENARNYA
+Dialogue: 2,0:00:10.68,0:00:11.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs99}PUN SEBENARNYA
+Dialogue: 2,0:00:11.42,0:00:11.86,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH SALAH
+Dialogue: 1,0:00:11.86,0:00:12.46,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs98}DAH SEBENARNYA
+Dialogue: 2,0:00:11.86,0:00:12.46,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs98}DAH SEBENARNYA
+Dialogue: 1,0:00:12.72,0:00:13.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BIASANYA
+Dialogue: 2,0:00:12.72,0:00:13.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BIASANYA
+Dialogue: 1,0:00:13.06,0:00:13.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ORANG
+Dialogue: 2,0:00:13.06,0:00:13.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ORANG
+Dialogue: 1,0:00:13.22,0:00:13.44,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:00:13.22,0:00:13.44,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 1,0:00:13.44,0:00:13.72,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:00:13.44,0:00:13.72,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 1,0:00:13.72,0:00:14.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:00:13.72,0:00:14.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:00:14.12,0:00:14.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 2,0:00:14.12,0:00:14.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 1,0:00:14.56,0:00:14.72,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}THEN
+Dialogue: 2,0:00:14.56,0:00:14.72,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}THEN
+Dialogue: 1,0:00:14.72,0:00:15.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BINCANG
+Dialogue: 2,0:00:14.72,0:00:15.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BINCANG
+Dialogue: 1,0:00:15.22,0:00:15.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK ITU
+Dialogue: 2,0:00:15.22,0:00:15.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK ITU
+Dialogue: 1,0:00:15.78,0:00:16.16,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK INI
+Dialogue: 2,0:00:15.78,0:00:16.16,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK INI
+Dialogue: 1,0:00:16.28,0:00:16.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 2,0:00:16.28,0:00:16.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 1,0:00:16.76,0:00:17.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANA
+Dialogue: 2,0:00:16.76,0:00:17.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANA
+Dialogue: 1,0:00:17.12,0:00:17.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 2,0:00:17.12,0:00:17.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 1,0:00:17.48,0:00:17.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SINI
+Dialogue: 2,0:00:17.48,0:00:17.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SINI
+Dialogue: 1,0:00:17.86,0:00:18.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAMBAH
+Dialogue: 2,0:00:17.86,0:00:18.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAMBAH
+Dialogue: 1,0:00:18.32,0:00:18.58,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KIRI
+Dialogue: 2,0:00:18.32,0:00:18.58,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KIRI
+Dialogue: 1,0:00:18.64,0:00:19.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAMBAH
+Dialogue: 2,0:00:18.64,0:00:19.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAMBAH
+Dialogue: 1,0:00:19.06,0:00:19.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KANAN
+Dialogue: 2,0:00:19.06,0:00:19.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KANAN
+Dialogue: 1,0:00:19.46,0:00:19.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AWAL
+Dialogue: 2,0:00:19.46,0:00:19.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AWAL
+Dialogue: 1,0:00:19.76,0:00:20.14,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU NAMPAK
+Dialogue: 2,0:00:19.76,0:00:20.14,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU NAMPAK
+Dialogue: 1,0:00:20.14,0:00:20.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OKEY
+Dialogue: 2,0:00:20.14,0:00:20.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OKEY
+Dialogue: 1,0:00:20.42,0:00:20.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:00:20.42,0:00:20.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 1,0:00:20.64,0:00:20.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 2,0:00:20.64,0:00:20.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 1,0:00:20.90,0:00:21.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:00:20.90,0:00:21.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:00:21.22,0:00:22.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs115}DAH BEBERAPA
+Dialogue: 2,0:00:21.22,0:00:22.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs115}DAH BEBERAPA
+Dialogue: 1,0:00:22.00,0:00:22.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BULAN
+Dialogue: 2,0:00:22.00,0:00:22.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BULAN
+Dialogue: 1,0:00:23.62,0:00:23.82,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PUN
+Dialogue: 2,0:00:23.62,0:00:23.82,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PUN
+Dialogue: 1,0:00:23.90,0:00:24.44,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 2,0:00:23.90,0:00:24.44,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 1,0:00:24.44,0:00:24.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 2,0:00:24.44,0:00:24.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 1,0:00:24.60,0:00:25.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAMPAK
+Dialogue: 2,0:00:24.60,0:00:25.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAMPAK
+Dialogue: 2,0:00:25.00,0:00:25.24,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:00:25.24,0:00:25.46,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 2,0:00:25.24,0:00:25.46,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 1,0:00:25.58,0:00:25.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:00:25.58,0:00:25.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:00:25.74,0:00:26.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs113}TU PANGGILLAH
+Dialogue: 2,0:00:25.74,0:00:26.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs113}TU PANGGILLAH
+Dialogue: 1,0:00:26.22,0:00:26.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:00:26.22,0:00:26.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:00:26.64,0:00:26.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BALIK
+Dialogue: 2,0:00:26.64,0:00:26.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BALIK
+Dialogue: 1,0:00:26.98,0:00:27.14,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAN
+Dialogue: 2,0:00:26.98,0:00:27.14,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAN
+Dialogue: 1,0:00:27.14,0:00:27.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:00:27.14,0:00:27.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:00:27.48,0:00:27.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAYA
+Dialogue: 2,0:00:27.48,0:00:27.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAYA
+Dialogue: 2,0:00:27.76,0:00:28.08,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:00:28.08,0:00:28.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH HARI
+Dialogue: 2,0:00:28.08,0:00:28.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH HARI
+Dialogue: 1,0:00:28.36,0:00:28.66,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU AWAK
+Dialogue: 2,0:00:28.36,0:00:28.66,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU AWAK
+Dialogue: 1,0:00:28.66,0:00:28.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:00:28.66,0:00:28.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:00:28.90,0:00:29.28,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}HAA
+Dialogue: 2,0:00:28.90,0:00:29.28,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}HAA
+Dialogue: 1,0:00:29.30,0:00:29.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:00:29.30,0:00:29.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:00:29.76,0:00:29.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:00:29.76,0:00:29.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 1,0:00:29.96,0:00:30.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DATANG
+Dialogue: 2,0:00:29.96,0:00:30.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DATANG
+Dialogue: 1,0:00:30.42,0:00:30.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA HANYA
+Dialogue: 2,0:00:30.42,0:00:30.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA HANYA
+Dialogue: 2,0:00:30.64,0:00:31.22,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAMPAL
+Dialogue: 1,0:00:31.22,0:00:31.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JE
+Dialogue: 2,0:00:31.22,0:00:31.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JE
+Dialogue: 1,0:00:31.36,0:00:31.68,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BIASANYA
+Dialogue: 2,0:00:31.36,0:00:31.68,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BIASANYA
+Dialogue: 1,0:00:31.68,0:00:31.88,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:00:31.68,0:00:31.88,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:00:31.88,0:00:32.40,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAMPAL
+Dialogue: 1,0:00:32.40,0:00:32.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JE LAH
+Dialogue: 2,0:00:32.40,0:00:32.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JE LAH
+Dialogue: 1,0:00:32.74,0:00:32.88,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:00:32.74,0:00:32.88,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:00:32.88,0:00:33.50,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH TAMPAL
+Dialogue: 1,0:00:33.50,0:00:33.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEKALI
+Dialogue: 2,0:00:33.50,0:00:33.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEKALI
+Dialogue: 1,0:00:33.64,0:00:34.02,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PUN
+Dialogue: 2,0:00:33.64,0:00:34.02,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PUN
+Dialogue: 1,0:00:34.12,0:00:34.54,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:00:34.12,0:00:34.54,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:00:34.54,0:00:34.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU AKAN
+Dialogue: 2,0:00:34.54,0:00:34.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU AKAN
+Dialogue: 2,0:00:34.76,0:00:35.12,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:00:35.12,0:00:35.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BALIK
+Dialogue: 2,0:00:35.12,0:00:35.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BALIK
+Dialogue: 1,0:00:35.56,0:00:36.14,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERCAYALAH
+Dialogue: 2,0:00:35.56,0:00:36.14,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERCAYALAH
+Dialogue: 1,0:00:36.14,0:00:36.44,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAKAP
+Dialogue: 2,0:00:36.14,0:00:36.44,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAKAP
+Dialogue: 1,0:00:36.44,0:00:36.62,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAYA
+Dialogue: 2,0:00:36.44,0:00:36.62,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAYA
+Dialogue: 1,0:00:36.92,0:00:37.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEPATUTNYA
+Dialogue: 2,0:00:36.92,0:00:37.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEPATUTNYA
+Dialogue: 1,0:00:37.52,0:00:37.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 2,0:00:37.52,0:00:37.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 1,0:00:37.74,0:00:38.14,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 2,0:00:37.74,0:00:38.14,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 1,0:00:38.14,0:00:39.10,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUKANLAH
+Dialogue: 2,0:00:38.14,0:00:39.10,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUKANLAH
+Dialogue: 1,0:00:39.10,0:00:39.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:00:39.10,0:00:39.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 1,0:00:39.34,0:00:39.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:00:39.34,0:00:39.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:00:40.00,0:00:40.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TETAPI
+Dialogue: 2,0:00:40.00,0:00:40.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TETAPI
+Dialogue: 1,0:00:40.56,0:00:40.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 2,0:00:40.56,0:00:40.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STEP
+Dialogue: 1,0:00:40.74,0:00:41.16,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 2,0:00:40.74,0:00:41.16,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERTAMA
+Dialogue: 1,0:00:41.16,0:00:41.66,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ADALAH
+Dialogue: 2,0:00:41.16,0:00:41.66,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ADALAH
+Dialogue: 1,0:00:41.66,0:00:42.24,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:00:41.66,0:00:42.24,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:00:42.24,0:00:42.80,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ARKITEK
+Dialogue: 2,0:00:42.80,0:00:43.40,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAN ENGINEER
+Dialogue: 1,0:00:43.40,0:00:43.80,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 2,0:00:43.40,0:00:43.80,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 2,0:00:43.80,0:00:44.50,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CEK STRUKTUR
+Dialogue: 1,0:00:44.50,0:00:44.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:00:44.50,0:00:44.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 1,0:00:44.98,0:00:45.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 2,0:00:44.98,0:00:45.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 1,0:00:45.12,0:00:45.62,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEBAB
+Dialogue: 2,0:00:45.12,0:00:45.62,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEBAB
+Dialogue: 1,0:00:45.62,0:00:45.84,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:00:45.62,0:00:45.84,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:00:45.84,0:00:46.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:00:45.84,0:00:46.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:00:46.18,0:00:46.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ASAL
+Dialogue: 2,0:00:46.18,0:00:46.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ASAL
+Dialogue: 1,0:00:46.70,0:00:47.40,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA DAH ADA
+Dialogue: 2,0:00:46.70,0:00:47.40,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA DAH ADA
+Dialogue: 1,0:00:47.40,0:00:48.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UKURAN
+Dialogue: 2,0:00:47.40,0:00:48.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UKURAN
+Dialogue: 1,0:00:48.08,0:00:48.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 2,0:00:48.08,0:00:48.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 1,0:00:48.34,0:00:49.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DITETAPKAN
+Dialogue: 2,0:00:48.34,0:00:49.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DITETAPKAN
+Dialogue: 1,0:00:49.12,0:00:49.58,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BERAPA
+Dialogue: 2,0:00:49.12,0:00:49.58,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BERAPA
+Dialogue: 2,0:00:49.58,0:00:49.98,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PILING
+Dialogue: 1,0:00:50.28,0:00:51.16,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KETEBALAN
+Dialogue: 2,0:00:50.28,0:00:51.16,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KETEBALAN
+Dialogue: 2,0:00:51.16,0:00:51.50,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PILING
+Dialogue: 1,0:00:51.50,0:00:51.84,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 2,0:00:51.50,0:00:51.84,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 1,0:00:51.84,0:00:52.30,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA NAK KENA
+Dialogue: 2,0:00:51.84,0:00:52.30,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA NAK KENA
+Dialogue: 1,0:00:52.30,0:00:52.78,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAM
+Dialogue: 2,0:00:52.30,0:00:52.78,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAM
+Dialogue: 1,0:00:52.82,0:00:53.40,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BERAPA
+Dialogue: 2,0:00:52.82,0:00:53.40,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BERAPA
+Dialogue: 1,0:00:53.40,0:00:54.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TEBAL
+Dialogue: 2,0:00:53.40,0:00:54.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TEBAL
+Dialogue: 1,0:00:54.06,0:00:54.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA PUNYA
+Dialogue: 2,0:00:54.06,0:00:54.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA PUNYA
+Dialogue: 2,0:00:54.48,0:00:54.80,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEAM
+Dialogue: 2,0:00:54.90,0:00:55.10,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}GROUND
+Dialogue: 2,0:00:55.10,0:00:55.36,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEAM
+Dialogue: 1,0:00:55.36,0:00:55.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA
+Dialogue: 2,0:00:55.36,0:00:55.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA
+Dialogue: 1,0:00:55.72,0:00:55.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUKAN
+Dialogue: 2,0:00:55.72,0:00:55.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUKAN
+Dialogue: 1,0:00:55.90,0:00:56.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEKADAR
+Dialogue: 2,0:00:55.90,0:00:56.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SEKADAR
+Dialogue: 1,0:00:56.32,0:00:56.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}IKAT-IKAT
+Dialogue: 2,0:00:56.32,0:00:56.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}IKAT-IKAT
+Dialogue: 1,0:00:56.90,0:00:57.40,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESI
+Dialogue: 2,0:00:56.90,0:00:57.40,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESI
+Dialogue: 1,0:00:57.48,0:00:58.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TABUR
+Dialogue: 2,0:00:57.48,0:00:58.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TABUR
+Dialogue: 1,0:00:58.18,0:00:58.58,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONKRIT
+Dialogue: 2,0:00:58.18,0:00:58.58,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONKRIT
+Dialogue: 1,0:00:58.90,0:00:59.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SETTLE
+Dialogue: 2,0:00:58.90,0:00:59.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SETTLE
+Dialogue: 1,0:00:59.18,0:00:59.72,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:00:59.18,0:00:59.72,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 1,0:00:59.72,0:00:59.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 2,0:00:59.72,0:00:59.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 1,0:00:59.96,0:01:00.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:00:59.96,0:01:00.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:01:00.42,0:01:00.86,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:01:00.42,0:01:00.86,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 1,0:01:00.86,0:01:01.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:01:00.86,0:01:01.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:01:01.34,0:01:01.68,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 2,0:01:01.34,0:01:01.68,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 1,0:01:01.76,0:01:02.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BINCANG
+Dialogue: 2,0:01:01.76,0:01:02.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BINCANG
+Dialogue: 1,0:01:02.42,0:01:02.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 2,0:01:02.42,0:01:02.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 1,0:01:02.76,0:01:03.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA ORANG
+Dialogue: 2,0:01:02.76,0:01:03.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA ORANG
+Dialogue: 1,0:01:03.12,0:01:03.26,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:01:03.12,0:01:03.26,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 1,0:01:03.26,0:01:03.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:03.26,0:01:03.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:03.62,0:01:04.02,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OH BOLEH
+Dialogue: 2,0:01:03.62,0:01:04.02,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OH BOLEH
+Dialogue: 1,0:01:04.02,0:01:04.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:04.02,0:01:04.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:04.30,0:01:04.72,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}INI AKAN
+Dialogue: 2,0:01:04.30,0:01:04.72,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}INI AKAN
+Dialogue: 1,0:01:04.72,0:01:05.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAMBAH
+Dialogue: 2,0:01:04.72,0:01:05.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAMBAH
+Dialogue: 1,0:01:05.22,0:01:05.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NI
+Dialogue: 2,0:01:05.22,0:01:05.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NI
+Dialogue: 1,0:01:05.38,0:01:05.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESI
+Dialogue: 2,0:01:05.38,0:01:05.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESI
+Dialogue: 1,0:01:05.74,0:01:05.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA AKAN
+Dialogue: 2,0:01:05.74,0:01:05.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA AKAN
+Dialogue: 1,0:01:05.98,0:01:06.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:05.98,0:01:06.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:06.18,0:01:06.50,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESAR
+Dialogue: 2,0:01:06.18,0:01:06.50,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BESAR
+Dialogue: 1,0:01:06.50,0:01:06.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 2,0:01:06.50,0:01:06.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 1,0:01:06.78,0:01:07.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs112}MACAM-MACAM
+Dialogue: 2,0:01:06.78,0:01:07.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs112}MACAM-MACAM
+Dialogue: 1,0:01:07.52,0:01:08.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs97}LAH DIA JANJIKAN
+Dialogue: 2,0:01:07.52,0:01:08.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs97}LAH DIA JANJIKAN
+Dialogue: 1,0:01:08.28,0:01:08.80,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 2,0:01:08.28,0:01:08.80,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 1,0:01:08.80,0:01:08.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA ORANG
+Dialogue: 2,0:01:08.80,0:01:08.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA ORANG
+Dialogue: 1,0:01:08.96,0:01:09.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 2,0:01:08.96,0:01:09.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 1,0:01:09.12,0:01:09.30,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:09.12,0:01:09.30,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:09.38,0:01:09.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:01:09.38,0:01:09.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:01:09.74,0:01:09.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 2,0:01:09.74,0:01:09.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 1,0:01:09.98,0:01:10.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 2,0:01:09.98,0:01:10.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BOLEH
+Dialogue: 1,0:01:10.32,0:01:10.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:10.32,0:01:10.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:10.76,0:01:11.02,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 2,0:01:10.76,0:01:11.02,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 1,0:01:11.02,0:01:11.40,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:01:11.02,0:01:11.40,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:01:11.40,0:01:11.82,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU KITA
+Dialogue: 2,0:01:11.40,0:01:11.82,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU KITA
+Dialogue: 1,0:01:11.82,0:01:12.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 2,0:01:11.82,0:01:12.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}YANG
+Dialogue: 2,0:01:12.06,0:01:12.32,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANGGUNG
+Dialogue: 2,0:01:12.32,0:01:12.80,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKIBAT
+Dialogue: 1,0:01:12.82,0:01:13.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs106}DAN NAK GADUH
+Dialogue: 2,0:01:12.82,0:01:13.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs106}DAN NAK GADUH
+Dialogue: 1,0:01:13.42,0:01:13.50,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DENGAN
+Dialogue: 2,0:01:13.42,0:01:13.50,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DENGAN
+Dialogue: 1,0:01:13.50,0:01:13.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA LEPAS
+Dialogue: 2,0:01:13.50,0:01:13.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA LEPAS
+Dialogue: 1,0:01:13.90,0:01:14.30,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU PULA
+Dialogue: 2,0:01:13.90,0:01:14.30,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU PULA
+Dialogue: 1,0:01:14.38,0:01:15.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}
+Dialogue: 2,0:01:14.38,0:01:15.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}
+Dialogue: 1,0:01:15.06,0:01:15.92,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ALAMATNYA
+Dialogue: 2,0:01:15.06,0:01:15.92,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ALAMATNYA
+Dialogue: 2,0:01:15.92,0:01:16.10,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:01:16.10,0:01:16.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAMPAI
+Dialogue: 2,0:01:16.10,0:01:16.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SAMPAI
+Dialogue: 1,0:01:16.38,0:01:16.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BILA-BILA
+Dialogue: 2,0:01:16.38,0:01:16.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BILA-BILA
+Dialogue: 1,0:01:16.90,0:01:17.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:01:16.90,0:01:17.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 1,0:01:17.18,0:01:17.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 2,0:01:17.18,0:01:17.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 1,0:01:17.48,0:01:17.84,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:01:17.48,0:01:17.84,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:01:17.84,0:01:18.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 2,0:01:17.84,0:01:18.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK EXTEND
+Dialogue: 1,0:01:18.60,0:01:19.02,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:18.60,0:01:19.02,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:19.34,0:01:19.96,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JANGAN
+Dialogue: 1,0:01:19.96,0:01:20.62,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 2,0:01:19.96,0:01:20.62,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGIL
+Dialogue: 1,0:01:20.62,0:01:21.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 2,0:01:20.62,0:01:21.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KONTRAKTOR
+Dialogue: 1,0:01:21.06,0:01:21.48,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 2,0:01:21.06,0:01:21.48,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUS
+Dialogue: 2,0:01:21.74,0:01:22.88,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs115}ID PUN JANGAN
+Dialogue: 1,0:01:23.16,0:01:23.84,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}HAA INI SAYA
+Dialogue: 2,0:01:23.16,0:01:23.84,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}HAA INI SAYA
+Dialogue: 1,0:01:23.84,0:01:24.20,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JUJUR
+Dialogue: 2,0:01:23.84,0:01:24.20,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JUJUR
+Dialogue: 1,0:01:24.20,0:01:24.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:01:24.20,0:01:24.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:01:24.40,0:01:25.20,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs115}ID PUN JANGAN
+Dialogue: 1,0:01:25.40,0:01:25.88,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGILLAH
+Dialogue: 2,0:01:25.40,0:01:25.88,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PANGGILLAH
+Dialogue: 2,0:01:25.88,0:01:26.50,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ARKITEK
+Dialogue: 1,0:01:26.50,0:01:27.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ATAUPUN
+Dialogue: 2,0:01:26.50,0:01:27.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ATAUPUN
+Dialogue: 2,0:01:27.12,0:01:27.64,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ENGINEER
+Dialogue: 1,0:01:27.98,0:01:28.54,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CEK DULU
+Dialogue: 2,0:01:27.98,0:01:28.54,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CEK DULU
+Dialogue: 2,0:01:28.54,0:01:28.90,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STRUKTUR
+Dialogue: 1,0:01:28.90,0:01:29.28,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:28.90,0:01:29.28,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 1,0:01:29.28,0:01:29.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU MACAM
+Dialogue: 2,0:01:29.28,0:01:29.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU MACAM
+Dialogue: 1,0:01:29.56,0:01:29.82,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MANA
+Dialogue: 2,0:01:29.56,0:01:29.82,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MANA
+Dialogue: 1,0:01:30.12,0:01:30.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEKAS
+Dialogue: 2,0:01:30.12,0:01:30.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEKAS
+Dialogue: 1,0:01:30.52,0:01:30.88,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:30.52,0:01:30.88,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 1,0:01:30.88,0:01:31.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs104}TU ENTAH-ENTAH
+Dialogue: 2,0:01:30.88,0:01:31.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs104}TU ENTAH-ENTAH
+Dialogue: 1,0:01:31.56,0:01:31.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEKAS
+Dialogue: 2,0:01:31.56,0:01:31.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BEKAS
+Dialogue: 1,0:01:31.96,0:01:32.16,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:31.96,0:01:32.16,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:32.16,0:01:32.58,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUNGAI
+Dialogue: 1,0:01:32.58,0:01:32.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 2,0:01:32.58,0:01:32.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 1,0:01:32.80,0:01:33.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:32.80,0:01:33.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:33.52,0:01:33.88,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MENDAP
+Dialogue: 1,0:01:33.88,0:01:34.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 2,0:01:33.88,0:01:34.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE
+Dialogue: 1,0:01:34.14,0:01:34.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KITA
+Dialogue: 2,0:01:34.14,0:01:34.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KITA
+Dialogue: 1,0:01:34.34,0:01:34.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KENA
+Dialogue: 2,0:01:34.34,0:01:34.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KENA
+Dialogue: 1,0:01:34.52,0:01:34.78,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAHU
+Dialogue: 2,0:01:34.52,0:01:34.78,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAHU
+Dialogue: 1,0:01:34.78,0:01:34.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 2,0:01:34.78,0:01:34.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 1,0:01:34.96,0:01:35.12,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:01:34.96,0:01:35.12,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH
+Dialogue: 2,0:01:35.12,0:01:35.62,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}STRUKTUR
+Dialogue: 1,0:01:35.62,0:01:36.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 2,0:01:35.62,0:01:36.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TANAH
+Dialogue: 1,0:01:36.00,0:01:36.28,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU MACAM
+Dialogue: 2,0:01:36.00,0:01:36.28,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU MACAM
+Dialogue: 1,0:01:36.28,0:01:36.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MANA
+Dialogue: 2,0:01:36.28,0:01:36.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MANA
+Dialogue: 1,0:01:36.66,0:01:36.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 2,0:01:36.66,0:01:36.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}JADI
+Dialogue: 1,0:01:36.76,0:01:37.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}FLOW
+Dialogue: 2,0:01:36.76,0:01:37.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}FLOW
+Dialogue: 1,0:01:37.00,0:01:37.20,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA
+Dialogue: 2,0:01:37.00,0:01:37.20,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIA
+Dialogue: 2,0:01:37.98,0:01:38.50,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAN ENGINEER
+Dialogue: 1,0:01:38.50,0:01:38.82,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 2,0:01:38.50,0:01:38.82,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 1,0:01:38.94,0:01:39.78,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BARULAH
+Dialogue: 2,0:01:38.94,0:01:39.78,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BARULAH
+Dialogue: 1,0:01:39.78,0:01:40.00,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:39.78,0:01:40.00,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:40.34,0:01:40.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:40.34,0:01:40.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:01:41.02,0:01:41.42,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 2,0:01:41.02,0:01:41.42,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LEPAS
+Dialogue: 1,0:01:41.42,0:01:41.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIORANG
+Dialogue: 2,0:01:41.42,0:01:41.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIORANG
+Dialogue: 1,0:01:41.60,0:01:42.10,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH CEK
+Dialogue: 2,0:01:41.60,0:01:42.10,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH CEK
+Dialogue: 1,0:01:42.26,0:01:42.46,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIORANG
+Dialogue: 2,0:01:42.26,0:01:42.46,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DIORANG
+Dialogue: 1,0:01:42.46,0:01:42.68,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 2,0:01:42.46,0:01:42.68,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}AKAN
+Dialogue: 1,0:01:42.68,0:01:42.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:42.68,0:01:42.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:42.98,0:01:43.46,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DOKUMEN
+Dialogue: 2,0:01:42.98,0:01:43.46,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DOKUMEN
+Dialogue: 1,0:01:43.46,0:01:43.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 2,0:01:43.46,0:01:43.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 1,0:01:43.90,0:01:44.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUBMIT
+Dialogue: 2,0:01:43.90,0:01:44.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUBMIT
+Dialogue: 1,0:01:44.36,0:01:44.62,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DEKAT
+Dialogue: 2,0:01:44.36,0:01:44.62,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DEKAT
+Dialogue: 2,0:01:44.62,0:01:45.16,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MAJLIS
+Dialogue: 1,0:01:45.30,0:01:46.10,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs89}HAA INI TERPULANG
+Dialogue: 2,0:01:45.30,0:01:46.10,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs89}HAA INI TERPULANG
+Dialogue: 1,0:01:46.10,0:01:46.66,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs106}LAH NAK SUBMIT
+Dialogue: 2,0:01:46.10,0:01:46.66,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs106}LAH NAK SUBMIT
+Dialogue: 2,0:01:46.66,0:01:47.06,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAT MAJLIS
+Dialogue: 1,0:01:47.06,0:01:47.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE TAK KAN
+Dialogue: 2,0:01:47.06,0:01:47.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KE TAK KAN
+Dialogue: 1,0:01:47.54,0:01:47.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:01:47.54,0:01:47.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:01:47.70,0:01:47.94,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:47.70,0:01:47.94,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:01:47.94,0:01:48.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAMPUNG
+Dialogue: 2,0:01:47.94,0:01:48.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAMPUNG
+Dialogue: 1,0:01:48.32,0:01:48.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MUNGKIN
+Dialogue: 2,0:01:48.32,0:01:48.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MUNGKIN
+Dialogue: 1,0:01:48.52,0:01:48.92,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH TAK ADA
+Dialogue: 2,0:01:48.52,0:01:48.92,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}LAH TAK ADA
+Dialogue: 1,0:01:48.92,0:01:49.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUBMIT
+Dialogue: 2,0:01:48.92,0:01:49.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUBMIT
+Dialogue: 2,0:01:49.18,0:01:49.72,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAT MAJLIS
+Dialogue: 1,0:01:49.72,0:01:49.90,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAN
+Dialogue: 2,0:01:49.72,0:01:49.90,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KAN
+Dialogue: 1,0:01:50.02,0:01:50.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 2,0:01:50.02,0:01:50.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 1,0:01:50.36,0:01:51.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAK NAK
+Dialogue: 2,0:01:50.36,0:01:51.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK TAK NAK
+Dialogue: 1,0:01:51.08,0:01:51.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KENA
+Dialogue: 2,0:01:51.08,0:01:51.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KENA
+Dialogue: 1,0:01:51.36,0:01:51.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 2,0:01:51.36,0:01:51.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}BUAT
+Dialogue: 1,0:01:51.56,0:01:51.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 2,0:01:51.56,0:01:51.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DULU
+Dialogue: 1,0:01:51.88,0:01:52.30,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUPAYA
+Dialogue: 2,0:01:51.88,0:01:52.30,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SUPAYA
+Dialogue: 1,0:01:52.30,0:01:52.52,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:52.30,0:01:52.52,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:52.52,0:01:53.16,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU TAK CRACK
+Dialogue: 1,0:01:53.32,0:01:53.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 2,0:01:53.32,0:01:53.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MEMANG
+Dialogue: 1,0:01:53.70,0:01:54.26,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs103}LAH AWAL-AWAL
+Dialogue: 2,0:01:53.70,0:01:54.26,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs103}LAH AWAL-AWAL
+Dialogue: 2,0:01:54.26,0:01:54.70,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU MAHAL
+Dialogue: 1,0:01:54.70,0:01:55.34,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs116}TAK DINAFIKAN
+Dialogue: 2,0:01:54.70,0:01:55.34,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs116}TAK DINAFIKAN
+Dialogue: 1,0:01:55.54,0:01:55.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 2,0:01:55.54,0:01:55.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TAPI
+Dialogue: 1,0:01:55.76,0:01:56.32,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:01:55.76,0:01:56.32,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:01:56.32,0:01:56.92,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 2,0:01:56.32,0:01:56.92,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 1,0:01:56.92,0:01:57.38,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANGGUP
+Dialogue: 2,0:01:56.92,0:01:57.38,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANGGUP
+Dialogue: 1,0:01:57.38,0:01:57.54,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK
+Dialogue: 2,0:01:57.38,0:01:57.54,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAK
+Dialogue: 1,0:01:57.54,0:01:58.04,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MELIHAT
+Dialogue: 2,0:01:57.54,0:01:58.04,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MELIHAT
+Dialogue: 1,0:01:58.04,0:01:58.24,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:01:58.04,0:01:58.24,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:01:58.24,0:01:58.70,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 2,0:01:58.24,0:01:58.70,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 2,0:01:58.70,0:01:59.36,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU ADA CRACK
+Dialogue: 1,0:01:59.44,0:02:00.18,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ADA PULAK
+Dialogue: 2,0:01:59.44,0:02:00.18,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ADA PULAK
+Dialogue: 1,0:02:00.18,0:02:00.96,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAHAYA
+Dialogue: 2,0:02:00.18,0:02:00.96,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAHAYA
+Dialogue: 1,0:02:00.96,0:02:01.22,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MASUK
+Dialogue: 2,0:02:00.96,0:02:01.22,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MASUK
+Dialogue: 1,0:02:01.22,0:02:01.60,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DARIPADA
+Dialogue: 2,0:02:01.22,0:02:01.60,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DARIPADA
+Dialogue: 2,0:02:01.60,0:02:01.84,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CRACK
+Dialogue: 1,0:02:01.84,0:02:02.10,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 2,0:02:01.84,0:02:02.10,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TU
+Dialogue: 1,0:02:02.16,0:02:02.64,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAMPAK
+Dialogue: 2,0:02:02.16,0:02:02.64,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}NAMPAK
+Dialogue: 1,0:02:02.64,0:02:02.98,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAHAYA
+Dialogue: 2,0:02:02.64,0:02:02.98,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}CAHAYA
+Dialogue: 1,0:02:02.98,0:02:03.80,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs105}BAYANG-BAYANG
+Dialogue: 2,0:02:02.98,0:02:03.80,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs105}BAYANG-BAYANG
+Dialogue: 1,0:02:04.36,0:02:04.88,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MACAM
+Dialogue: 2,0:02:04.36,0:02:04.88,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}MACAM
+Dialogue: 1,0:02:04.88,0:02:05.04,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:02:04.88,0:02:05.04,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:02:05.04,0:02:05.68,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs117}DAH TERBELAH
+Dialogue: 1,0:02:05.68,0:02:05.86,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH
+Dialogue: 2,0:02:05.68,0:02:05.86,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DAH
+Dialogue: 1,0:02:05.88,0:02:06.06,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:02:05.88,0:02:06.06,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:02:06.06,0:02:06.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 2,0:02:06.06,0:02:06.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KORANG
+Dialogue: 1,0:02:06.36,0:02:06.76,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANGGUP
+Dialogue: 2,0:02:06.36,0:02:06.76,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}SANGGUP
+Dialogue: 1,0:02:06.76,0:02:07.24,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OKELAH
+Dialogue: 2,0:02:06.76,0:02:07.24,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}OKELAH
+Dialogue: 1,0:02:07.24,0:02:07.74,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUSKAN
+Dialogue: 2,0:02:07.24,0:02:07.74,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}TERUSKAN
+Dialogue: 2,0:02:07.94,0:02:09.30,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}DM SAJA
+Dialogue: 1,0:02:09.38,0:02:09.72,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 2,0:02:09.38,0:02:09.72,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}KALAU
+Dialogue: 1,0:02:09.72,0:02:10.08,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERLUKAN
+Dialogue: 2,0:02:09.72,0:02:10.08,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}PERLUKAN
+Dialogue: 2,0:02:10.08,0:02:10.74,CapKey,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs104}INTERIOR DESIGN
+Dialogue: 1,0:02:10.74,0:02:11.04,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 2,0:02:10.74,0:02:11.04,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}UNTUK
+Dialogue: 1,0:02:11.04,0:02:11.36,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 2,0:02:11.04,0:02:11.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}RUMAH
+Dialogue: 1,0:02:11.36,0:02:11.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ANDA
+Dialogue: 2,0:02:11.36,0:02:11.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ANDA
+Dialogue: 3,0:00:01.15,0:00:04.20,Label,,0,0,0,,{\fad(200,250)}Farhan · Founder Fi-k Studio
+Dialogue: 3,0:00:07.20,0:00:09.90,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Contoh rumah crack
+Dialogue: 3,0:00:30.50,0:00:32.60,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Contoh rumah crack
+Dialogue: 3,0:00:45.60,0:00:48.40,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:00:49.30,0:00:52.30,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:00:52.90,0:00:55.60,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:01:30.30,0:01:33.30,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:01:50.30,0:01:52.90,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:01:59.50,0:02:02.10,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Contoh rumah crack
+Dialogue: 3,0:00:12.72,0:00:36.60,Point,,0,0,0,,{\fad(180,200)\move(40,230,70,230,0,220)}STEP SALAH
+Dialogue: 3,0:00:36.92,0:00:59.60,Point,,0,0,0,,{\fad(180,200)\move(40,230,70,230,0,220)}STEP BETUL
+Dialogue: 3,0:01:36.66,0:01:53.20,Point,,0,0,0,,{\fad(180,200)\move(40,230,70,230,0,220)}FLOW YANG BETUL
+Dialogue: 4,0:00:22.56,0:00:23.86,Num,,0,0,0,,{\an5\pos(480,1020)\fs150\fad(80,150)\fscx70\fscy70\t(0,120,\fscx100\fscy100)}TAK SAMPAI\NSEBULAN
+Dialogue: 4,0:01:36.66,0:01:40.70,Num,,0,0,0,,{\an5\pos(480,1020)\fs81\fad(80,150)\fscx70\fscy70\t(0,120,\fscx100\fscy100)}1. ARKITEK & ENGINEER\N2. BARU EXTEND
+Dialogue: 5,0:00:00.00,0:00:01.00,Hook,,0,0,0,,{\an2\pos(540,1100)\fs160}RUMAH CRACK
+Dialogue: 5,0:00:00.00,0:00:01.00,Hook,,0,0,0,,{\an2\pos(540,1228)\fs112}SEBAB SALAH STEP

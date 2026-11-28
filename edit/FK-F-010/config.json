@@ -1,0 +1,227 @@
+{
+ "src_dur": 130.77,
+ "thumb_t": 26.8,
+ "fix": {
+  "serutu": "struktur",
+  "konkret": "konkrit",
+  "intradesign": "interior design",
+  "lender": "landed",
+  "check": "cek"
+ },
+ "fix_at": {
+  "56.48": "tabur",
+  "52.40": "tebal",
+  "73.38": ""
+ },
+ "perlu_semak": [],
+ "key": [
+  "CRACK",
+  "SALAH",
+  "TAMPAL",
+  "ARKITEK",
+  "ENGINEER",
+  "PILING",
+  "GROUND",
+  "BEAM",
+  "STRUKTUR",
+  "JANGAN",
+  "MENDAP",
+  "MAHAL",
+  "TERBELAH",
+  "SEBULAN",
+  "DM",
+  "MAJLIS",
+  "SUNGAI",
+  "TANGGUNG",
+  "AKIBAT",
+  "INTERIOR",
+  "DESIGN"
+ ],
+ "label": {
+  "s": 0.15,
+  "e": 3.2,
+  "text": "Farhan · Founder Fi-k Studio"
+ },
+ "points": [
+  {
+   "s": 11.72,
+   "e": 35.6,
+   "text": "STEP SALAH"
+  },
+  {
+   "s": 35.92,
+   "e": 58.6,
+   "text": "STEP BETUL"
+  },
+  {
+   "s": 95.66,
+   "e": 112.2,
+   "text": "FLOW YANG BETUL"
+  }
+ ],
+ "nums": [
+  {
+   "s": 21.56,
+   "e": 22.86,
+   "text": "TAK SAMPAI\\NSEBULAN"
+  },
+  {
+   "s": 95.66,
+   "e": 99.7,
+   "text": "1. ARKITEK & ENGINEER\\N2. BARU EXTEND"
+  }
+ ],
+ "broll": [
+  {
+   "s": 6.2,
+   "e": 8.9,
+   "clip": "c2",
+   "type": "video",
+   "src": "B-ROLL/B-Roll Crack 2.MOV (BRoll Crack 2.MOV)",
+   "why": "'rumah tu jadi crack bahagian yang extend tu' (retak dinding sebenar)"
+  },
+  {
+   "s": 13.72,
+   "e": 16.5,
+   "clip": "v1",
+   "type": "video",
+   "src": "B-ROLL/Video Onprogress/IMG_9302.MOV",
+   "why": "'then bincang nak itu, nak ini, nak extend sana' (perbincangan di tapak)"
+  },
+  {
+   "s": 29.5,
+   "e": 31.6,
+   "clip": "c3",
+   "type": "video",
+   "src": "B-ROLL/BrollCrack3.MOV",
+   "why": "'dia hanya tampal je' (dinding dengan kesan retak/tampal)"
+  },
+  {
+   "s": 44.6,
+   "e": 47.4,
+   "clip": "an_struktur",
+   "type": "video",
+   "src": "Animasi ilustrasi: STRUKTUR RUMAH (piling → ground beam → tiang → beam → bumbung)",
+   "why": "'kalau rumah asal, dia dah ada ukuran yang ditetapkan'"
+  },
+  {
+   "s": 48.3,
+   "e": 51.3,
+   "clip": "an_piling",
+   "type": "video",
+   "src": "Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan)",
+   "why": "'Berapa piling, ketebalan piling yang dia nak kena tanam'"
+  },
+  {
+   "s": 51.9,
+   "e": 54.6,
+   "clip": "an_groundbeam",
+   "type": "video",
+   "src": "Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap)",
+   "why": "'berapa tebal dia punya beam, ground beam dia'"
+  },
+  {
+   "s": 62.7,
+   "e": 65.4,
+   "clip": "v2",
+   "type": "video",
+   "src": "B-ROLL/Video Onprogress/IMG_9306.MOV",
+   "why": "'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)"
+  },
+  {
+   "s": 89.3,
+   "e": 92.3,
+   "clip": "an_mendap",
+   "type": "video",
+   "src": "Animasi ilustrasi: TANAH MENDAP (extend tanpa piling atas bekas tanah sungai → mendap → crack)",
+   "why": "'bekas tanah sungai ke, tanah mendap ke'"
+  },
+  {
+   "s": 100.1,
+   "e": 102.9,
+   "clip": "v4",
+   "type": "video",
+   "src": "B-ROLL/Video Onprogress/IMG_9330.MOV",
+   "why": "'diorang akan buat dokumen untuk submit dekat majlis' (pegang dokumen di tapak)"
+  },
+  {
+   "s": 109.3,
+   "e": 111.9,
+   "clip": "an_ikutpelan",
+   "type": "video",
+   "src": "Animasi ilustrasi: IKUT PELAN ENGINEER (extend atas piling → tak crack)",
+   "why": "'kena buat dulu, supaya rumah tu tak crack'"
+  },
+  {
+   "s": 118.5,
+   "e": 121.1,
+   "clip": "c1",
+   "type": "video",
+   "src": "B-ROLL/B-Roll Crack.MOV",
+   "why": "'Ada pula cahaya masuk daripada crack tu' (retak panjang tepi tingkap)"
+  }
+ ],
+ "tags": [
+  {
+   "s": 6.2,
+   "e": 8.9,
+   "text": "Contoh rumah crack"
+  },
+  {
+   "s": 29.5,
+   "e": 31.6,
+   "text": "Contoh rumah crack"
+  },
+  {
+   "s": 44.6,
+   "e": 47.4,
+   "text": "Ilustrasi"
+  },
+  {
+   "s": 48.3,
+   "e": 51.3,
+   "text": "Ilustrasi"
+  },
+  {
+   "s": 51.9,
+   "e": 54.6,
+   "text": "Ilustrasi"
+  },
+  {
+   "s": 89.3,
+   "e": 92.3,
+   "text": "Ilustrasi"
+  },
+  {
+   "s": 109.3,
+   "e": 111.9,
+   "text": "Ilustrasi"
+  },
+  {
+   "s": 118.5,
+   "e": 121.1,
+   "text": "Contoh rumah crack"
+  }
+ ],
+ "hook_lines": [
+  {
+   "text": "RUMAH CRACK",
+   "fs": 160,
+   "y": 1100
+  },
+  {
+   "text": "SEBAB SALAH STEP",
+   "fs": 112,
+   "y": 1228
+  }
+ ],
+ "force_chunks": [
+  {
+   "s": 126.94,
+   "e": 128.3,
+   "text": "DM SAJA"
+  }
+ ],
+ "cta": "DM untuk keterangan lanjut",
+ "tagline": "Design Dulu, Baru Bina"
+}

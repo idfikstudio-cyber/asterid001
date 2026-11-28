@@ -1,0 +1,41 @@
+{
+ "id": "FK-F-010",
+ "topik": "Rumah Crack Sebab Salah Step",
+ "tag": "TOFU",
+ "ver": "v1",
+ "status": "Preview v1 · tunggu komen",
+ "tarikh": "28 Nov 2026",
+ "edit_intro": "Ikut DNA Fi-k Studio v3.3. Footage sudah ditrim oleh Farhan (hook “Step pertama pun sebenarnya dah salah” sengaja diulang di awal); isi 130.8 s digunakan penuh. Thumbnail 1 s + isi 130.8 s + outro brand 4.0 s = 135.8 s. B-roll tambahan B-Roll Crack, Crack 2 dan Crack 3 diletak pada ayat tentang retak/tampal. Animasi ilustrasi baru (dilukis sendiri, warna brand, tag “Ilustrasi”): struktur rumah, piling, ground beam, tanah mendap → crack, dan extend ikut pelan engineer → tak crack.",
+ "seg": [
+  [0, 1.0, "Thumbnail", "Hook RUMAH CRACK / SEBAB SALAH STEP atas frame Farhan (sumber 0:26.8), blok di tengah"],
+  [1.0, 12.72, "Hook", "“Step pertama pun dah salah” → extend rumah → B-Roll Crack 2 pada “jadi crack bahagian yang extend tu”"],
+  [12.72, 36.6, "Step salah", "Tajuk STEP SALAH → perbincangan di tapak (IMG_9302) → kad TAK SAMPAI SEBULAN → Crack 3 pada “hanya tampal je”"],
+  [36.92, 59.6, "Step betul", "Tajuk STEP BETUL: arkitek & engineer (muka Farhan) → animasi STRUKTUR RUMAH → BERAPA PILING? → GROUND BEAM"],
+  [59.6, 77.2, "Janji kontraktor", "IMG_9306 pada “boleh buat… besi buat besar” → kita yang tanggung akibat"],
+  [77.2, 96.6, "Jangan", "Jangan panggil kontraktor / ID terus (muka Farhan) → animasi TANAH MENDAP pada “bekas tanah sungai”"],
+  [96.66, 113.2, "Flow betul", "Kad 1. ARKITEK & ENGINEER / 2. BARU EXTEND → dokumen majlis (IMG_9330) → animasi IKUT PELAN ENGINEER → TAK CRACK"],
+  [113.3, 127.9, "Akibat", "Mahal tapi… B-Roll Crack pada “cahaya masuk daripada crack tu”"],
+  [127.9, 131.77, "CTA", "“Apa-apa boleh DM saja” (muka Farhan)"],
+  [131.77, 135.8, "Outro", "Outro brand + Design Dulu, Baru Bina + DM untuk keterangan lanjut"]
+ ],
+ "done": [
+  ["B-roll Crack (diminta)", "Crack 2 (0:07.2, retak dinding bahagian extend), Crack 3 (0:30.5, kesan tampal), B-Roll Crack (1:59.5, retak panjang tepi tingkap). Tag kecil “Contoh rumah crack”.", 7.2],
+  ["Animasi struktur", "STRUKTUR RUMAH (0:45.6): piling → ground beam → tiang → beam → bumbung, setiap satu berlabel.", 45.6],
+  ["Animasi piling", "BERAPA PILING? (0:49.3): piling ditanam satu demi satu ke tanah keras, anak panah DALAM & KETEBALAN.", 49.3],
+  ["Animasi ground beam", "GROUND BEAM (0:52.9): sangkar besi dipasang atas pile cap, kemudian konkrit; anak panah ketebalan.", 52.9],
+  ["Animasi tanah mendap", "TANAH MENDAP (1:30.3): rumah asal atas piling, extend tanpa piling atas bekas tanah sungai mendap dan crack di sambungan.", 90.3],
+  ["Animasi ikut pelan", "IKUT PELAN ENGINEER (1:50.3): extend atas piling ke tanah keras → TAK CRACK.", 110.3],
+  ["Ikut DNA v3.3", "Bokeh halus, motion zoom muka, caption 1 perkataan + kotak hijau kata kunci, tajuk poin, hook & kad di tengah, tiada muzik, outro brand.", 2.0],
+  ["Audio", "Denoise ringan; loudness dua laluan −14 LUFS, true peak ≤ −1 dBTP. SFX lembut dijana sendiri."]
+ ],
+ "todo": [
+  ["Durasi 135.8 s", "Jauh melebihi sasaran TOFU 20–45 s. Isi tidak dipotong (footage sudah ditrim). Jika mahu pendek, cadangan buang 1:45.3–1:49.9 (“terpulang nak submit… rumah kampung”) dan 1:12.8–1:17.1 (“nak gaduh… crack sampai bila-bila”)."],
+  ["Ejaan dari pendengaran", "“rumah lender” ditulis LANDED; “serutu tanah” → STRUKTUR; “betebal” → TEBAL; “tabu konkret” → TABUR KONKRIT; “intradesign” → INTERIOR DESIGN. Sila sahkan.", 3.5],
+  ["Video site visit Fi-k", "IMG_9302 & IMG_9306 (perbincangan di tapak projek Fi-k) dipakai pada ayat “panggil kontraktor terus, bincang”. Jika risau nampak seperti Fi-k yang buat silap, boleh ganti dengan animasi.", 14.72],
+  ["B-roll Crack bukan projek Fi-k", "Ditag “Contoh rumah crack”. Sahkan tiada alamat/rumah boleh dikenal pasti.", 7.2],
+  ["Animasi ilustrasi", "Dilukis sendiri (bukan AI / stok), tag “Ilustrasi”. Semak ketepatan teknikal (bilangan & kedalaman piling hanya gambaran).", 45.6],
+  ["Senyap", "Hanya 7 jeda 0.32–0.42 s (nafas / hujung perkataan); dikekalkan supaya tak potong tengah perkataan."]
+ ],
+ "tt": "Extend rumah tapi tak sampai beberapa bulan dah crack? Selalunya sebab step pertama dah salah — terus panggil kontraktor. Step betul: arkitek & engineer cek struktur tanah dulu (piling, ground beam), baru extend. DM untuk keterangan lanjut.",
+ "hs": "#rumahcrack #extendrumah #renovaterumah #fikstudio #tipsrumah"
+}
