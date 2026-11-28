@@ -1,4 +1,4 @@
-RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v2)
+RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v3)
 Brand: Fi-k Studio | Spokesperson: Farhan (Founder) | Tag skrip: TOFU
 Durasi: 135.8 s (1 s thumbnail + 130.8 s isi + 4.0 s outro)
 DNA: fik-studio/CLAUDE.md v3.3
@@ -75,9 +75,9 @@ DNA: fik-studio/CLAUDE.md v3.3
    0:42.00–0:44.90  B-roll: Animasi ilustrasi: STEP PERTAMA (✗ panggil kontraktor terus / ✓ arkitek & engineer cek struktur tanah) (video, 2.9 s) pada 'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah'
    0:45.60–0:48.40  B-roll: Animasi ilustrasi: STRUKTUR RUMAH (piling → ground beam → tiang → beam → bumbung) (video, 2.8 s) pada 'kalau rumah asal, dia dah ada ukuran yang ditetapkan'
    0:49.30–0:52.30  B-roll: Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) (video, 3.0 s) pada 'Berapa piling, ketebalan piling yang dia nak kena tanam'
-   0:52.90–0:55.60  B-roll: Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap) (video, 2.7 s) pada 'berapa tebal dia punya beam, ground beam dia'
+   0:52.90–0:55.60  B-roll: Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap, BERAPA TEBAL?) (video, 2.7 s) pada 'berapa tebal dia punya beam, ground beam dia'
    1:03.70–1:06.40  B-roll: B-ROLL/Video Onprogress/IMG_9306.MOV (video, 2.7 s) pada 'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)
-   1:30.30–1:33.30  B-roll: Animasi ilustrasi: TANAH MENDAP (extend tanpa piling atas bekas tanah sungai → mendap → crack) (video, 3.0 s) pada 'bekas tanah sungai ke, tanah mendap ke'
+   1:30.30–1:33.30  B-roll: Animasi ilustrasi: TANAH MENDAP (TANAH APA YE? extend tanpa piling atas bekas tanah sungai → mendap → crack) (video, 3.0 s) pada 'bekas tanah sungai ke, tanah mendap ke'
    1:36.66–1:40.70  Teks besar: “1. ARKITEK & ENGINEER 2. BARU EXTEND” (hijau #304945, stroke putih)
    1:36.66–1:53.20  Tajuk poin: Kotak hijau atas: “FLOW YANG BETUL”
    1:41.10–1:43.90  B-roll: B-ROLL/Video Onprogress/IMG_9330.MOV (video, 2.8 s) pada 'diorang akan buat dokumen untuk submit dekat majlis' (pegang dokumen di tapak)
@@ -115,9 +115,9 @@ DNA: fik-studio/CLAUDE.md v3.3
    0:42.00  'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah' → Animasi ilustrasi: STEP PERTAMA (✗ panggil kontraktor terus / ✓ arkitek & engineer cek struktur tanah) → 'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah'
    0:45.60  'kalau rumah asal, dia dah ada ukuran yang ditetapkan' → Animasi ilustrasi: STRUKTUR RUMAH (piling → ground beam → tiang → beam → bumbung) → 'kalau rumah asal, dia dah ada ukuran yang ditetapkan'
    0:49.30  'Berapa piling, ketebalan piling yang dia nak kena tanam' → Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) → 'Berapa piling, ketebalan piling yang dia nak kena tanam'
-   0:52.90  'berapa tebal dia punya beam, ground beam dia' → Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap) → 'berapa tebal dia punya beam, ground beam dia'
+   0:52.90  'berapa tebal dia punya beam, ground beam dia' → Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap, BERAPA TEBAL?) → 'berapa tebal dia punya beam, ground beam dia'
    1:03.70  'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' → B-ROLL/Video Onprogress/IMG_9306.MOV → 'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)
-   1:30.30  'bekas tanah sungai ke, tanah mendap ke' → Animasi ilustrasi: TANAH MENDAP (extend tanpa piling atas bekas tanah sungai → mendap → crack) → 'bekas tanah sungai ke, tanah mendap ke'
+   1:30.30  'bekas tanah sungai ke, tanah mendap ke' → Animasi ilustrasi: TANAH MENDAP (TANAH APA YE? extend tanpa piling atas bekas tanah sungai → mendap → crack) → 'bekas tanah sungai ke, tanah mendap ke'
    1:41.10  'diorang akan buat dokumen untuk submit dekat majlis' → B-ROLL/Video Onprogress/IMG_9330.MOV → 'diorang akan buat dokumen untuk submit dekat majlis' (pegang dokumen di tapak)
    1:50.30  'kena buat dulu, supaya rumah tu tak crack' → Animasi ilustrasi: IKUT PELAN ENGINEER (extend atas piling → tak crack) → 'kena buat dulu, supaya rumah tu tak crack'
    1:59.50  'Ada pula cahaya masuk daripada crack tu' → B-ROLL/B-Roll Crack.MOV → 'Ada pula cahaya masuk daripada crack tu' (retak panjang tepi tingkap)
@@ -138,5 +138,8 @@ DNA: fik-studio/CLAUDE.md v3.3
    #rumahcrack #extendrumah #renovaterumah #fikstudio #tipsrumah
 
 Perubahan (ikut komen Farhan):
+   - Piling: label “tanah lembut” tidak lagi terpotong oleh tiang (piling dialih ke kanan)
+   - Ground beam: teks “berapa tebal?” yang bertindih dengan caption dialih ke atas → label “BERAPA TEBAL?”
+   - Tanah mendap: tambah soalan “TANAH APA YE?” + “bekas tanah sungai? tanah mendap?”
    - 5 animasi tambahan dalam 45 s pertama: extend rumah (0:03.9), tambah kiri/kanan (0:17.9), beberapa bulan (0:20.6), tampal → crack balik (0:33.0), step pertama ✗/✓ (0:42.0)
    - Kini ada sisipan visual setiap ±2–5 s sehingga 0:56
