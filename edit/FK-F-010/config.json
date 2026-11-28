@@ -68,7 +68,8 @@
   {
    "s": 95.66,
    "e": 99.7,
-   "text": "1. ARKITEK & ENGINEER\\N2. BARU EXTEND"
+   "text": "1. ARKITEK & ENGINEER\\N2. BARU EXTEND",
+   "hide_caps": true
   }
  ],
  "broll": [
@@ -206,13 +207,13 @@
  "hook_lines": [
   {
    "text": "RUMAH CRACK",
-   "fs": 160,
-   "y": 1100
+   "fs": 150,
+   "y": 1090
   },
   {
    "text": "SEBAB SALAH STEP",
-   "fs": 112,
-   "y": 1228
+   "fs": 118,
+   "y": 1212
   }
  ],
  "force_chunks": [

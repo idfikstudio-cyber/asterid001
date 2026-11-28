@@ -110,7 +110,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 ev = []
 POP = r"{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}"
 def in_num(c):
-    return any(n["s"] - 0.1 <= c["s"] < n["e"] and c["text"] in n["text"] for n in NUMS)
+    # hide_caps: kad senarai yang mengulang ayat yang disebut -> sembunyi semua caption semasa kad dipapar
+    return any(n["s"] - 0.1 <= c["s"] < n["e"] and (n.get("hide_caps") or c["text"] in n["text"]) for n in NUMS)
 for c in chunks:
     if in_num(c):
         continue   # angka besar sudah papar perkataan ini
