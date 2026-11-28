@@ -1,4 +1,4 @@
-RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v1)
+RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v2)
 Brand: Fi-k Studio | Spokesperson: Farhan (Founder) | Tag skrip: TOFU
 Durasi: 135.8 s (1 s thumbnail + 130.8 s isi + 4.0 s outro)
 DNA: fik-studio/CLAUDE.md v3.3
@@ -62,12 +62,17 @@ DNA: fik-studio/CLAUDE.md v3.3
    Bokeh halus berperingkat sepanjang video; subjek dijernihkan sedikit.
    0:00.00–0:01.00  Thumbnail: Hook “RUMAH CRACK / SEBAB SALAH STEP” atas frame Farhan (sumber 0:26.8), latar bokeh
    0:01.15–0:04.20  Label: Pil hijau “Farhan · Founder Fi-k Studio”
+   0:03.90–0:06.60  B-roll: Animasi ilustrasi: NAK EXTEND RUMAH (rumah landed + blok extend masuk) (video, 2.7 s) pada 'Ramai orang dapat rumah landed, lepas tu dia decide untuk extend rumah'
    0:07.20–0:09.90  B-roll: B-ROLL/B-Roll Crack 2.MOV (BRoll Crack 2.MOV) (video, 2.7 s) pada 'rumah tu jadi crack bahagian yang extend tu' (retak dinding sebenar)
    0:12.72–0:36.60  Tajuk poin: Kotak hijau atas: “STEP SALAH”
    0:14.72–0:17.50  B-roll: B-ROLL/Video Onprogress/IMG_9302.MOV (video, 2.8 s) pada 'then bincang nak itu, nak ini, nak extend sana' (perbincangan di tapak)
+   0:17.90–0:20.50  B-roll: Animasi ilustrasi: NAK ITU, NAK INI (tambah kiri, tambah kanan) (video, 2.6 s) pada 'nak tambah kiri, nak tambah kanan'
+   0:20.60–0:22.50  B-roll: Animasi ilustrasi: BEBERAPA BULAN (kalendar berjalan, crack mula muncul) (video, 1.9 s) pada 'tapi lepas dah beberapa bulan'
    0:22.56–0:23.86  Teks besar: “TAK SAMPAI SEBULAN” (hijau #304945, stroke putih)
    0:30.50–0:32.60  B-roll: B-ROLL/BrollCrack3.MOV (video, 2.1 s) pada 'dia hanya tampal je' (dinding dengan kesan retak/tampal)
+   0:33.00–0:35.50  B-roll: Animasi ilustrasi: TAMPAL JE? (crack ditampal → crack balik) (video, 2.5 s) pada 'Kalau dah tampal sekali pun, lepas tu akan crack balik'
    0:36.92–0:59.60  Tajuk poin: Kotak hijau atas: “STEP BETUL”
+   0:42.00–0:44.90  B-roll: Animasi ilustrasi: STEP PERTAMA (✗ panggil kontraktor terus / ✓ arkitek & engineer cek struktur tanah) (video, 2.9 s) pada 'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah'
    0:45.60–0:48.40  B-roll: Animasi ilustrasi: STRUKTUR RUMAH (piling → ground beam → tiang → beam → bumbung) (video, 2.8 s) pada 'kalau rumah asal, dia dah ada ukuran yang ditetapkan'
    0:49.30–0:52.30  B-roll: Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) (video, 3.0 s) pada 'Berapa piling, ketebalan piling yang dia nak kena tanam'
    0:52.90–0:55.60  B-roll: Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap) (video, 2.7 s) pada 'berapa tebal dia punya beam, ground beam dia'
@@ -79,10 +84,15 @@ DNA: fik-studio/CLAUDE.md v3.3
    1:50.30–1:52.90  B-roll: Animasi ilustrasi: IKUT PELAN ENGINEER (extend atas piling → tak crack) (video, 2.6 s) pada 'kena buat dulu, supaya rumah tu tak crack'
    1:59.50–2:02.10  B-roll: B-ROLL/B-Roll Crack.MOV (video, 2.6 s) pada 'Ada pula cahaya masuk daripada crack tu' (retak panjang tepi tingkap)
    2:11.77–2:15.80  Outro: BRAND/Outro Potrait.mp4 (animasi logo, 4.0 s) + “Design Dulu, Baru Bina” + kotak hijau “DM untuk keterangan lanjut” muncul selepas logo statik
+   0:03.78  SFX whoosh lembut
    0:07.08  SFX whoosh lembut
    0:14.60  SFX whoosh lembut
+   0:17.78  SFX whoosh lembut
+   0:20.48  SFX whoosh lembut
    0:22.56  SFX pop lembut
    0:30.38  SFX whoosh lembut
+   0:32.88  SFX whoosh lembut
+   0:41.88  SFX whoosh lembut
    0:45.48  SFX whoosh lembut
    0:49.18  SFX whoosh lembut
    0:52.78  SFX whoosh lembut
@@ -95,9 +105,14 @@ DNA: fik-studio/CLAUDE.md v3.3
    Motion zoom: 0:01.00 zoom in perlahan 100% → 113%; 0:03.56 zoom out perlahan 113% → 100%; 0:06.92 zoom in perlahan 100% → 113%; 0:10.08 zoom out perlahan 113% → 100%; 0:12.72 zoom in perlahan 100% → 113%; 0:14.56 zoom out perlahan 113% → 100%; 0:17.86 zoom in perlahan 100% → 113%; 0:19.46 zoom out perlahan 113% → 100%; 0:22.56 zoom in perlahan 100% → 113%; 0:25.58 zoom out perlahan 113% → 100%; 0:28.90 zoom in perlahan 100% → 113%; 0:31.36 zoom out perlahan 113% → 100%; 0:32.74 zoom in perlahan 100% → 113%; 0:35.56 zoom out perlahan 113% → 100%; 0:36.92 zoom in perlahan 100% → 113%; 0:40.00 zoom out perlahan 113% → 100%; 0:45.12 zoom in perlahan 100% → 113%; 0:49.12 zoom out perlahan 113% → 100%; 0:52.82 zoom in perlahan 100% → 113%; 0:55.72 zoom out perlahan 113% → 100%; 0:58.90 zoom in perlahan 100% → 113%; 0:59.72 zoom out perlahan 113% → 100%; 1:02.42 zoom in perlahan 100% → 113%; 1:03.62 zoom out perlahan 113% → 100%; 1:05.38 zoom in perlahan 100% → 113%; 1:08.28 zoom out perlahan 113% → 100%; 1:10.76 zoom in perlahan 100% → 113%; 1:12.82 zoom out perlahan 113% → 100%; 1:15.06 zoom in perlahan 100% → 113%; 1:17.18 zoom out perlahan 113% → 100%; 1:21.74 zoom in perlahan 100% → 113%; 1:23.16 zoom out perlahan 113% → 100%; 1:25.40 zoom in perlahan 100% → 113%; 1:27.98 zoom out perlahan 113% → 100%; 1:30.12 zoom in perlahan 100% → 113%; 1:34.14 zoom out perlahan 113% → 100%; 1:36.66 zoom in perlahan 100% → 113%; 1:41.02 zoom out perlahan 113% → 100%; 1:45.30 zoom in perlahan 100% → 113%; 1:47.54 zoom out perlahan 113% → 100%; 1:50.02 zoom in perlahan 100% → 113%; 1:53.32 zoom out perlahan 113% → 100%; 1:55.54 zoom in perlahan 100% → 113%; 1:57.54 zoom out perlahan 113% → 100%; 1:59.44 zoom in perlahan 100% → 113%; 2:02.16 zoom out perlahan 113% → 100%; 2:04.36 zoom in perlahan 100% → 113%; 2:05.88 zoom out perlahan 113% → 100%; 2:07.94 zoom in perlahan 100% → 113%; 2:09.38 zoom out perlahan 113% → 100%
 
    Senarai B-roll: [baris skrip] → [folder / nama fail] → [sebab]
+   0:03.90  'Ramai orang dapat rumah landed, lepas tu dia decide untuk extend rumah' → Animasi ilustrasi: NAK EXTEND RUMAH (rumah landed + blok extend masuk) → 'Ramai orang dapat rumah landed, lepas tu dia decide untuk extend rumah'
    0:07.20  'rumah tu jadi crack bahagian yang extend tu' → B-ROLL/B-Roll Crack 2.MOV (BRoll Crack 2.MOV) → 'rumah tu jadi crack bahagian yang extend tu' (retak dinding sebenar)
    0:14.72  'then bincang nak itu, nak ini, nak extend sana' → B-ROLL/Video Onprogress/IMG_9302.MOV → 'then bincang nak itu, nak ini, nak extend sana' (perbincangan di tapak)
+   0:17.90  'nak tambah kiri, nak tambah kanan' → Animasi ilustrasi: NAK ITU, NAK INI (tambah kiri, tambah kanan) → 'nak tambah kiri, nak tambah kanan'
+   0:20.60  'tapi lepas dah beberapa bulan' → Animasi ilustrasi: BEBERAPA BULAN (kalendar berjalan, crack mula muncul) → 'tapi lepas dah beberapa bulan'
    0:30.50  'dia hanya tampal je' → B-ROLL/BrollCrack3.MOV → 'dia hanya tampal je' (dinding dengan kesan retak/tampal)
+   0:33.00  'Kalau dah tampal sekali pun, lepas tu akan crack balik' → Animasi ilustrasi: TAMPAL JE? (crack ditampal → crack balik) → 'Kalau dah tampal sekali pun, lepas tu akan crack balik'
+   0:42.00  'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah' → Animasi ilustrasi: STEP PERTAMA (✗ panggil kontraktor terus / ✓ arkitek & engineer cek struktur tanah) → 'step pertama adalah panggil arkitek dan engineer untuk cek struktur tanah'
    0:45.60  'kalau rumah asal, dia dah ada ukuran yang ditetapkan' → Animasi ilustrasi: STRUKTUR RUMAH (piling → ground beam → tiang → beam → bumbung) → 'kalau rumah asal, dia dah ada ukuran yang ditetapkan'
    0:49.30  'Berapa piling, ketebalan piling yang dia nak kena tanam' → Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) → 'Berapa piling, ketebalan piling yang dia nak kena tanam'
    0:52.90  'berapa tebal dia punya beam, ground beam dia' → Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap) → 'berapa tebal dia punya beam, ground beam dia'
@@ -121,3 +136,7 @@ DNA: fik-studio/CLAUDE.md v3.3
 6) CAPTION TIKTOK
    Extend rumah tapi tak sampai beberapa bulan dah crack? Selalunya sebab step pertama dah salah — terus panggil kontraktor. Step betul: arkitek & engineer cek struktur tanah dulu (piling, ground beam), baru extend. DM untuk keterangan lanjut.
    #rumahcrack #extendrumah #renovaterumah #fikstudio #tipsrumah
+
+Perubahan (ikut komen Farhan):
+   - 5 animasi tambahan dalam 45 s pertama: extend rumah (0:03.9), tambah kiri/kanan (0:17.9), beberapa bulan (0:20.6), tampal → crack balik (0:33.0), step pertama ✗/✓ (0:42.0)
+   - Kini ada sisipan visual setiap ±2–5 s sehingga 0:56
