@@ -575,8 +575,13 @@ Dialogue: 2,0:02:11.04,0:02:11.36,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\
 Dialogue: 1,0:02:11.36,0:02:11.56,CapOut,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ANDA
 Dialogue: 2,0:02:11.36,0:02:11.56,CapIn,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\fs120}ANDA
 Dialogue: 3,0:00:01.15,0:00:04.20,Label,,0,0,0,,{\fad(200,250)}Farhan · Founder Fi-k Studio
+Dialogue: 3,0:00:03.90,0:00:06.60,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
 Dialogue: 3,0:00:07.20,0:00:09.90,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Contoh rumah crack
+Dialogue: 3,0:00:17.90,0:00:20.50,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:00:20.60,0:00:22.50,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
 Dialogue: 3,0:00:30.50,0:00:32.60,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Contoh rumah crack
+Dialogue: 3,0:00:33.00,0:00:35.50,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
+Dialogue: 3,0:00:42.00,0:00:44.90,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
 Dialogue: 3,0:00:45.60,0:00:48.40,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
 Dialogue: 3,0:00:49.30,0:00:52.30,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi
 Dialogue: 3,0:00:52.90,0:00:55.60,Label,,0,0,0,,{\an7\pos(70,330)\fad(150,150)}Ilustrasi

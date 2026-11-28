@@ -161,6 +161,85 @@ def frame(t):
         label(d, 540, gy - 190, "GROUND BEAM", seg(t, 1.5, 1.8), 44)
         label(d, 540, gy + 560, "berapa tebal?", seg(t, 1.9, 2.2), 36, box=False)
         title(d, "GROUND BEAM", seg(t, 0.0, 0.3))
+    elif KIND == "extend":       # rumah landed + blok extend masuk dari kanan
+        gy = 1080
+        R(d, (0, gy, W, gy + 400), fill=SOIL_TOP)
+        R(d, (0, gy - 14, W, gy), fill=(150, 170, 120))                       # rumput
+        house(d, 140, 560, gy, 300 * seg(t, 0.0, 0.35) + 1e-3)
+        label(d, 350, gy - 150, "RUMAH LANDED", seg(t, 0.3, 0.55), 28)
+        p = seg(t, 0.7, 1.5); dx = (1 - p) * 520
+        if p > 0:
+            R(d, (560 + dx, gy - 220, 900 + dx, gy), fill=(255, 255, 255), outline=INK, width=4 * S)
+            R(d, (560 + dx, gy - 250, 930 + dx, gy - 220), fill=GREEN)
+        label(d, 730, gy - 110, "EXTEND", seg(t, 1.4, 1.7), 34)
+        if seg(t, 1.6, 1.9) > 0:
+            arrow_h(d, 600, 860, gy - 330, seg(t, 1.6, 1.9))
+        title(d, "NAK EXTEND RUMAH", seg(t, 0.0, 0.3))
+    elif KIND == "tambah":       # nak tambah kiri, nak tambah kanan
+        gy = 1080
+        R(d, (0, gy, W, gy + 400), fill=SOIL_TOP)
+        R(d, (0, gy - 14, W, gy), fill=(150, 170, 120))
+        house(d, 360, 720, gy, 280)
+        for side, a, b in ((-1, 0.2, 0.9), (1, 0.8, 1.5)):
+            p = seg(t, a, b)
+            if p <= 0: continue
+            x0 = 120 if side < 0 else 720; x1 = 360 if side < 0 else 960
+            off = side * (1 - p) * 300
+            R(d, (x0 + off, gy - 200, x1 + off, gy), fill=(255, 255, 255), outline=INK, width=4 * S)
+            R(d, (x0 + off - (12 if side < 0 else 0), gy - 228, x1 + off + (12 if side > 0 else 0), gy - 200), fill=GREEN)
+            label(d, (x0 + x1) / 2, gy - 100, "TAMBAH KIRI" if side < 0 else "TAMBAH KANAN", seg(t, b - 0.2, b + 0.1), 22)
+        title(d, "NAK ITU, NAK INI", seg(t, 0.0, 0.3))
+    elif KIND == "bulan":        # kalendar berjalan, crack mula muncul
+        R(d, (0, 560, W, 1340), fill=(252, 251, 248))
+        cx, cy = 540, 860; cw, ch = 560, 470
+        d.rounded_rectangle(((cx - cw / 2) * S, (cy - ch / 2) * S, (cx + cw / 2) * S, (cy + ch / 2) * S), 24 * S,
+                            fill=(255, 255, 255), outline=INK, width=4 * S)
+        R(d, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy - ch / 2 + 90), fill=GREEN)
+        mo = ["BULAN 1", "BULAN 2", "BULAN 3"][min(2, int(t / 0.6))]
+        d.text((cx * S, (cy - ch / 2 + 45) * S), mo, font=F("Black", 46), fill=(255, 255, 255), anchor="mm")
+        n_x = int(28 * ((t % 0.6) / 0.6)) if t < 1.8 else 28
+        for k in range(28):
+            gx, gyy = cx - 230 + (k % 7) * 76, cy - 110 + (k // 7) * 80
+            d.rounded_rectangle(((gx - 26) * S, (gyy - 26) * S, (gx + 26) * S, (gyy + 26) * S), 8 * S, outline=CONC_D, width=3 * S)
+            if k < n_x:
+                d.line(((gx - 18) * S, (gyy - 18) * S, (gx + 18) * S, (gyy + 18) * S), fill=GREEN, width=6 * S)
+                d.line(((gx + 18) * S, (gyy - 18) * S, (gx - 18) * S, (gyy + 18) * S), fill=GREEN, width=6 * S)
+        crack(d, 960, 600, 1300, seg(t, 0.6, 1.9), seed=5, w=6)
+        title(d, "BEBERAPA BULAN", seg(t, 0.0, 0.3))
+    elif KIND == "tampal":       # crack -> ditampal -> crack balik
+        R(d, (0, 560, W, 1340), fill=(240, 238, 232))
+        rnd = random.Random(2)
+        for _ in range(500):
+            x, y = rnd.uniform(0, W), rnd.uniform(560, 1340)
+            d.ellipse(((x - 2) * S, (y - 2) * S, (x + 2) * S, (y + 2) * S), fill=(225, 222, 215))
+        crack(d, 540, 600, 1300, 1.0, seed=9, w=9)
+        pa = seg(t, 0.3, 0.9)
+        if pa > 0:   # tampalan simen
+            d.rounded_rectangle((440 * S, 600 * S, 640 * S, (600 + 700 * pa) * S), 40 * S, fill=(214, 212, 205, 255))
+        label(d, 540, 960, "TAMPAL", seg(t, 0.6, 0.9) * (1 - seg(t, 1.3, 1.5)), 50)
+        crack(d, 545, 600, 1300, seg(t, 1.4, 2.2), seed=13, w=8)
+        crack(d, 600, 760, 1050, seg(t, 1.7, 2.3), seed=21, w=5)
+        label(d, 540, 960, "CRACK BALIK", seg(t, 1.9, 2.2), 50)
+        title(d, "TAMPAL JE?", seg(t, 0.0, 0.3))
+    elif KIND == "step1":        # salah vs betul
+        title(d, "STEP PERTAMA", seg(t, 0.0, 0.3))
+        for k, (txt, ok, a) in enumerate((("Panggil kontraktor terus", False, 0.2), ("Arkitek & engineer\ncek struktur tanah", True, 1.0))):
+            p = seg(t, a, a + 0.4)
+            if p <= 0: continue
+            y0 = 620 + k * 330 + (1 - p) * 40
+            fillc = (232, 230, 226) if not ok else GREEN
+            d.rounded_rectangle((110 * S, y0 * S, 970 * S, (y0 + 250) * S), 30 * S, fill=fillc + (int(255 * p),))
+            tc = (110, 110, 110) if not ok else (255, 255, 255)
+            d.multiline_text((230 * S, (y0 + 125) * S), txt, font=F("ExtraBold", 44), fill=tc + (int(255 * p),), anchor="lm", spacing=10 * S)
+            cx, cy = 170, y0 + 125
+            if ok:
+                d.line(((cx - 22) * S, cy * S, (cx - 5) * S, (cy + 22) * S, (cx + 28) * S, (cy - 24) * S), fill=(255, 255, 255, int(255 * p)), width=12 * S, joint="curve")
+            else:
+                for s1 in (1, -1):
+                    d.line(((cx - 22) * S, (cy - 22 * s1) * S, (cx + 22) * S, (cy + 22 * s1) * S), fill=(110, 110, 110, int(255 * p)), width=10 * S)
+                sp = seg(t, 0.6, 0.9)   # garis potong
+                if sp > 0:
+                    d.line((225 * S, cy * S, (225 + 690 * sp) * S, cy * S), fill=(110, 110, 110), width=6 * S)
     elif KIND in ("mendap", "ikutpelan"):
         gy = 1010; ok = KIND == "ikutpelan"
         y = gy
