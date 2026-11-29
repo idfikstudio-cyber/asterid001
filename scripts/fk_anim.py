@@ -264,18 +264,19 @@ def frame(t):
         a = seg(t, 0.15, 0.45)
         if a > 0:   # bubble kita (hijau muda, kanan)
             y = py0 + 200 + (1 - a) * 30
-            d.rounded_rectangle(((px0 + 120) * S, y * S, (px1 - 40) * S, (y + 150) * S), 24 * S, fill=(214, 236, 214, int(255 * a)))
+            d.rounded_rectangle(((px0 + 120) * S, y * S, (px1 - 40) * S, (y + 175) * S), 24 * S, fill=(214, 236, 214, int(255 * a)))
             d.multiline_text(((px0 + 145) * S, (y + 24) * S), "Rumah saya crack lah,\nhari tu awak buat", font=F("SemiBold", 40),
                              fill=(30, 30, 30, int(255 * a)), spacing=8 * S)
-        typing = 0.7 <= t < 1.6
-        if typing:   # "..." sedang menaip, berkelip
-            y = py0 + 420
-            d.rounded_rectangle(((px0 + 40) * S, y * S, (px0 + 200) * S, (y + 80) * S), 24 * S, fill=(255, 255, 255))
-            for k in range(3):
-                on = int(t * 6 + k) % 3 == 0
-                cx = px0 + 80 + k * 40
-                d.ellipse(((cx - 10) * S, (y + 30) * S, (cx + 10) * S, (y + 50) * S), fill=(120, 120, 120) if on else (190, 190, 190))
-        label(d, 540, 1200, "tiada balasan…", seg(t, 1.6, 1.9), 44)
+        if a > 0:   # tanda tick: kelabu (dihantar) -> biru (seen) pada 0.8 s, tiada balasan
+            y = py0 + 200
+            seen = t >= 0.8
+            tc = (52, 183, 241) if seen else (150, 150, 150)
+            for dx in (0, 22):
+                x0 = px1 - 120 + dx; yb = y + 148
+                d.line(((x0) * S, (yb) * S, (x0 + 12) * S, (yb + 12) * S, (x0 + 34) * S, (yb - 14) * S), fill=tc + (int(255 * a),), width=6 * S, joint="curve")
+            if seen:
+                d.text(((px1 - 132) * S, (y + 146) * S), "Seen", font=F("SemiBold", 28), fill=(52, 140, 200), anchor="rm")
+        label(d, 540, 1200, "tiada balasan…", seg(t, 1.3, 1.6), 44)
         title(d, "NAK GADUH PULA", seg(t, 0.0, 0.3))
     elif KIND == "loop":         # crack -> tampal -> crack -> tampal (tak berhenti)
         cx, cy, r = 540, 920, 300

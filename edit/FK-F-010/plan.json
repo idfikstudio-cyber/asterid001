@@ -138,6 +138,30 @@
    "why": "'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)"
   },
   {
+   "s": 69.9,
+   "e": 71.8,
+   "clip": "an_siapa",
+   "type": "video",
+   "src": "Animasi ilustrasi: TANGGUNG AKIBAT (rumah crack → SIAPA TANGGUNG? → KITA)",
+   "why": "'Tapi lepas tu kita yang tanggung akibat'"
+  },
+  {
+   "s": 71.9,
+   "e": 74.0,
+   "clip": "an_chat",
+   "type": "video",
+   "src": "Animasi ilustrasi: NAK GADUH PULA (chat ‘Rumah saya crack lah, hari tu awak buat’ → Seen bluetick → tiada balasan)",
+   "why": "'Dan nak gaduh dengan dia lepas tu pula'"
+  },
+  {
+   "s": 87.0,
+   "e": 89.2,
+   "clip": "an_cektanah",
+   "type": "video",
+   "src": "Animasi ilustrasi: CEK DULU (kanta pembesar menyusur lapisan tanah)",
+   "why": "'Cek dulu struktur tanah tu macam mana'"
+  },
+  {
    "s": 89.3,
    "e": 92.3,
    "clip": "an_mendap",
@@ -527,6 +551,18 @@
   },
   {
    "t": 62.580000000000005,
+   "f": "softwhoosh"
+  },
+  {
+   "t": 69.78,
+   "f": "softwhoosh"
+  },
+  {
+   "t": 71.78,
+   "f": "softwhoosh"
+  },
+  {
+   "t": 86.88,
    "f": "softwhoosh"
   },
   {
