@@ -239,6 +239,74 @@ def frame(t):
                 sp = seg(t, 0.6, 0.9)   # garis potong
                 if sp > 0:
                     d.line((225 * S, cy * S, (225 + 690 * sp) * S, cy * S), fill=(110, 110, 110), width=6 * S)
+    elif KIND == "siapa":        # rumah crack (kiri) -> SIAPA TANGGUNG? -> KITA (orang, kanan)
+        gy = 1180
+        R(d, (0, gy, W, gy + 300), fill=SOIL_TOP)
+        R(d, (0, gy - 14, W, gy), fill=(150, 170, 120))
+        house(d, 110, 560, gy, 300)
+        crack(d, 330, gy - 290, gy - 10, 1.0, seed=4, w=8)
+        crack(d, 470, gy - 230, gy - 90, 1.0, seed=8, w=5)
+        label(d, 540, 620, "SIAPA TANGGUNG?", seg(t, 0.2, 0.5), 50)
+        a = seg(t, 0.7, 1.1)   # orang (pemilik rumah) muncul
+        if a > 0:
+            px, c = 820, GREEN + (int(255 * a),)
+            d.ellipse(((px - 55) * S, 880 * S, (px + 55) * S, 990 * S), fill=c)
+            d.rounded_rectangle(((px - 95) * S, 1005 * S, (px + 95) * S, (gy - 2) * S), 60 * S, fill=c)
+        label(d, 820, 760, "KITA", seg(t, 1.1, 1.4), 64)
+        title(d, "TANGGUNG AKIBAT", seg(t, 0.0, 0.3))
+    elif KIND == "chat":         # chat tak berjawab (ayat Farhan sendiri dari 0:25)
+        px0, py0, px1, py1 = 190, 560, 890, 1320
+        d.rounded_rectangle((px0 * S, py0 * S, px1 * S, py1 * S), 60 * S, fill=(30, 32, 33))
+        d.rounded_rectangle(((px0 + 18) * S, (py0 + 18) * S, (px1 - 18) * S, (py1 - 18) * S), 46 * S, fill=(236, 229, 221))
+        R(d, (px0 + 18, py0 + 60, px1 - 18, py0 + 150), fill=GREEN)
+        d.ellipse(((px0 + 50) * S, (py0 + 78) * S, (px0 + 104) * S, (py0 + 132) * S), fill=(200, 205, 200))
+        d.text(((px0 + 125) * S, (py0 + 105) * S), "Kontraktor", font=F("Bold", 40), fill=(255, 255, 255), anchor="lm")
+        a = seg(t, 0.15, 0.45)
+        if a > 0:   # bubble kita (hijau muda, kanan)
+            y = py0 + 200 + (1 - a) * 30
+            d.rounded_rectangle(((px0 + 120) * S, y * S, (px1 - 40) * S, (y + 150) * S), 24 * S, fill=(214, 236, 214, int(255 * a)))
+            d.multiline_text(((px0 + 145) * S, (y + 24) * S), "Rumah saya crack lah,\nhari tu awak buat", font=F("SemiBold", 40),
+                             fill=(30, 30, 30, int(255 * a)), spacing=8 * S)
+        typing = 0.7 <= t < 1.6
+        if typing:   # "..." sedang menaip, berkelip
+            y = py0 + 420
+            d.rounded_rectangle(((px0 + 40) * S, y * S, (px0 + 200) * S, (y + 80) * S), 24 * S, fill=(255, 255, 255))
+            for k in range(3):
+                on = int(t * 6 + k) % 3 == 0
+                cx = px0 + 80 + k * 40
+                d.ellipse(((cx - 10) * S, (y + 30) * S, (cx + 10) * S, (y + 50) * S), fill=(120, 120, 120) if on else (190, 190, 190))
+        label(d, 540, 1200, "tiada balasan…", seg(t, 1.6, 1.9), 44)
+        title(d, "NAK GADUH PULA", seg(t, 0.0, 0.3))
+    elif KIND == "loop":         # crack -> tampal -> crack -> tampal (tak berhenti)
+        cx, cy, r = 540, 920, 300
+        d.ellipse(((cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S), outline=CONC_D, width=8 * S)
+        ang = t * 300
+        th = math.radians(-90 + ang)
+        x, y = cx + r * math.cos(th), cy + r * math.sin(th)
+        d.ellipse(((x - 18) * S, (y - 18) * S, (x + 18) * S, (y + 18) * S), fill=GREEN)
+        for k, txt in enumerate(("CRACK", "TAMPAL", "CRACK", "TAMPAL")):
+            th = math.radians(-90 + k * 90)
+            x, y = cx + r * math.cos(th), cy + r * math.sin(th)
+            act = int((ang % 360) // 90) == k
+            f = F("ExtraBold", 40)
+            l, tp, rr, b = d.textbbox((x * S, y * S), txt, font=f, anchor="mm")
+            pad = 18 * S
+            d.rounded_rectangle((l - pad, tp - pad, rr + pad, b + pad), 16 * S, fill=GREEN if act else (226, 223, 217))
+            d.text((x * S, y * S), txt, font=f, fill=(255, 255, 255) if act else (100, 100, 100), anchor="mm")
+        d.text((cx * S, cy * S), "∞", font=F("Black", 220), fill=GREEN + (int(255 * seg(t, 0.4, 0.8)),), anchor="mm")
+        title(d, "CRACK SAMPAI BILA-BILA", seg(t, 0.0, 0.3))
+    elif KIND == "cektanah":     # kanta pembesar menyusur lapisan tanah
+        gy = 700
+        soil(d, gy, [(170, SOIL_TOP, "tanah atas"), (260, SOIL_SOFT, "tanah lembut"), (200, SOIL_HARD, "tanah keras")])
+        R(d, (0, gy - 14, W, gy), fill=(150, 170, 120))
+        p = seg(t, 0.2, 1.8)
+        mx, my = 300 + 480 * p, gy + 90 + 420 * p
+        rr = 110
+        d.ellipse(((mx - rr) * S, (my - rr) * S, (mx + rr) * S, (my + rr) * S), fill=(255, 255, 255, 70), outline=GREEN, width=14 * S)
+        d.line(((mx + rr * 0.7) * S, (my + rr * 0.7) * S, (mx + rr * 1.5) * S, (my + rr * 1.5) * S), fill=GREEN, width=26 * S)
+        d.text((mx * S, my * S), "?", font=F("Black", 110), fill=(255, 255, 255, 230), anchor="mm")
+        label(d, 540, 590, "CEK STRUKTUR TANAH", seg(t, 0.3, 0.6), 40)
+        title(d, "CEK DULU", seg(t, 0.0, 0.3))
     elif KIND in ("mendap", "ikutpelan"):
         gy = 1010; ok = KIND == "ikutpelan"
         y = gy
