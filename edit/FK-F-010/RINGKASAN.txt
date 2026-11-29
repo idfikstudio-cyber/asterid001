@@ -1,4 +1,4 @@
-RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v3)
+RINGKASAN EDIT — FK-F-010_Farhan_Rumah Crack Sebab Salah Step (preview v4)
 Brand: Fi-k Studio | Spokesperson: Farhan (Founder) | Tag skrip: TOFU
 Durasi: 135.8 s (1 s thumbnail + 130.8 s isi + 4.0 s outro)
 DNA: fik-studio/CLAUDE.md v3.3
@@ -77,6 +77,9 @@ DNA: fik-studio/CLAUDE.md v3.3
    0:49.30–0:52.30  B-roll: Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) (video, 3.0 s) pada 'Berapa piling, ketebalan piling yang dia nak kena tanam'
    0:52.90–0:55.60  B-roll: Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap, BERAPA TEBAL?) (video, 2.7 s) pada 'berapa tebal dia punya beam, ground beam dia'
    1:03.70–1:06.40  B-roll: B-ROLL/Video Onprogress/IMG_9306.MOV (video, 2.7 s) pada 'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)
+   1:10.90–1:12.80  B-roll: Animasi ilustrasi: TANGGUNG AKIBAT (rumah crack → SIAPA TANGGUNG? → KITA) (video, 1.9 s) pada 'Tapi lepas tu kita yang tanggung akibat'
+   1:12.90–1:15.00  B-roll: Animasi ilustrasi: NAK GADUH PULA (chat ‘Rumah saya crack lah, hari tu awak buat’ → Seen bluetick → tiada balasan) (video, 2.1 s) pada 'Dan nak gaduh dengan dia lepas tu pula'
+   1:28.00–1:30.20  B-roll: Animasi ilustrasi: CEK DULU (kanta pembesar menyusur lapisan tanah) (video, 2.2 s) pada 'Cek dulu struktur tanah tu macam mana'
    1:30.30–1:33.30  B-roll: Animasi ilustrasi: TANAH MENDAP (TANAH APA YE? extend tanpa piling atas bekas tanah sungai → mendap → crack) (video, 3.0 s) pada 'bekas tanah sungai ke, tanah mendap ke'
    1:36.66–1:40.70  Teks besar: “1. ARKITEK & ENGINEER 2. BARU EXTEND” (hijau #304945, stroke putih)
    1:36.66–1:53.20  Tajuk poin: Kotak hijau atas: “FLOW YANG BETUL”
@@ -97,6 +100,9 @@ DNA: fik-studio/CLAUDE.md v3.3
    0:49.18  SFX whoosh lembut
    0:52.78  SFX whoosh lembut
    1:03.58  SFX whoosh lembut
+   1:10.78  SFX whoosh lembut
+   1:12.78  SFX whoosh lembut
+   1:27.88  SFX whoosh lembut
    1:30.18  SFX whoosh lembut
    1:36.66  SFX pop lembut
    1:40.98  SFX whoosh lembut
@@ -117,6 +123,9 @@ DNA: fik-studio/CLAUDE.md v3.3
    0:49.30  'Berapa piling, ketebalan piling yang dia nak kena tanam' → Animasi ilustrasi: BERAPA PILING? (piling ditanam ke tanah keras, dalam & ketebalan) → 'Berapa piling, ketebalan piling yang dia nak kena tanam'
    0:52.90  'berapa tebal dia punya beam, ground beam dia' → Animasi ilustrasi: GROUND BEAM (sangkar besi → konkrit atas pile cap, BERAPA TEBAL?) → 'berapa tebal dia punya beam, ground beam dia'
    1:03.70  'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' → B-ROLL/Video Onprogress/IMG_9306.MOV → 'Oh boleh buat, ini akan tambah ni. Besi dia akan buat besar' (perbincangan di tapak)
+   1:10.90  'Tapi lepas tu kita yang tanggung akibat' → Animasi ilustrasi: TANGGUNG AKIBAT (rumah crack → SIAPA TANGGUNG? → KITA) → 'Tapi lepas tu kita yang tanggung akibat'
+   1:12.90  'Dan nak gaduh dengan dia lepas tu pula' → Animasi ilustrasi: NAK GADUH PULA (chat ‘Rumah saya crack lah, hari tu awak buat’ → Seen bluetick → tiada balasan) → 'Dan nak gaduh dengan dia lepas tu pula'
+   1:28.00  'Cek dulu struktur tanah tu macam mana' → Animasi ilustrasi: CEK DULU (kanta pembesar menyusur lapisan tanah) → 'Cek dulu struktur tanah tu macam mana'
    1:30.30  'bekas tanah sungai ke, tanah mendap ke' → Animasi ilustrasi: TANAH MENDAP (TANAH APA YE? extend tanpa piling atas bekas tanah sungai → mendap → crack) → 'bekas tanah sungai ke, tanah mendap ke'
    1:41.10  'diorang akan buat dokumen untuk submit dekat majlis' → B-ROLL/Video Onprogress/IMG_9330.MOV → 'diorang akan buat dokumen untuk submit dekat majlis' (pegang dokumen di tapak)
    1:50.30  'kena buat dulu, supaya rumah tu tak crack' → Animasi ilustrasi: IKUT PELAN ENGINEER (extend atas piling → tak crack) → 'kena buat dulu, supaya rumah tu tak crack'
@@ -138,6 +147,8 @@ DNA: fik-studio/CLAUDE.md v3.3
    #rumahcrack #extendrumah #renovaterumah #fikstudio #tipsrumah
 
 Perubahan (ikut komen Farhan):
+   - 3 animasi tambahan 1:06–1:30 (ikut storyboard): TANGGUNG AKIBAT (1:10.9), chat Seen bluetick tiada balasan (1:12.9), CEK DULU struktur tanah (1:28.0)
+   - C (crack sampai bila-bila) tidak dimasukkan ikut Farhan; 1:17–1:28 kekal muka Farhan
    - Piling: label “tanah lembut” tidak lagi terpotong oleh tiang (piling dialih ke kanan)
    - Ground beam: teks “berapa tebal?” yang bertindih dengan caption dialih ke atas → label “BERAPA TEBAL?”
    - Tanah mendap: tambah soalan “TANAH APA YE?” + “bekas tanah sungai? tanah mendap?”
