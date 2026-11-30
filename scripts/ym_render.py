@@ -81,6 +81,10 @@ def thumb_bg(fr, cfg):
     pm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(pm).rounded_rectangle((0, 0, cw - 1, ch - 1), 18, fill=255)
     card.paste(im.resize((cw, ch), Image.LANCZOS), (B, B), pm)
     card = card.rotate(cfg.get("rot", 0), resample=Image.BICUBIC, expand=True)
+    # QC: gambar mesti dalam zon crop feed paling ketat (1:1 tengah, y 420-1500) supaya tak terpotong di grid TikTok/IG
+    x1, y1 = cfg["x"] + card.width, cfg["y"] + card.height
+    assert cfg["x"] >= 40 and x1 <= 1040 and cfg["y"] >= 420 and y1 <= 1500, \
+        f"QC GAGAL: gambar thumbnail ({cfg['x']},{cfg['y']})-({x1},{y1}) di luar zon crop feed 1:1 (x 40-1040, y 420-1500)"
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sh = Image.new("RGBA", card.size, (0, 0, 0, 0)); sh.putalpha(card.split()[3].point(lambda a: int(a * 0.45)))
     lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (cfg["x"] + 8, cfg["y"] + 16))

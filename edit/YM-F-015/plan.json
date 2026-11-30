@@ -556,9 +556,9 @@
  "cta": "DM untuk keterangan lanjut",
  "thumb_bg": {
   "img": "src/ampuan.jpeg",
-  "x": 585,
-  "y": 150,
-  "w": 400,
+  "x": 640,
+  "y": 455,
+  "w": 320,
   "rot": 4
  }
 }
