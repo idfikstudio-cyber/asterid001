@@ -1,0 +1,168 @@
+{
+ "id": "YM-F-015",
+ "topik": "Berita Tengku Ampuan Pahang",
+ "tag": "TOFU",
+ "ver": "v1",
+ "status": "Preview v1 · tunggu komen",
+ "tarikh": "1 Dis 2026",
+ "edit_intro": "Ikut DNA Yuran.my v2. Video sudah ditrim oleh Farhan: isi 49.1 s digunakan penuh, tiada potongan. Thumbnail 1 s + isi 49.1 s + end card 1.5 s = 51.6 s. Ikut arahan Farhan: gambar Ampuan Pahang (B-ROLL) sebagai B-roll di awal tepat pada “Berita minggu ni, Tengku Ampuan Pahang bergurau”, dan petikan teks hantaran Astro AWANI (dari screenshot Berita Tengku Ampuan Pahang.PNG) pada “Yang ni yang saya baca dekat Astro Awani”. Kedua-duanya dengan pil atribusi sumber. Ditambah 2 B-roll rakaman skrin apps Yuran.my (log masuk, Unpaid Invoices) pada “Dalam apps, login saja… apa yang tertunggak”, dipapar sebagai kad di atas supaya caption tidak menutup skrin; e-mel, no. telefon, avatar dan jumlah RM diblur. Caption 1–3 perkataan (Inter Black, ganti Acumin Pro), kata kunci biru aksen #29ABE2.",
+ "seg": [
+  [
+   0,
+   1.0,
+   "Thumbnail",
+   "Hook BAGINDA PUN / TERTUNGGAK / RM2,450? atas frame Farhan"
+  ],
+  [
+   1.0,
+   10.0,
+   "Hook berita",
+   "“Ingat dah selesai…” → B-roll gambar Ampuan Pahang → label Farhan · Yuran.my → teks besar RM2,450"
+  ],
+  [
+   10.0,
+   14.7,
+   "Petikan Astro AWANI",
+   "Kad petikan teks hantaran Astro AWANI; “Baginda pun boleh terlepas tengok yuran”"
+  ],
+  [
+   14.7,
+   23.3,
+   "Masalah",
+   "Ibu bapa sibuk; yuran banyak jenis: bulanan, tahunan, transportation, aktiviti"
+  ],
+  [
+   23.3,
+   29.0,
+   "Tunggakan",
+   "Bertimbun bertahun; baru tahu masa nak ambil sijil"
+  ],
+  [
+   29.0,
+   35.6,
+   "Penyelesaian",
+   "Baki yuran kena nampak setiap masa; Yuran.my"
+  ],
+  [
+   35.6,
+   41.2,
+   "Apps",
+   "B-roll log masuk apps → Unpaid Invoices (tertunggak)"
+  ],
+  [
+   41.2,
+   50.1,
+   "CTA",
+   "Jangan biar yuran tertunggak banyak; DM untuk keterangan lanjut"
+  ],
+  [
+   50.1,
+   51.6,
+   "End card",
+   "Logo putih, Cara MUDAH Urus Yuran, Follow untuk tips urus yuran sekolah, hello@yuran.my"
+  ]
+ ],
+ "done": [
+  [
+   "Footage sudah ditrim",
+   "Isi tidak dipotong (49.1 s penuh); tiada senyap > 0.3 s dibuang.",
+   null
+  ],
+  [
+   "B-roll awal: Ampuan Pahang.jpeg",
+   "Kad penuh gambar + tajuk berita, 2.8 s, atas “Berita minggu ni, Tengku Ampuan Pahang bergurau”. Baris hook pertama (“Ingat dah selesai dah semuanya”) tidak ditutup.",
+   2.66
+  ],
+  [
+   "Petikan Astro AWANI",
+   "Teks hantaran Astro AWANI (dari Berita Tengku Ampuan Pahang.PNG) sebagai kad, 3.0 s, atas “Yang ni yang saya baca dekat Astro Awani”.",
+   11.02
+  ],
+  [
+   "Angka tepat",
+   "RM2,450 dipapar besar 1.6 s, sama seperti disebut dan seperti dalam berita Astro AWANI.",
+   9.1
+  ],
+  [
+   "Privasi",
+   "B-roll apps: e-mel log masuk, no. telefon organisasi, avatar pengguna dan semua jumlah RM invois diblur. Data ialah akaun demo (Sek Integrasi Demo).",
+   35.66
+  ],
+  [
+   "Logo ikut guideline",
+   "End card: Logo Yuran White atas latar biru #2A3B8F, tiada shadow, tiada watermark, tiada logo di awal video.",
+   50.1
+  ],
+  [
+   "Audio",
+   "−14.1 LUFS, true peak −1.6 dBTP; muzik 23 dB bawah suara dengan ducking.",
+   null
+  ],
+  [
+   "Tiada aset brand lain",
+   "Tiada aset Fi-k Studio / Aster.",
+   null
+  ]
+ ],
+ "todo": [
+  [
+   "Perkataan kabur: “BULANAN, TAHUNAN”",
+   "Transkrip dengar “Selama pula nak tahunan”. Saya tulis “Bulanan, tahunan”. Betul ke?",
+   18.52
+  ],
+  [
+   "Perkataan kabur: “BAGITAHU”",
+   "Transkrip dengar “balut”. Saya tulis “barulah kita nak bagitahu pada parents”.",
+   26.58
+  ],
+  [
+   "Perkataan kabur: “TAK NAK TERKEJUT-KEJUT BILA HUJUNG-HUJUNG TAHUN, ATAU HUJUNG-HUJUNG BULAN”",
+   "Transkrip kabur (“Ada nak terkejut-kejut, ujung-ujung tahu tak? Atau ujung-ujung mula”). Sila sahkan ayat sebenar.",
+   40.84
+  ],
+  [
+   "Perkataan kabur: “JANGAN BIARKAN YURAN KITA TERTUNGGAK”",
+   "Transkrip dengar “syaian/sayan kita”. Saya tulis “yuran kita”. Sila sahkan.",
+   45.08
+  ],
+  [
+   "CTA berbeza",
+   "Farhan sebut “DM untuk keterangan lanjut” (caption ikut). End card guna CTA TOFU DNA “Follow untuk tips urus yuran sekolah”. Nak tukar end card jadi “DM untuk keterangan lanjut”?",
+   50.1
+  ],
+  [
+   "Kandungan Astro AWANI & kerabat diraja",
+   "Gambar dan petikan dari Astro AWANI (ada logo Astro AWANI) serta kisah Tengku Ampuan Pahang digunakan dalam video brand. Atribusi sumber sudah dipapar. Sila pastikan selesa dari segi hak cipta & sensitiviti sebelum terbit.",
+   2.66
+  ],
+  [
+   "Durasi 51.6 s",
+   "Melebihi sasaran TOFU 20–45 s. Tidak dipotong kerana video sudah ditrim.",
+   null
+  ],
+  [
+   "Tiada video rujukan-gaya",
+   "Tiada rujukan-gaya-*.mp4 dalam BRAND/ Yuran.my (sama seperti video sebelum ini; diteruskan ikut DNA).",
+   null
+  ],
+  [
+   "Muzik dijana sendiri",
+   "Folder MUSIC/ Yuran.my kosong. Muzik korporat ringan dijana sendiri (bebas hak cipta).",
+   null
+  ],
+  [
+   "Preview MP4 belum di Drive",
+   "Alat Drive hadkan saiz muat naik; THUMB & RINGKASAN dimuat naik ke _PREVIEW, video preview ada di halaman ini.",
+   null
+  ]
+ ],
+ "tt": "Tengku Ampuan Pahang pun ingat yuran dah selesai, rupanya masih tertunggak RM2,450. Bayangkan ibu bapa yang sibuk dengan yuran bulanan, tahunan, transportation dan aktiviti. Dengan Yuran.my, baki yuran anak boleh tengok bila-bila masa dalam apps. DM untuk keterangan lanjut.",
+ "hs": "#yuranmy #yuransekolah #ibubapa #pengurusansekolah #yurantertunggak",
+ "ga": "        <h2>Warna dan audio</h2>\n        <h3>Bokeh &amp; kejernihan</h3>\n        <div class=\"tbl\"><table>\n          <thead><tr><th>Langkah</th><th>Nilai</th><th>Kesan</th></tr></thead>\n          <tbody>\n            <tr><td>Segmentasi orang</td><td class=\"n\">MediaPipe multiclass</td><td>Topeng Farhan setiap frame, tepi dilembutkan supaya tak nampak cut-out.</td></tr>\n            <tr><td>Blur latar</td><td class=\"n\">kernel cakera 9 px, berperingkat</td><td>Rak & lampu ungu di belakang kabur lembut (gaya guideline: depth of field), subjek kekal tajam.</td></tr>\n            <tr><td>Subjek jernih</td><td class=\"n\">bilateral + unsharp 0.30</td><td>Noise berkurang, muka & cermin mata lebih jelas.</td></tr>\n          </tbody></table></div>\n        <h3>Colour grade</h3>\n        <div class=\"tbl\"><table>\n          <thead><tr><th>Langkah</th><th>Nilai</th><th>Kesan</th></tr></thead>\n          <tbody>\n            <tr><td>Kecerahan</td><td class=\"n\">+0.015</td><td>Cerah sedikit.</td></tr>\n            <tr><td>Kontras</td><td class=\"n\">×1.04</td><td>Lebih jelas.</td></tr>\n            <tr><td>Saturasi</td><td class=\"n\">×1.03</td><td>Tiada anjakan hue: warna kulit asli Farhan dikekalkan (lampu ungu tidak dikuatkan).</td></tr>\n          </tbody></table></div>\n        <h3>Audio</h3>\n        <div class=\"tbl\"><table>\n          <thead><tr><th>Langkah</th><th>Kesan</th></tr></thead>\n          <tbody>\n            <tr><td>High-pass 70 Hz + noise reduction ringan (8 dB)</td><td>Buang dengung bilik tanpa suara jadi “robot”.</td></tr>\n            <tr><td>Muzik</td><td>Korporat ringan & tenang (D major, 84 bpm) dijana sendiri, bebas hak cipta, kerana folder MUSIC/ kosong. Ditetapkan 23 dB bawah suara + ducking (sidechain) semasa Farhan bercakap.</td></tr>\n            <tr><td>SFX</td><td>Pop lembut pada RM2,450, whoosh lembut setiap B-roll.</td></tr>\n            <tr><td>Loudness akhir</td><td>−14.1 LUFS, true peak −1.6 dBTP.</td></tr>\n          </tbody></table></div>",
+ "ga_txt": [
+  "Bokeh lembut pada latar (MediaPipe), subjek dijernihkan (bilateral + unsharp 0.30).",
+  "Grade: kecerahan +0.015, kontras ×1.04, saturasi ×1.03; tiada anjakan hue, warna kulit asli dikekalkan.",
+  "Audio: high-pass 70 Hz, denoise ringan 8 dB, -14.1 LUFS, true peak -1.6 dBTP.",
+  "Muzik dijana sendiri (MUSIC/ kosong), 23 dB bawah suara + ducking."
+ ]
+}

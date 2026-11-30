@@ -37,11 +37,11 @@ else:
     bg = im.resize((int(iw * bgs) + 2, int(ih * bgs) + 2), Image.LANCZOS)
     bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
     bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(40))).enhance(0.72)
-    cw = 940; chh = int(ih * cw / iw)
+    cw = int(__import__("os").environ.get("CARD_W", 940)); chh = int(ih * cw / iw)
     card = im.resize((cw * 2, chh * 2), Image.LANCZOS)   # 2x untuk zoom tanpa pecah
     mask = Image.new("L", card.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, *card.size), 56, fill=255)
     sh = Image.new("L", (W, H), 0)
-    cx, cy = W / 2, int(H * 0.44)                        # tengah skrin (permintaan Farhan), atas caption
+    cx, cy = W / 2, int(H * float(__import__("os").environ.get("CARD_CY", 0.44)))                        # tengah skrin (permintaan Farhan), atas caption
     ImageDraw.Draw(sh).rounded_rectangle((cx - cw / 2, cy - chh / 2 + 18, cx + cw / 2, cy + chh / 2 + 18), 28, fill=150)
     sh = sh.filter(ImageFilter.GaussianBlur(24))
     base = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), bg, sh)

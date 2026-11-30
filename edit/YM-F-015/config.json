@@ -1,0 +1,137 @@
+{
+ "id": "YM-F-015",
+ "topik": "Berita Tengku Ampuan Pahang",
+ "tag": "TOFU",
+ "src_dur": 49.11,
+ "thumb_t": 4.4,
+ "face": [
+  540,
+  800
+ ],
+ "hook_lines": [
+  {
+   "text": "BAGINDA PUN",
+   "y": 1150,
+   "style": "HookW"
+  },
+  {
+   "text": "TERTUNGGAK",
+   "y": 1280,
+   "style": "HookW"
+  },
+  {
+   "text": "RM2,450?",
+   "y": 1450,
+   "style": "HookK"
+  }
+ ],
+ "fix_at": {
+  "4.18": "Baginda",
+  "11.84": "Baginda",
+  "13.02": "tengok",
+  "15.98": "",
+  "17.52": "Bulanan,",
+  "17.62": "",
+  "17.88": "",
+  "23.14": "bertimbun.",
+  "24.30": "sijil,",
+  "25.58": "bagitahu",
+  "31.22": "Yuran.my,",
+  "31.48": "",
+  "35.04": "apps,",
+  "39.52": "bayar.",
+  "39.84": "Tak",
+  "40.94": "bila hujung",
+  "41.48": "tahun,",
+  "41.66": "",
+  "42.18": "hujung",
+  "42.58": "bulan.",
+  "44.08": "yuran",
+  "47.32": "",
+  "8.10": "RM2,450.",
+  "41.28": "-hujung",
+  "42.40": "-hujung",
+  "47.26": "lah."
+ },
+ "key": [
+  "RM2,450",
+  "TERTUNGGAK",
+  "TUNGGAK",
+  "BAKI",
+  "YURAN.MY",
+  "TERKEJUT",
+  "TERKEJUT-KEJUT",
+  "SIJIL"
+ ],
+ "label": {
+  "s": 4.6,
+  "e": 7.6,
+  "text": "Farhan · Yuran.my"
+ },
+ "nums": [
+  {
+   "s": 8.1,
+   "e": 9.75,
+   "text": "RM2,450"
+  }
+ ],
+ "tags": [
+  {
+   "s": 1.66,
+   "e": 4.5,
+   "text": "Sumber: Astro AWANI, 29 Nov 2026"
+  },
+  {
+   "s": 10.02,
+   "e": 13.0,
+   "text": "Petikan: Astro AWANI"
+  },
+  {
+   "s": 34.66,
+   "e": 37.3,
+   "text": "Apps Yuran.my (data demo)"
+  },
+  {
+   "s": 37.4,
+   "e": 40.25,
+   "text": "Invois tertunggak (data diblur)"
+  }
+ ],
+ "broll": [
+  {
+   "s": 1.66,
+   "e": 4.5,
+   "clip": "b1",
+   "src": "B-ROLL/Ampuan Pahang.jpeg",
+   "type": "image",
+   "why": "'Berita minggu ni, Tengku Ampuan Pahang bergurau' (B-roll awal, arahan Farhan)"
+  },
+  {
+   "s": 10.02,
+   "e": 13.0,
+   "clip": "b2",
+   "src": "B-ROLL/Berita Tengku Ampuan Pahang.PNG (petikan teks hantaran Astro AWANI)",
+   "type": "image",
+   "why": "'Yang ni yang saya baca dekat Astro Awani' (petikan berita, arahan Farhan)"
+  },
+  {
+   "s": 34.66,
+   "e": 37.3,
+   "clip": "b3",
+   "src": "B-ROLL/paparan apps yuran.my.mp4 @3:17.6 (skrin login; e-mel & no. telefon diblur)",
+   "type": "video",
+   "why": "'Dalam apps, login saja'"
+  },
+  {
+   "s": 37.4,
+   "e": 40.25,
+   "clip": "b4",
+   "src": "B-ROLL/paparan apps yuran.my.mp4 @3:40.5 (Home › Unpaid Invoices, zoom callout; avatar & jumlah RM diblur)",
+   "type": "image",
+   "why": "'apa yang tertunggak, apa yang belum bayar'"
+  }
+ ],
+ "end_card": 1.5,
+ "cta": "Follow untuk tips urus yuran sekolah",
+ "perlu_semak": []
+}

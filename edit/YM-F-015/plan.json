@@ -1,0 +1,552 @@
+{
+ "offset": 1.0,
+ "thumb_t": 4.4,
+ "face": [
+  540,
+  800
+ ],
+ "src_dur": 49.11,
+ "end_card": 1.5,
+ "total": 51.61,
+ "hook": "BAGINDA PUN TERTUNGGAK RM2,450?",
+ "label": {
+  "s": 4.6,
+  "e": 7.6,
+  "text": "Farhan · Yuran.my"
+ },
+ "nums": [
+  {
+   "s": 8.1,
+   "e": 9.75,
+   "text": "RM2,450"
+  }
+ ],
+ "broll": [
+  {
+   "s": 1.66,
+   "e": 4.5,
+   "clip": "b1",
+   "src": "B-ROLL/Ampuan Pahang.jpeg",
+   "type": "image",
+   "why": "'Berita minggu ni, Tengku Ampuan Pahang bergurau' (B-roll awal, arahan Farhan)"
+  },
+  {
+   "s": 10.02,
+   "e": 13.0,
+   "clip": "b2",
+   "src": "B-ROLL/Berita Tengku Ampuan Pahang.PNG (petikan teks hantaran Astro AWANI)",
+   "type": "image",
+   "why": "'Yang ni yang saya baca dekat Astro Awani' (petikan berita, arahan Farhan)"
+  },
+  {
+   "s": 34.66,
+   "e": 37.3,
+   "clip": "b3",
+   "src": "B-ROLL/paparan apps yuran.my.mp4 @3:17.6 (skrin login; e-mel & no. telefon diblur)",
+   "type": "video",
+   "why": "'Dalam apps, login saja'"
+  },
+  {
+   "s": 37.4,
+   "e": 40.25,
+   "clip": "b4",
+   "src": "B-ROLL/paparan apps yuran.my.mp4 @3:40.5 (Home › Unpaid Invoices, zoom callout; avatar & jumlah RM diblur)",
+   "type": "image",
+   "why": "'apa yang tertunggak, apa yang belum bayar'"
+  }
+ ],
+ "tags": [
+  {
+   "s": 1.66,
+   "e": 4.5,
+   "text": "Sumber: Astro AWANI, 29 Nov 2026"
+  },
+  {
+   "s": 10.02,
+   "e": 13.0,
+   "text": "Petikan: Astro AWANI"
+  },
+  {
+   "s": 34.66,
+   "e": 37.3,
+   "text": "Apps Yuran.my (data demo)"
+  },
+  {
+   "s": 37.4,
+   "e": 40.25,
+   "text": "Invois tertunggak (data diblur)"
+  }
+ ],
+ "zoom": [
+  {
+   "s": 0.0,
+   "e": 4.14,
+   "z0": 1.0,
+   "z1": 1.12
+  },
+  {
+   "s": 4.18,
+   "e": 9.6,
+   "z0": 1.12,
+   "z1": 1.0
+  },
+  {
+   "s": 10.02,
+   "e": 13.56,
+   "z0": 1.0,
+   "z1": 1.12
+  },
+  {
+   "s": 13.74,
+   "e": 17.44,
+   "z0": 1.12,
+   "z1": 1.0
+  },
+  {
+   "s": 17.52,
+   "e": 22.22,
+   "z0": 1.0,
+   "z1": 1.12
+  },
+  {
+   "s": 22.36,
+   "e": 28.08,
+   "z0": 1.12,
+   "z1": 1.0
+  },
+  {
+   "s": 28.08,
+   "e": 34.54,
+   "z0": 1.0,
+   "z1": 1.12
+  },
+  {
+   "s": 34.66,
+   "e": 39.74,
+   "z0": 1.12,
+   "z1": 1.0
+  },
+  {
+   "s": 39.84,
+   "e": 42.78,
+   "z0": 1.0,
+   "z1": 1.12
+  },
+  {
+   "s": 42.8,
+   "e": 48.92,
+   "z0": 1.12,
+   "z1": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "t": 8.1,
+   "f": "pop"
+  },
+  {
+   "t": 1.54,
+   "f": "whoosh"
+  },
+  {
+   "t": 9.9,
+   "f": "whoosh"
+  },
+  {
+   "t": 34.54,
+   "f": "whoosh"
+  },
+  {
+   "t": 37.28,
+   "f": "whoosh"
+  }
+ ],
+ "chunks": [
+  {
+   "text": "INGAT DAH",
+   "s": 0.0,
+   "e": 0.68
+  },
+  {
+   "text": "SELESAI DAH",
+   "s": 0.68,
+   "e": 1.14
+  },
+  {
+   "text": "SEMUANYA",
+   "s": 1.14,
+   "e": 1.66
+  },
+  {
+   "text": "BERITA MINGGU",
+   "s": 1.66,
+   "e": 2.4
+  },
+  {
+   "text": "NI",
+   "s": 2.4,
+   "e": 2.64
+  },
+  {
+   "text": "TENGKU AMPUAN",
+   "s": 2.64,
+   "e": 3.26
+  },
+  {
+   "text": "PAHANG BERGURAU",
+   "s": 3.26,
+   "e": 4.18
+  },
+  {
+   "text": "BAGINDA INGATKAN",
+   "s": 4.18,
+   "e": 4.94
+  },
+  {
+   "text": "YURAN DAH",
+   "s": 4.94,
+   "e": 5.42
+  },
+  {
+   "text": "SELESAI DAH",
+   "s": 5.42,
+   "e": 6.16
+  },
+  {
+   "text": "RUPANYA ADA",
+   "s": 6.16,
+   "e": 6.92
+  },
+  {
+   "text": "MASIH",
+   "s": 6.92,
+   "e": 7.18
+  },
+  {
+   "text": "TERTUNGGAK",
+   "s": 7.18,
+   "e": 7.64
+  },
+  {
+   "text": "SEBANYAK",
+   "s": 7.64,
+   "e": 8.1
+  },
+  {
+   "text": "RM2,450",
+   "s": 8.1,
+   "e": 9.719999999999999
+  },
+  {
+   "text": "YANG NI YANG",
+   "s": 10.02,
+   "e": 10.34
+  },
+  {
+   "text": "SAYA BACA DEKAT",
+   "s": 10.34,
+   "e": 10.88
+  },
+  {
+   "text": "ASTRO AWANI LAH",
+   "s": 10.88,
+   "e": 11.6
+  },
+  {
+   "text": "YA",
+   "s": 11.6,
+   "e": 11.84
+  },
+  {
+   "text": "BAGINDA PUN",
+   "s": 11.84,
+   "e": 12.44
+  },
+  {
+   "text": "BOLEH TERLEPAS",
+   "s": 12.44,
+   "e": 13.02
+  },
+  {
+   "text": "TENGOK YURAN",
+   "s": 13.02,
+   "e": 13.74
+  },
+  {
+   "text": "INI KAN KITA",
+   "s": 13.74,
+   "e": 14.44
+  },
+  {
+   "text": "IBU BAPA NI",
+   "s": 14.68,
+   "e": 15.5
+  },
+  {
+   "text": "SIBUK",
+   "s": 15.5,
+   "e": 16.16
+  },
+  {
+   "text": "YURAN PULA",
+   "s": 16.16,
+   "e": 16.8
+  },
+  {
+   "text": "BANYAK JENIS",
+   "s": 16.8,
+   "e": 17.52
+  },
+  {
+   "text": "BULANAN",
+   "s": 17.52,
+   "e": 17.740000000000002
+  },
+  {
+   "text": "TAHUNAN",
+   "s": 18.04,
+   "e": 19.18
+  },
+  {
+   "text": "TRANSPORTATION",
+   "s": 19.18,
+   "e": 19.82
+  },
+  {
+   "text": "AKTIVITI",
+   "s": 20.56,
+   "e": 21.54
+  },
+  {
+   "text": "MACAM-MACAM",
+   "s": 21.54,
+   "e": 22.36
+  },
+  {
+   "text": "TAHUN-TAHUN DAH",
+   "s": 22.36,
+   "e": 23.14
+  },
+  {
+   "text": "BERTIMBUN",
+   "s": 23.14,
+   "e": 23.6
+  },
+  {
+   "text": "MASA NAK AMBIL",
+   "s": 23.6,
+   "e": 24.3
+  },
+  {
+   "text": "SIJIL",
+   "s": 24.3,
+   "e": 24.68
+  },
+  {
+   "text": "BARULAH KITA NAK",
+   "s": 24.68,
+   "e": 25.58
+  },
+  {
+   "text": "BAGITAHU PADA",
+   "s": 25.58,
+   "e": 26.0
+  },
+  {
+   "text": "PARENTS YANG",
+   "s": 26.0,
+   "e": 26.7
+  },
+  {
+   "text": "ANAK DIA NI",
+   "s": 26.7,
+   "e": 27.44
+  },
+  {
+   "text": "ADA",
+   "s": 27.44,
+   "e": 27.72
+  },
+  {
+   "text": "TUNGGAK",
+   "s": 27.72,
+   "e": 28.08
+  },
+  {
+   "text": "SEBAB TU",
+   "s": 28.08,
+   "e": 28.76
+  },
+  {
+   "text": "BAKI",
+   "s": 28.76,
+   "e": 29.08
+  },
+  {
+   "text": "YURAN KENA",
+   "s": 29.08,
+   "e": 29.72
+  },
+  {
+   "text": "NAMPAK SETIAP",
+   "s": 29.72,
+   "e": 30.64
+  },
+  {
+   "text": "MASA",
+   "s": 30.64,
+   "e": 30.98
+  },
+  {
+   "text": "DENGAN",
+   "s": 30.98,
+   "e": 31.22
+  },
+  {
+   "text": "YURAN.MY",
+   "s": 31.22,
+   "e": 31.6
+  },
+  {
+   "text": "IBU BAPA BOLEH",
+   "s": 32.16,
+   "e": 32.78
+  },
+  {
+   "text": "NAMPAK",
+   "s": 32.78,
+   "e": 33.14
+  },
+  {
+   "text": "BAKI",
+   "s": 33.14,
+   "e": 33.58
+  },
+  {
+   "text": "YURAN UNTUK ANAK",
+   "s": 33.58,
+   "e": 34.32
+  },
+  {
+   "text": "DIA",
+   "s": 34.32,
+   "e": 34.66
+  },
+  {
+   "text": "DALAM APPS",
+   "s": 34.66,
+   "e": 35.46
+  },
+  {
+   "text": "LOGIN SAJA",
+   "s": 35.46,
+   "e": 36.34
+  },
+  {
+   "text": "BILA-BILA BOLEH",
+   "s": 36.34,
+   "e": 37.28
+  },
+  {
+   "text": "TENGOK APA YANG",
+   "s": 37.28,
+   "e": 38.28
+  },
+  {
+   "text": "TERTUNGGAK",
+   "s": 38.28,
+   "e": 38.84
+  },
+  {
+   "text": "APA YANG BELUM",
+   "s": 38.84,
+   "e": 39.52
+  },
+  {
+   "text": "BAYAR",
+   "s": 39.52,
+   "e": 39.84
+  },
+  {
+   "text": "TAK NAK",
+   "s": 39.84,
+   "e": 40.26
+  },
+  {
+   "text": "TERKEJUT-KEJUT",
+   "s": 40.26,
+   "e": 40.94
+  },
+  {
+   "text": "BILA HUJUNG-HUJUNG",
+   "s": 40.94,
+   "e": 41.48
+  },
+  {
+   "text": "TAHUN",
+   "s": 41.48,
+   "e": 41.9
+  },
+  {
+   "text": "ATAU",
+   "s": 41.9,
+   "e": 42.18
+  },
+  {
+   "text": "HUJUNG-HUJUNG",
+   "s": 42.18,
+   "e": 42.58
+  },
+  {
+   "text": "BULAN",
+   "s": 42.58,
+   "e": 42.8
+  },
+  {
+   "text": "JANGAN BIARKAN",
+   "s": 42.8,
+   "e": 44.08
+  },
+  {
+   "text": "YURAN KITA",
+   "s": 44.08,
+   "e": 45.1
+  },
+  {
+   "text": "TERTUNGGAK",
+   "s": 45.1,
+   "e": 46.04
+  },
+  {
+   "text": "BANYAK",
+   "s": 46.04,
+   "e": 46.52
+  },
+  {
+   "text": "NANTI",
+   "s": 46.52,
+   "e": 46.82
+  },
+  {
+   "text": "TERKEJUT LAH",
+   "s": 46.82,
+   "e": 47.54
+  },
+  {
+   "text": "DM UNTUK",
+   "s": 47.54,
+   "e": 48.14
+  },
+  {
+   "text": "KETERANGAN",
+   "s": 48.14,
+   "e": 48.62
+  },
+  {
+   "text": "LANJUT",
+   "s": 48.62,
+   "e": 49.04
+  }
+ ],
+ "cta": "Follow untuk tips urus yuran sekolah"
+}
