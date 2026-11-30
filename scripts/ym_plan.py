@@ -109,7 +109,7 @@ open(f"{ED}/captions.ass", "w").write(hdr + "\n".join(ev) + "\n")
 
 plan = dict(offset=OFF, thumb_t=C["thumb_t"], face=C["face"], src_dur=SRC, end_card=END, total=OFF + SRC + END,
             hook=" ".join(h["text"] for h in C["hook_lines"]), label=LABEL, nums=NUMS, broll=BROLL, tags=TAGS,
-            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"])
+            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"], thumb_bg=C.get("thumb_bg"))
 json.dump(plan, open(f"{ED}/plan.json", "w"), ensure_ascii=False, indent=1)
 print(len(chunks), "chunks; total", round(plan["total"], 2))
 for c in chunks: print(f"{c['s']+OFF:6.2f} {c['text']}")

@@ -48,7 +48,7 @@ Dialogue: 2,0:00:19.04,0:00:20.18,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fs
 Dialogue: 2,0:00:20.18,0:00:20.82,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}TRANSPORTATION
 Dialogue: 2,0:00:21.56,0:00:22.54,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}AKTIVITI
 Dialogue: 2,0:00:22.54,0:00:23.36,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}MACAM-MACAM
-Dialogue: 2,0:00:23.36,0:00:24.14,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}TAHUN-TAHUN DAH
+Dialogue: 2,0:00:23.36,0:00:24.14,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}TAHU-TAHU DAH
 Dialogue: 2,0:00:24.14,0:00:24.60,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}BERTIMBUN
 Dialogue: 2,0:00:24.60,0:00:25.30,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}MASA NAK AMBIL
 Dialogue: 2,0:00:25.30,0:00:25.68,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}SIJIL{\c&H00FFFFFF&}
@@ -85,11 +85,12 @@ Dialogue: 2,0:00:42.90,0:00:43.18,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fs
 Dialogue: 2,0:00:43.18,0:00:43.58,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}HUJUNG-HUJUNG
 Dialogue: 2,0:00:43.58,0:00:43.80,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}BULAN
 Dialogue: 2,0:00:43.80,0:00:45.08,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}JANGAN BIARKAN
-Dialogue: 2,0:00:45.08,0:00:46.10,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}YURAN KITA
+Dialogue: 2,0:00:45.08,0:00:46.10,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}CLIENT KITA
 Dialogue: 2,0:00:46.10,0:00:47.04,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}TERTUNGGAK{\c&H00FFFFFF&}
 Dialogue: 2,0:00:47.04,0:00:47.52,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}BANYAK
 Dialogue: 2,0:00:47.52,0:00:47.82,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}NANTI
-Dialogue: 2,0:00:47.82,0:00:48.54,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}TERKEJUT{\c&H00FFFFFF&} LAH
+Dialogue: 2,0:00:47.82,0:00:48.32,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}TERKEJUT{\c&H00FFFFFF&} NAK
+Dialogue: 2,0:00:48.32,0:00:48.54,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}BAYAR
 Dialogue: 2,0:00:48.54,0:00:49.14,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}DM UNTUK
 Dialogue: 2,0:00:49.14,0:00:49.62,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KETERANGAN
 Dialogue: 2,0:00:49.62,0:00:50.04,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}LANJUT

@@ -1,4 +1,4 @@
-RINGKASAN EDIT — YM-F-015_Berita Tengku Ampuan Pahang (preview v1)
+RINGKASAN EDIT — YM-F-015_Berita Tengku Ampuan Pahang (preview v2)
 Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
 Durasi: 51.6 s (1 s thumbnail + 49.1 s isi + 1.5 s end card)
 DNA: yuran-my/CLAUDE.md v2
@@ -12,11 +12,11 @@ DNA: yuran-my/CLAUDE.md v2
    [0:11.02] Yang ni yang saya baca dekat Astro Awani lah ya. Baginda pun boleh terlepas tengok yuran.
    [0:14.74] Ini kan kita. Ibu bapa ni sibuk. yuran pula banyak jenis.
    [0:18.52] Bulanan, tahunan, transportation, aktiviti, macam-macam.
-   [0:23.36] Tahun-tahun dah bertimbun. Masa nak ambil sijil, barulah kita nak bagitahu pada parents yang anak dia ni ada tunggak.
+   [0:23.36] Tahu-tahu dah bertimbun. Masa nak ambil sijil, barulah kita nak bagitahu pada parents yang anak dia ni ada tunggak.
    [0:29.08] Sebab tu, baki yuran kena nampak setiap masa. Dengan Yuran.my, ibu bapa boleh nampak baki yuran untuk anak dia.
    [0:35.66] Dalam apps, login saja. Bila-bila boleh tengok apa yang tertunggak, apa yang belum bayar.
    [0:40.84] Tak nak terkejut-kejut, bila hujung-hujung tahun, Atau hujung-hujung bulan.
-   [0:43.80] Jangan biarkan yuran kita tertunggak banyak. Nanti terkejut lah. DM untuk keterangan lanjut.
+   [0:43.80] Jangan biarkan client kita tertunggak banyak. Nanti terkejut nak bayar. DM untuk keterangan lanjut.
 
 3) SFX, ANIMASI, B-ROLL, ZOOM (masa ikut video preview)
    Bokeh halus pada latar; subjek dijernihkan sedikit.
@@ -31,7 +31,7 @@ DNA: yuran-my/CLAUDE.md v2
    0:35.66–0:38.30  Tag: Pil kecil atas kiri “Apps Yuran.my (data demo)”
    0:38.40–0:41.25  B-roll: B-ROLL/paparan apps yuran.my.mp4 @3:40.5 (Home › Unpaid Invoices, zoom callout; avatar & jumlah RM diblur) (gambar, kad + zoom perlahan, 2.9 s) pada 'apa yang tertunggak, apa yang belum bayar'
    0:38.40–0:41.25  Tag: Pil kecil atas kiri “Invois tertunggak (data diblur)”
-   0:50.11–0:51.61  End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “Follow untuk tips urus yuran sekolah” + hello@yuran.my
+   0:50.11–0:51.61  End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “DM untuk keterangan lanjut” + hello@yuran.my
    0:02.54  SFX whoosh lembut
    0:09.10  SFX pop lembut
    0:10.90  SFX whoosh lembut
@@ -46,14 +46,12 @@ DNA: yuran-my/CLAUDE.md v2
    - Muzik dijana sendiri (MUSIC/ kosong), 23 dB bawah suara + ducking.
 
 4) CTA
-   Disebut: "DM untuk keterangan lanjut". End card: "Follow untuk tips urus yuran sekolah" + hello@yuran.my.
+   Disebut & end card: "DM untuk keterangan lanjut" + hello@yuran.my.
 
 5) PERLU SEMAK
    - Perkataan kabur: “BULANAN, TAHUNAN”: Transkrip dengar “Selama pula nak tahunan”. Saya tulis “Bulanan, tahunan”. Betul ke?
    - Perkataan kabur: “BAGITAHU”: Transkrip dengar “balut”. Saya tulis “barulah kita nak bagitahu pada parents”.
    - Perkataan kabur: “TAK NAK TERKEJUT-KEJUT BILA HUJUNG-HUJUNG TAHUN, ATAU HUJUNG-HUJUNG BULAN”: Transkrip kabur (“Ada nak terkejut-kejut, ujung-ujung tahu tak? Atau ujung-ujung mula”). Sila sahkan ayat sebenar.
-   - Perkataan kabur: “JANGAN BIARKAN YURAN KITA TERTUNGGAK”: Transkrip dengar “syaian/sayan kita”. Saya tulis “yuran kita”. Sila sahkan.
-   - CTA berbeza: Farhan sebut “DM untuk keterangan lanjut” (caption ikut). End card guna CTA TOFU DNA “Follow untuk tips urus yuran sekolah”. Nak tukar end card jadi “DM untuk keterangan lanjut”?
    - Kandungan Astro AWANI & kerabat diraja: Gambar dan petikan dari Astro AWANI (ada logo Astro AWANI) serta kisah Tengku Ampuan Pahang digunakan dalam video brand. Atribusi sumber sudah dipapar. Sila pastikan selesa dari segi hak cipta & sensitiviti sebelum terbit.
    - Durasi 51.6 s: Melebihi sasaran TOFU 20–45 s. Tidak dipotong kerana video sudah ditrim.
    - Tiada video rujukan-gaya: Tiada rujukan-gaya-*.mp4 dalam BRAND/ Yuran.my (sama seperti video sebelum ini; diteruskan ikut DNA).
@@ -61,5 +59,5 @@ DNA: yuran-my/CLAUDE.md v2
    - Preview MP4 belum di Drive: Alat Drive hadkan saiz muat naik; THUMB & RINGKASAN dimuat naik ke _PREVIEW, video preview ada di halaman ini.
 
 6) CAPTION TIKTOK
-   Tengku Ampuan Pahang pun ingat yuran dah selesai, rupanya masih tertunggak RM2,450. Bayangkan ibu bapa yang sibuk dengan yuran bulanan, tahunan, transportation dan aktiviti. Dengan Yuran.my, baki yuran anak boleh tengok bila-bila masa dalam apps. DM untuk keterangan lanjut.
+   Tengku Ampuan Pahang pun ingat yuran dah selesai, rupanya masih tertunggak RM2,450. Bayangkan ibu bapa yang sibuk dengan yuran bulanan, tahunan, transportation dan aktiviti, tahu-tahu dah bertimbun. Dengan Yuran.my, baki yuran anak boleh tengok bila-bila masa dalam apps. DM untuk keterangan lanjut.
    #yuranmy #yuransekolah #ibubapa #pengurusansekolah #yurantertunggak

@@ -62,6 +62,33 @@ def end_card():
     d.text(((W - d.textlength(em, font=f3)) / 2, y), em, font=f3, fill="white")
     return cv2.cvtColor(np.array(im), cv2.COLOR_RGB2BGR)
 
+def thumb_bg(fr, cfg):
+    """Gambar kecil (kad bucu bulat, bingkai putih) di BELAKANG spokesperson pada thumbnail.
+    Topeng orang dari MediaPipe selfie multiclass (WD/selfie.tflite), jadi Farhan kekal di depan."""
+    import mediapipe as mp
+    from mediapipe.tasks import python as mpt
+    from mediapipe.tasks.python import vision
+    from PIL import ImageFilter
+    seg = vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(
+        base_options=mpt.BaseOptions(model_asset_path=f"{WD}/selfie.tflite"), output_confidence_masks=True))
+    rgb = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)
+    m = 1.0 - seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB, data=np.ascontiguousarray(rgb))).confidence_masks[0].numpy_view()[..., 0]
+    m = cv2.GaussianBlur(np.clip((cv2.resize(m, (W, H)) - 0.4) / 0.3, 0, 1), (0, 0), 2.5)[..., None]
+    im = Image.open(f"{WD}/{cfg['img']}").convert("RGB")
+    cw = cfg["w"]; ch = int(im.height * cw / im.width); B = 10
+    card = Image.new("RGBA", (cw + 2 * B, ch + 2 * B), (0, 0, 0, 0)); d = ImageDraw.Draw(card)
+    d.rounded_rectangle((0, 0, cw + 2 * B - 1, ch + 2 * B - 1), 26, fill=(255, 255, 255, 255))
+    pm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(pm).rounded_rectangle((0, 0, cw - 1, ch - 1), 18, fill=255)
+    card.paste(im.resize((cw, ch), Image.LANCZOS), (B, B), pm)
+    card = card.rotate(cfg.get("rot", 0), resample=Image.BICUBIC, expand=True)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sh = Image.new("RGBA", card.size, (0, 0, 0, 0)); sh.putalpha(card.split()[3].point(lambda a: int(a * 0.45)))
+    lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)), (cfg["x"] + 8, cfg["y"] + 16))
+    lay.alpha_composite(card, (cfg["x"], cfg["y"]))
+    a = np.array(lay).astype(np.float32) / 255
+    bg = fr.astype(np.float32) * (1 - a[..., 3:]) + cv2.cvtColor((a[..., :3] * 255).astype(np.uint8), cv2.COLOR_RGB2BGR) * a[..., 3:]
+    return (bg * (1 - m) + fr.astype(np.float32) * m).astype(np.uint8)
+
 tmp = OUT + ".noass.mp4"
 if not (os.environ.get("REUSE") == "1" and os.path.exists(tmp)):
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
@@ -69,6 +96,8 @@ if not (os.environ.get("REUSE") == "1" and os.path.exists(tmp)):
                             "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     c2 = cv2.VideoCapture(f"{WD}/bokeh_full.mp4"); c2.set(cv2.CAP_PROP_POS_MSEC, P["thumb_t"] * 1000)
     ok, th = c2.read(); th = grade(punch(th, 1.06))
+    if P.get("thumb_bg"):
+        th = thumb_bg(th, P["thumb_bg"])
     for _ in range(int(OFF * FPS)): enc.stdin.write(th.tobytes())
     cap = cv2.VideoCapture(f"{WD}/bokeh_full.mp4")
     brs = {b["clip"]: cv2.VideoCapture(f"{WD}/br/{b['clip']}.mp4") for b in P["broll"]}

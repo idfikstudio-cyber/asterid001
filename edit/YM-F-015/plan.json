@@ -323,7 +323,7 @@
    "e": 22.36
   },
   {
-   "text": "TAHUN-TAHUN DAH",
+   "text": "TAHU-TAHU DAH",
    "s": 22.36,
    "e": 23.14
   },
@@ -508,7 +508,7 @@
    "e": 44.08
   },
   {
-   "text": "YURAN KITA",
+   "text": "CLIENT KITA",
    "s": 44.08,
    "e": 45.1
   },
@@ -528,8 +528,13 @@
    "e": 46.82
   },
   {
-   "text": "TERKEJUT LAH",
+   "text": "TERKEJUT NAK",
    "s": 46.82,
+   "e": 47.32
+  },
+  {
+   "text": "BAYAR",
+   "s": 47.32,
    "e": 47.54
   },
   {
@@ -548,5 +553,12 @@
    "e": 49.04
   }
  ],
- "cta": "Follow untuk tips urus yuran sekolah"
+ "cta": "DM untuk keterangan lanjut",
+ "thumb_bg": {
+  "img": "src/ampuan.jpeg",
+  "x": 585,
+  "y": 150,
+  "w": 400,
+  "rot": 4
+ }
 }

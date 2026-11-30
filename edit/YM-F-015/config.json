@@ -46,12 +46,14 @@
   "41.66": "",
   "42.18": "hujung",
   "42.58": "bulan.",
-  "44.08": "yuran",
-  "47.32": "",
+  "44.08": "client",
+  "47.32": "bayar.",
   "8.10": "RM2,450.",
   "41.28": "-hujung",
   "42.40": "-hujung",
-  "47.26": "lah."
+  "47.26": "nak",
+  "22.36": "Tahu",
+  "22.74": "-tahu"
  },
  "key": [
   "RM2,450",
@@ -132,6 +134,13 @@
   }
  ],
  "end_card": 1.5,
- "cta": "Follow untuk tips urus yuran sekolah",
- "perlu_semak": []
+ "cta": "DM untuk keterangan lanjut",
+ "perlu_semak": [],
+ "thumb_bg": {
+  "img": "src/ampuan.jpeg",
+  "x": 585,
+  "y": 150,
+  "w": 400,
+  "rot": 4
+ }
 }

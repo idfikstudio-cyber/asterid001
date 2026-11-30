@@ -76,7 +76,7 @@ for m in mg: L.append(f"   {ts(m[0])}–{ts(m[1])}  {m[2]}: {m[3]}")
 for x in sfx: L.append(f"   {ts(x[0])}  SFX {x[1]}")
 L.append("   Punch-in/zoom: " + "; ".join(f"{ts(z['t'])} {z['m']}" for z in zoom))
 L += ["", "   Warna & audio:"] + [f"   - {x}" for x in G["ga_txt"]]
-L += ["", "4) CTA", f"   Disebut: \"DM untuk keterangan lanjut\". End card: \"{p['cta']}\" + hello@yuran.my.", "",
+L += ["", "4) CTA", f"   Disebut & end card: \"{p['cta']}\" + hello@yuran.my.", "",
       "5) PERLU SEMAK"] + [f"   - {d[0]}: {d[1]}" for d in G["todo"]] + ["",
       "6) CAPTION TIKTOK", "   " + G["tt"], "   " + G["hs"]]
 open(OUT_TXT, "w").write("\n".join(L) + "\n")
