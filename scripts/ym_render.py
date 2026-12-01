@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 WD, ED, OUT, THUMB, SIZE, CRF = sys.argv[1:7]
 OW, OH = map(int, SIZE.split("x"))
 P = json.load(open(f"{ED}/plan.json"))
+ym_anim.ASSET_DIR = WD
 FPS, W, H = 30, 1080, 1920
 OFF, END = P["offset"], P["end_card"]
 FX, FY = P["face"]
@@ -134,7 +135,8 @@ if not (os.environ.get("REUSE") == "1" and os.path.exists(tmp)):
 
 # ---- audio: denoise ringan, suara -14 LUFS / -1 dBTP, muzik ~23 dB bawah suara + ducking, SFX lembut ----
 total = P["total"]; od = int(OFF * 1000)
-inputs = ["-i", f"{WD}/a_src.wav", "-i", f"{WD}/music.wav"]
+ASRC = P.get("audio_src", "a_src.wav")   # cth. a_src_dn.wav (denoise kuat) jika ada
+inputs = ["-i", f"{WD}/{ASRC}", "-i", f"{WD}/music.wav"]
 flt = [f"[0:a]highpass=f=70,afftdn=nr=8:nf=-42,loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,aformat=channel_layouts=stereo,"
        f"adelay={od}|{od},apad=whole_dur={total},asplit=2[v][vk]",
        f"[1:a]aresample=48000,volume=-23dB,atrim=0:{total}[m0]",

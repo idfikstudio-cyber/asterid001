@@ -41,7 +41,6 @@ Dialogue: 2,0:00:50.86,0:00:51.34,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fs
 Dialogue: 2,0:00:51.34,0:00:51.76,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KETERANGAN
 Dialogue: 2,0:00:51.76,0:00:52.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}LANJUT
 Dialogue: 3,0:00:01.15,0:00:03.75,Label,,0,0,0,,{\fad(200,250)}Farhan · Yuran.my
-Dialogue: 3,0:00:11.75,0:00:21.20,Tag,,0,0,0,,{\an7\pos(70,250)\fad(150,150)}Sekejap… layan anak dulu
 Dialogue: 3,0:00:31.40,0:00:33.70,Tag,,0,0,0,,{\an7\pos(70,250)\fad(150,150)}Bayar online melalui FPX (apps Yuran.my)
 Dialogue: 5,0:00:00.00,0:00:01.00,HookW,,0,0,0,,{\an2\pos(470,1150)\fs103}DI MANA-MANA,
 Dialogue: 5,0:00:00.00,0:00:01.00,HookW,,0,0,0,,{\an2\pos(470,1290)\fs121}SISTEM TETAP

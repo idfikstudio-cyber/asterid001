@@ -12,7 +12,12 @@ Jenis:
   clock     {lines, y, cx, cy}                                       jam, jarum berputar + teks
   strike    {old, new, strike_at, new_at, y}                         perkataan lama dipotong, perkataan baru masuk
   calendar  {old, new, flip_at, sub, sub_at, cx, cy}                 kalendar flip tahun
+  route     {pins:[{x,y,label,at,ldx}], face, texts:[{lines,s,e,y}]}  jalan raya antara checkpoint; wajah
+                                                                     bergerak dari pin ke pin (tiba pada 'at')
+  pill      {text, fs, y}                                            pil biru teks putih (nota santai)
 """
+import os
+ASSET_DIR = "."     # ditetapkan oleh ym_render (work_dir) untuk fail seperti face.png
 import math
 from functools import lru_cache
 from PIL import Image, ImageDraw, ImageFont
@@ -87,6 +92,58 @@ def gear_img(r, ang):
     d.ellipse((c - r * 1.1, c - r * 1.1, c + r * 1.1, c + r * 1.1), fill=ACC)
     d.ellipse((c - r * 0.55, c - r * 0.55, c + r * 0.55, c + r * 0.55), fill=WHITE)
     return im.resize((s, s), Image.LANCZOS)
+
+ROAD, ROAD_EDGE = (74, 79, 92), (255, 255, 255)
+
+def _bez(p0, c, p1, n=60):
+    return [((1 - u) ** 2 * p0[0] + 2 * (1 - u) * u * c[0] + u * u * p1[0],
+             (1 - u) ** 2 * p0[1] + 2 * (1 - u) * u * c[1] + u * u * p1[1]) for u in [k / n for k in range(n + 1)]]
+
+@lru_cache(None)
+def _route_path(key):
+    pts = [tuple(p) for p in key]; path = [pts[0]]; idx = [0]
+    for k in range(len(pts) - 1):
+        p0, p1 = pts[k], pts[k + 1]
+        if abs(p1[0] - p0[0]) > abs(p1[1] - p0[1]):   # mendatar: lengkung ke atas
+            c = ((p0[0] + p1[0]) / 2, min(p0[1], p1[1]) - 90)
+        else:                                          # menegak: lengkung ke luar
+            c = (max(p0[0], p1[0]) + 70, (p0[1] + p1[1]) / 2)
+        seg = _bez(p0, c, p1)[1:]; path += seg; idx.append(len(path) - 1)
+    L = [0.0]
+    for k in range(1, len(path)): L.append(L[-1] + math.dist(path[k - 1], path[k]))
+    return path, idx, L
+
+def _point_at(path, L, d):
+    d = min(max(d, 0), L[-1])
+    for k in range(1, len(L)):
+        if L[k] >= d:
+            f = (d - L[k - 1]) / max(1e-6, L[k] - L[k - 1])
+            return (path[k - 1][0] + (path[k][0] - path[k - 1][0]) * f, path[k - 1][1] + (path[k][1] - path[k - 1][1]) * f)
+    return path[-1]
+
+@lru_cache(None)
+def _face(path_, size):
+    im = Image.open(os.path.join(ASSET_DIR, path_)).convert("RGBA").resize((size, size), Image.LANCZOS)
+    out = Image.new("RGBA", (size + 20, size + 28), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    d.ellipse((6, 14, size + 14, size + 22), fill=(0, 0, 0, 70))
+    d.ellipse((0, 0, size + 19, size + 19), fill=WHITE)
+    out.alpha_composite(im, (10, 10)); return out
+
+def pin_check_img(r, done):
+    im = pin_img(r)
+    if done:
+        d = ImageDraw.Draw(im); cx, cy = r + 10, r + 10
+        d.polygon([(cx - r * 0.82, cy + r * 0.55), (cx + r * 0.82, cy + r * 0.55), (cx, cy + r * 1.95)], fill=ACC)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=ACC, outline=WHITE, width=max(4, r // 8))
+        d.line([(cx - r * 0.42, cy + r * 0.02), (cx - r * 0.1, cy + r * 0.34), (cx + r * 0.45, cy - r * 0.3)], fill=WHITE, width=max(6, r // 5), joint="curve")
+    return im
+
+@lru_cache(None)
+def label_img(text, fs=46):
+    f = font("ExtraBold", fs); w = int(f.getlength(text)) + 44
+    im = Image.new("RGBA", (w, fs + 30), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, fs + 29), (fs + 30) // 2, fill=BLUE)
+    d.text((22, 9), text, font=f, fill=WHITE); return im
 
 def draw(a, t):
     if t < 0 or t > a["e"] - a["s"]: return None
@@ -169,4 +226,54 @@ def draw(a, t):
         paste_c(cv, card, cx, cy, 0.6 + 0.4 * ease_out_back(t / 0.3), fo * min(1, t / 0.12))
         if a.get("sub") and t >= a["sub_at"] - a["s"]:
             lines_block(cv, [{"text": a["sub"], "color": "w"}], a.get("sub_y", cy + ch / 2 + 50), t - (a["sub_at"] - a["s"]), a, base=96)
+    elif typ == "route":
+        T0 = a["s"]; pins = a["pins"]; r = a.get("r", 52)
+        path, idx, L = _route_path(tuple((p["x"], p["y"]) for p in pins))
+        d = ImageDraw.Draw(cv)
+        # jalan dilukis progresif 0-0.7 s
+        rev = smooth(t / 0.7) * L[-1]
+        pts = [path[0]] + [path[k] for k in range(1, len(path)) if L[k] <= rev] + [_point_at(path, L, rev)]
+        al = int(255 * fo)
+        if len(pts) > 1:
+            d.line(pts, fill=(255, 255, 255, al), width=40, joint="curve")
+            d.line(pts, fill=ROAD + (al,), width=30, joint="curve")
+            for k in range(0, int(rev), 44):     # garis putus-putus tengah jalan
+                q0, q1 = _point_at(path, L, k), _point_at(path, L, min(k + 22, rev))
+                d.line([q0, q1], fill=(255, 255, 255, al), width=5)
+        # pin checkpoint jatuh satu-satu, bertukar biru aksen + ✓ bila wajah tiba
+        for k, p in enumerate(pins):
+            tk = t - 0.15 - k * 0.25
+            if tk <= 0: continue
+            done = t >= p["at"] - T0
+            im = pin_check_img(r, done)
+            drop = 1 - ease_out_back(tk / 0.35)
+            x0, y0 = p["x"] - (r + 10), p["y"] - (int(r * 2.95) + 10) - 140 * drop
+            im2 = im.copy(); im2.putalpha(im2.getchannel("A").point(lambda v: int(v * fo * min(1, tk / 0.1))))
+            cv.alpha_composite(im2, (int(x0), int(y0)))
+            lb = label_img(p["label"]); lx = p["x"] + p.get("ldx", 0) - lb.width / 2
+            paste_c(cv, lb, lx + lb.width / 2, p["y"] + p.get("ldy", 70), 0.7 + 0.3 * ease_out_back(tk / 0.3), fo * min(1, tk / 0.15))
+        # wajah: muncul di pin pertama, bergerak sepanjang jalan, tiba pada 'at' setiap pin
+        ats = [p["at"] - T0 for p in pins]
+        if t >= ats[0] - 0.35:
+            if t <= ats[0]: dd = 0.0
+            elif t >= ats[-1]: dd = L[-1]
+            else:
+                k = max(i for i in range(len(ats)) if ats[i] <= t)
+                f = smooth((t - ats[k]) / (ats[k + 1] - ats[k]))
+                dd = L[idx[k]] + (L[idx[k + 1]] - L[idx[k]]) * f
+            fx, fy = _point_at(path, L, dd)
+            fc = _face(a["face"], a.get("face_size", 150))
+            sc = 0.5 + 0.5 * ease_out_back((t - ats[0] + 0.35) / 0.35)
+            paste_c(cv, fc, fx, fy - 10, sc, fo)
+        for tx in a.get("texts", []):
+            if tx["s"] - T0 <= t < tx["e"] - T0:
+                sub = dict(a, s=tx["s"], e=tx["e"])
+                lines_block(cv, tx["lines"], tx.get("y", 1250), t - (tx["s"] - T0), sub, base=tx.get("base", 120))
+    elif typ == "pill":
+        f = font("ExtraBold", a.get("fs", 64)); w = int(f.getlength(a["text"])) + 80; h = a.get("fs", 64) + 50
+        im = Image.new("RGBA", (w, h + 10), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 10, w - 1, h + 9), h // 2, fill=(0, 0, 0, 70))
+        d.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=BLUE)
+        d.text((40, 18), a["text"], font=f, fill=WHITE)
+        paste_c(cv, im, a.get("x", CX), a.get("y", 1380), 0.7 + 0.3 * ease_out_back(t / 0.3), fo * min(1, t / 0.15))
     return cv

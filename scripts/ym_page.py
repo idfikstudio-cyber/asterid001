@@ -51,6 +51,8 @@ DESC = {"pins": lambda a: f"Pin lokasi jatuh satu-satu + “{a['text']}”",
         "clock": lambda a: "Jam, jarum berputar + “" + " ".join(l['text'] for l in a['lines']) + "”",
         "bigtext": lambda a: "Teks besar “" + " ".join(l['text'] for l in a['lines']) + "”",
         "strike": lambda a: f"“{a['old']}” dicoret → “{a['new']}” masuk",
+        "route": lambda a: "Jalan raya " + " → ".join(p['label'] for p in a['pins']) + ": wajah bergerak antara checkpoint (✓ bila tiba); teks " + " / ".join(" ".join(l['text'] for l in x['lines']) for x in a.get('texts', [])),
+        "pill": lambda a: f"Pil biru besar “{a['text']}”",
         "calendar": lambda a: f"Kalendar flip {a['old']} → {a['new']}" + (f" + “{a['sub']}”" if a.get('sub') else "")}
 for an in p.get("anims") or []: mg.append([an["s"] + O, an["e"] + O, "Animasi", DESC[an["type"]](an)])
 for tg in p.get("tags", []): mg.append([tg["s"] + O, tg["e"] + O, "Tag", f"Pil kecil atas kiri “{tg['text']}”"])

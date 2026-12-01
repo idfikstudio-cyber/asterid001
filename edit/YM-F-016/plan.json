@@ -27,11 +27,6 @@
  ],
  "tags": [
   {
-   "s": 10.75,
-   "e": 20.2,
-   "text": "Sekejap… layan anak dulu"
-  },
-  {
    "s": 30.4,
    "e": 32.7,
    "text": "Bayar online melalui FPX (apps Yuran.my)"
@@ -97,15 +92,19 @@
    "f": "pop"
   },
   {
-   "t": 3.84,
-   "f": "pop"
+   "t": 3.66,
+   "f": "tick"
   },
   {
-   "t": 4.59,
-   "f": "pop"
+   "t": 5.3,
+   "f": "tick"
   },
   {
-   "t": 6.86,
+   "t": 6.9,
+   "f": "tick"
+  },
+  {
+   "t": 10.75,
    "f": "pop"
   },
   {
@@ -224,7 +223,7 @@
    "e": 9.4
   },
   {
-   "text": "PENAGIHAN",
+   "text": "PERNIAGAAN",
    "s": 9.4,
    "e": 9.74
   },
@@ -279,7 +278,7 @@
    "e": 27.26
   },
   {
-   "text": "PENAGIHAN",
+   "text": "PERNIAGAAN",
    "s": 27.26,
    "e": 27.82
   },
@@ -443,49 +442,93 @@
  "thumb_bg": null,
  "anims": [
   {
-   "type": "pins",
+   "type": "route",
    "s": 2.84,
-   "e": 6.5,
-   "text": "DI MANA-MANA",
-   "y": 1250,
-   "r": 72,
+   "e": 10.7,
+   "face": "face.png",
+   "face_size": 170,
+   "r": 50,
    "pins": [
-    [
-     880,
-     560,
-     0.0
-    ],
-    [
-     170,
-     430,
-     0.75
-    ],
-    [
-     960,
-     880,
-     1.5
-    ]
+    {
+     "x": 170,
+     "y": 330,
+     "label": "PERAK",
+     "at": 3.66,
+     "ldx": 40,
+     "ldy": 128
+    },
+    {
+     "x": 810,
+     "y": 380,
+     "label": "SELANGOR",
+     "at": 5.3,
+     "ldx": -70,
+     "ldy": 128
+    },
+    {
+     "x": 900,
+     "y": 800,
+     "label": "MELAKA",
+     "at": 6.9,
+     "ldx": -110,
+     "ldy": 128
+    }
+   ],
+   "texts": [
+    {
+     "s": 2.84,
+     "e": 6.8,
+     "lines": [
+      {
+       "text": "DI MANA-MANA",
+       "color": "w"
+      }
+     ],
+     "y": 1250
+    },
+    {
+     "s": 6.86,
+     "e": 9.38,
+     "lines": [
+      {
+       "text": "SISTEM TETAP",
+       "color": "w"
+      },
+      {
+       "text": "BERJALAN",
+       "color": "a",
+       "delay": 2.0
+      }
+     ],
+     "y": 1235,
+     "base": 112
+    },
+    {
+     "s": 9.4,
+     "e": 10.7,
+     "lines": [
+      {
+       "text": "PERNIAGAAN",
+       "color": "a"
+      },
+      {
+       "text": "TETAP BERJALAN",
+       "color": "w"
+      }
+     ],
+     "y": 1235,
+     "base": 112
+    }
    ]
   },
   {
-   "type": "gear",
-   "s": 6.86,
-   "e": 10.7,
-   "gx": 860,
-   "gy": 560,
-   "y": 1235,
-   "lines": [
-    {
-     "text": "SISTEM TETAP",
-     "color": "w"
-    },
-    {
-     "text": "BERJALAN",
-     "color": "a",
-     "delay": 2.0
-    }
-   ],
-   "r": 120
+   "type": "pill",
+   "s": 10.75,
+   "e": 20.2,
+   "text": "Sekejap… layan anak dulu",
+   "fs": 64,
+   "y": 1390,
+   "keep_caps": true
   },
   {
    "type": "checklist",
@@ -494,7 +537,7 @@
    "y": 1170,
    "items": [
     {
-     "text": "Penagihan",
+     "text": "Perniagaan",
      "at": 27.26
     },
     {
@@ -588,5 +631,6 @@
     }
    ]
   }
- ]
+ ],
+ "audio_src": "a_src_dn.wav"
 }

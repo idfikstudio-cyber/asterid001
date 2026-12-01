@@ -61,6 +61,7 @@ for a in ANIMS:
     if a["type"] == "strike": SFX.append(dict(t=a["strike_at"], f="whoosh")); SFX.append(dict(t=a["new_at"], f="pop"))
     if a["type"] == "calendar": SFX.append(dict(t=a["flip_at"], f="whoosh"))
     if a["type"] == "pins": SFX += [dict(t=a["s"] + p[2] + 0.25, f="pop") for p in a["pins"][1:]]
+    if a["type"] == "route": SFX += [dict(t=p["at"], f="tick") for p in a["pins"]]
 HIDE = [(a["s"], a["e"]) for a in ANIMS if not a.get("keep_caps")] + [tuple(x) for x in C.get("no_caps", [])]
 
 def ts(x):
@@ -119,7 +120,7 @@ open(f"{ED}/captions.ass", "w").write(hdr + "\n".join(ev) + "\n")
 
 plan = dict(offset=OFF, thumb_t=C["thumb_t"], face=C["face"], src_dur=SRC, end_card=END, total=OFF + SRC + END,
             hook=" ".join(h["text"] for h in C["hook_lines"]), label=LABEL, nums=NUMS, broll=BROLL, tags=TAGS,
-            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"], thumb_bg=C.get("thumb_bg"), anims=ANIMS)
+            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"], thumb_bg=C.get("thumb_bg"), anims=ANIMS, audio_src=C.get("audio_src", "a_src.wav"))
 json.dump(plan, open(f"{ED}/plan.json", "w"), ensure_ascii=False, indent=1)
 print(len(chunks), "chunks; total", round(plan["total"], 2))
 for c in chunks: print(f"{c['s']+OFF:6.2f} {c['text']}")
