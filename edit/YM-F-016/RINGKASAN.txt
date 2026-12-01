@@ -1,0 +1,77 @@
+RINGKASAN EDIT — YM-F-016_Sistem Online Di Mana-Mana (preview v1)
+Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
+Durasi: 54.3 s (1 s thumbnail + 51.8 s isi + 1.5 s end card)
+DNA: yuran-my/CLAUDE.md v2
+
+1) TEKS HOOK / THUMBNAIL
+   "DI MANA-MANA, / SISTEM TETAP / BERJALAN" atas frame Farhan (sumber 0:07.2).
+
+2) CAPTION PENUH (ikut percakapan; masa ikut video preview)
+   [0:01.10] Satu kelebihan kalau kita buat secara online, walaupun dekat mana-mana kita pergi, walaupun dekat mana-mana kita ada, sistem kita tetap berjalan, penagihan kita tetap berjalan.
+   [0:21.26] Jadinya, walaupun kita berada dengan anak-anak dekat luar, dekat rekreasi dengan luar, kita punya penagihan, kita punya kewangan, tetap akan berjalan.
+   [0:31.34] Orang boleh bayar di mana-mana, orang boleh bayar ikut waktu dia, kan? Tak payah nak tunggu-tunggu kita.
+   [0:40.06] Jadi, kenapa?
+   [0:41.68] Kenapa kita masih lagi menggunakan sistem manual kalau kita boleh go untuk online?
+   [0:46.34] 2027 dah tahun depan ni.
+   [0:48.50] Apa lagi?
+   [0:50.30] Hubungi kami untuk keterangan lanjut.
+
+3) SFX, ANIMASI, B-ROLL, ZOOM (masa ikut video preview)
+   Bokeh halus pada latar; subjek dijernihkan sedikit.
+   0:00.00–0:01.00  Thumbnail: Hook “DI MANA-MANA, / SISTEM TETAP / BERJALAN” atas frame Farhan (sumber 0:07.2), latar bokeh
+   0:01.15–0:03.75  Label: Pil biru “Farhan · Yuran.my”
+   0:03.84–0:07.50  Animasi: Pin lokasi jatuh satu-satu + “DI MANA-MANA”
+   0:07.86–0:11.70  Animasi: Gear berputar + “SISTEM TETAP BERJALAN”
+   0:11.75–0:21.20  Tag: Pil kecil atas kiri “Sekejap… layan anak dulu”
+   0:27.04–0:31.30  Animasi: Kad senarai: Penagihan ✓, Kewangan ✓ → “TETAP BERJALAN”
+   0:31.40–0:33.70  B-roll: B-ROLL/Apps Yuran.my.MP4 @1:15.5 (skrin Pay With, senarai bank FPX; tiada data peribadi) (gambar, kad + zoom perlahan, 2.3 s) pada 'Orang boleh bayar di mana-mana'
+   0:31.40–0:33.70  Tag: Pil kecil atas kiri “Bayar online melalui FPX (apps Yuran.my)”
+   0:34.90–0:37.30  Animasi: Jam, jarum berputar + “IKUT WAKTU DIA”
+   0:38.20–0:39.95  Animasi: Teks besar “TAK PAYAH TUNGGU-TUNGGU”
+   0:40.05–0:41.60  Animasi: Teks besar “KENAPA?”
+   0:42.95–0:45.50  Animasi: “MANUAL” dicoret → “ONLINE” masuk
+   0:46.30–0:48.45  Animasi: Kalendar flip 2026 → 2027 + “DAH TAHUN DEPAN”
+   0:48.50–0:49.60  Animasi: Teks besar “APA LAGI?”
+   0:52.80–0:54.30  End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “Hubungi kami untuk keterangan lanjut” + hello@yuran.my
+   0:03.84  SFX pop lembut
+   0:04.84  SFX pop lembut
+   0:05.59  SFX pop lembut
+   0:07.86  SFX pop lembut
+   0:27.04  SFX pop lembut
+   0:28.26  SFX whoosh lembut
+   0:29.36  SFX whoosh lembut
+   0:31.28  SFX whoosh lembut
+   0:34.90  SFX pop lembut
+   0:38.20  SFX pop lembut
+   0:40.05  SFX pop lembut
+   0:42.95  SFX pop lembut
+   0:43.55  SFX whoosh lembut
+   0:44.98  SFX pop lembut
+   0:46.30  SFX pop lembut
+   0:46.50  SFX whoosh lembut
+   0:48.50  SFX pop lembut
+   Punch-in/zoom: 0:01.10 zoom in perlahan 100% → 106%; 0:21.26 zoom out perlahan 106% → 100%; 0:31.34 zoom in perlahan 100% → 106%; 0:40.06 zoom out perlahan 106% → 100%; 0:41.68 zoom in perlahan 100% → 106%; 0:46.34 zoom out perlahan 106% → 100%; 0:48.50 zoom in perlahan 100% → 106%; 0:50.30 zoom out perlahan 106% → 100%
+
+   Warna & audio:
+   - Bokeh lembut (MediaPipe), subjek dijernihkan (bilateral + unsharp 0.25).
+   - Grade: kecerahan +0.015, kontras ×1.04, saturasi ×1.03; warna kulit asli kekal.
+   - Audio: high-pass 70 Hz, denoise ringan 8 dB, -14 LUFS, true peak ≤ -1 dBTP.
+   - Muzik dijana sendiri (MUSIC/ kosong), 23 dB bawah suara + ducking.
+
+4) CTA
+   Disebut & end card: "Hubungi kami untuk keterangan lanjut" + hello@yuran.my.
+
+5) PERLU SEMAK
+   - Tiada skrip .txt: IMG_1867 tiada skrip; tag TOFU (lalai), topik ‘Sistem Online Di Mana-Mana’ saya beri sendiri. Betulkan jika ada tajuk lain.
+   - Perkataan kabur: “PENAGIHAN”: Transkrip dengar “kenyataan” (0:10.4) dan “penagaan” (0:28.3). Saya tulis “penagihan”. Betul ke?
+   - Perkataan kabur: “KEWANGAN”: Transkrip dengar “kekurangan” / “kewangan” (0:29.4). Saya tulis “kewangan”.
+   - Bahagian layan anak 0:11.7–0:21.2: Dikekalkan ikut arahan ‘tak perlu trim’ (9.5 s tanpa isi). Nak potong supaya lebih padat? Pil ‘Sekejap… layan anak dulu’ ialah teks saya sendiri.
+   - Anak kelihatan dari belakang 0:51–0:52.5: Seorang kanak-kanak lalu di kanan bawah frame (nampak rambut & baju dari belakang, tiada muka). Nak blur?
+   - CTA: Farhan sebut “Hubungi kami untuk keterangan lanjut”; end card ikut ayat itu (bukan CTA TOFU DNA).
+   - Durasi 54.3 s: Melebihi sasaran TOFU 20–45 s kerana tidak ditrim.
+   - Tiada video rujukan-gaya: Tiada rujukan-gaya-*.mp4 dalam BRAND/; diteruskan ikut DNA.
+   - Preview MP4 belum di Drive: Had saiz alat Drive; THUMB & RINGKASAN dimuat naik ke _PREVIEW, video ada di halaman ini.
+
+6) CAPTION TIKTOK
+   Satu kelebihan buat secara online: walaupun kita di mana-mana, sistem tetap berjalan. Ibu bapa boleh bayar di mana-mana, ikut waktu dia, tak payah tunggu-tunggu. 2027 dah tahun depan, kenapa masih manual? Hubungi kami untuk keterangan lanjut.
+   #yuranmy #yuransekolah #sistemonline #pengurusansekolah #bayaronline

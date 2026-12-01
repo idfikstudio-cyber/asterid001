@@ -50,9 +50,18 @@ for k, c in enumerate(chunks):
     c["e"] = nxt if nxt - c["e"] < 0.35 else c["e"] + 0.12
 
 sents = [(s["start"], s["end"]) for s in T]
-ZOOM = [dict(s=s, e=e, z0=1.0 if k % 2 == 0 else 1.12, z1=1.12 if k % 2 == 0 else 1.0) for k, (s, e) in enumerate(sents)]
+ZM = C.get("zoom_max", 1.12)
+ZOOM = [dict(s=s, e=e, z0=1.0 if k % 2 == 0 else ZM, z1=ZM if k % 2 == 0 else 1.0) for k, (s, e) in enumerate(sents)]
 NUMS, BROLL, TAGS, LABEL = C.get("nums", []), C["broll"], C.get("tags", []), C["label"]
 SFX = [dict(t=n["s"], f="pop") for n in NUMS] + [dict(t=b["s"] - 0.12, f="whoosh") for b in BROLL]
+ANIMS = C.get("anims", [])        # animasi wording (scripts/ym_anim.py); caption disembunyikan semasa anim
+for a in ANIMS:
+    SFX.append(dict(t=a["s"], f="pop"))
+    for it in a.get("items", []): SFX.append(dict(t=it["at"], f="tick"))
+    if a["type"] == "strike": SFX.append(dict(t=a["strike_at"], f="whoosh")); SFX.append(dict(t=a["new_at"], f="pop"))
+    if a["type"] == "calendar": SFX.append(dict(t=a["flip_at"], f="whoosh"))
+    if a["type"] == "pins": SFX += [dict(t=a["s"] + p[2] + 0.25, f="pop") for p in a["pins"][1:]]
+HIDE = [(a["s"], a["e"]) for a in ANIMS if not a.get("keep_caps")] + [tuple(x) for x in C.get("no_caps", [])]
 
 def ts(x):
     x = max(0, x); return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
@@ -83,6 +92,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 POP = r"{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}"
 ev = []
 def covered(c):
+    if any(h0 - 0.05 <= c["s"] < h1 for h0, h1 in HIDE): return True
     return any(n["s"] - 0.1 <= c["s"] < n["e"] for n in NUMS)
 for c in chunks:
     if covered(c):
@@ -109,7 +119,7 @@ open(f"{ED}/captions.ass", "w").write(hdr + "\n".join(ev) + "\n")
 
 plan = dict(offset=OFF, thumb_t=C["thumb_t"], face=C["face"], src_dur=SRC, end_card=END, total=OFF + SRC + END,
             hook=" ".join(h["text"] for h in C["hook_lines"]), label=LABEL, nums=NUMS, broll=BROLL, tags=TAGS,
-            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"], thumb_bg=C.get("thumb_bg"))
+            zoom=ZOOM, sfx=SFX, chunks=chunks, cta=C["cta"], thumb_bg=C.get("thumb_bg"), anims=ANIMS)
 json.dump(plan, open(f"{ED}/plan.json", "w"), ensure_ascii=False, indent=1)
 print(len(chunks), "chunks; total", round(plan["total"], 2))
 for c in chunks: print(f"{c['s']+OFF:6.2f} {c['text']}")

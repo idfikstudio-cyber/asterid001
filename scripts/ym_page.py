@@ -45,6 +45,14 @@ for n in p["nums"]: mg.append([n["s"] + O, n["e"] + O, "Teks besar", f"“{n['te
 for b in p["broll"]:
     kind = {"image": "gambar, kad + zoom perlahan", "video": "rakaman skrin, kad + zoom"}.get(b.get("type"), "")
     mg.append([b["s"] + O, b["e"] + O, "B-roll", f"{b['src']} ({kind}, {b['e'] - b['s']:.1f} s) pada {b['why']}"])
+DESC = {"pins": lambda a: f"Pin lokasi jatuh satu-satu + “{a['text']}”",
+        "gear": lambda a: "Gear berputar + “" + " ".join(l['text'] for l in a['lines']) + "”",
+        "checklist": lambda a: "Kad senarai: " + ", ".join(i['text'] + " ✓" for i in a['items']) + (f" → “{a['footer']}”" if a.get('footer') else ""),
+        "clock": lambda a: "Jam, jarum berputar + “" + " ".join(l['text'] for l in a['lines']) + "”",
+        "bigtext": lambda a: "Teks besar “" + " ".join(l['text'] for l in a['lines']) + "”",
+        "strike": lambda a: f"“{a['old']}” dicoret → “{a['new']}” masuk",
+        "calendar": lambda a: f"Kalendar flip {a['old']} → {a['new']}" + (f" + “{a['sub']}”" if a.get('sub') else "")}
+for an in p.get("anims") or []: mg.append([an["s"] + O, an["e"] + O, "Animasi", DESC[an["type"]](an)])
 for tg in p.get("tags", []): mg.append([tg["s"] + O, tg["e"] + O, "Tag", f"Pil kecil atas kiri “{tg['text']}”"])
 mg.append([D - p["end_card"], D, "End card", f"Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “{p['cta']}” + hello@yuran.my"])
 mg = sorted([[round(a, 2), round(b, 2), c, d] for a, b, c, d in mg])

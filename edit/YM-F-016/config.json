@@ -1,0 +1,229 @@
+{
+ "id": "YM-F-016",
+ "topik": "Sistem Online Di Mana-Mana",
+ "tag": "TOFU",
+ "src_start_in_raw": 5.76,
+ "src_dur": 51.8,
+ "thumb_t": 7.2,
+ "face": [
+  440,
+  900
+ ],
+ "zoom_max": 1.06,
+ "hook_lines": [
+  {
+   "text": "DI MANA-MANA,",
+   "y": 1150,
+   "style": "HookW"
+  },
+  {
+   "text": "SISTEM TETAP",
+   "y": 1290,
+   "style": "HookW"
+  },
+  {
+   "text": "BERJALAN",
+   "y": 1450,
+   "style": "HookK"
+  }
+ ],
+ "fix_at": {
+  "9.40": "penagihan",
+  "27.26": "penagihan,",
+  "28.36": "kewangan,",
+  "43.58": "go"
+ },
+ "key": [
+  "ONLINE",
+  "BAYAR",
+  "MANUAL",
+  "2027",
+  "PENAGIHAN",
+  "KEWANGAN",
+  "HUBUNGI"
+ ],
+ "label": {
+  "s": 0.15,
+  "e": 2.75,
+  "text": "Farhan · Yuran.my"
+ },
+ "nums": [],
+ "tags": [
+  {
+   "s": 10.75,
+   "e": 20.2,
+   "text": "Sekejap… layan anak dulu"
+  },
+  {
+   "s": 30.4,
+   "e": 32.7,
+   "text": "Bayar online melalui FPX (apps Yuran.my)"
+  }
+ ],
+ "no_caps": [
+  [
+   10.7,
+   20.2
+  ]
+ ],
+ "broll": [
+  {
+   "s": 30.4,
+   "e": 32.7,
+   "clip": "b1",
+   "type": "image",
+   "src": "B-ROLL/Apps Yuran.my.MP4 @1:15.5 (skrin Pay With, senarai bank FPX; tiada data peribadi)",
+   "why": "'Orang boleh bayar di mana-mana'"
+  }
+ ],
+ "anims": [
+  {
+   "type": "pins",
+   "s": 2.84,
+   "e": 6.5,
+   "text": "DI MANA-MANA",
+   "y": 1250,
+   "r": 72,
+   "pins": [
+    [
+     880,
+     560,
+     0.0
+    ],
+    [
+     170,
+     430,
+     0.75
+    ],
+    [
+     960,
+     880,
+     1.5
+    ]
+   ]
+  },
+  {
+   "type": "gear",
+   "s": 6.86,
+   "e": 10.7,
+   "gx": 860,
+   "gy": 560,
+   "y": 1235,
+   "lines": [
+    {
+     "text": "SISTEM TETAP",
+     "color": "w"
+    },
+    {
+     "text": "BERJALAN",
+     "color": "a",
+     "delay": 2.0
+    }
+   ],
+   "r": 120
+  },
+  {
+   "type": "checklist",
+   "s": 26.04,
+   "e": 30.3,
+   "y": 1170,
+   "items": [
+    {
+     "text": "Penagihan",
+     "at": 27.26
+    },
+    {
+     "text": "Kewangan",
+     "at": 28.36
+    }
+   ],
+   "footer": "TETAP BERJALAN",
+   "footer_at": 29.32,
+   "x0": 60,
+   "x1": 700
+  },
+  {
+   "type": "clock",
+   "s": 33.9,
+   "e": 36.3,
+   "cx": 860,
+   "cy": 560,
+   "y": 1250,
+   "lines": [
+    {
+     "text": "IKUT WAKTU DIA",
+     "color": "w"
+    }
+   ],
+   "r": 140
+  },
+  {
+   "type": "bigtext",
+   "s": 37.2,
+   "e": 38.95,
+   "y": 1235,
+   "base": 104,
+   "lines": [
+    {
+     "text": "TAK PAYAH",
+     "color": "w"
+    },
+    {
+     "text": "TUNGGU-TUNGGU",
+     "color": "a"
+    }
+   ]
+  },
+  {
+   "type": "bigtext",
+   "s": 39.05,
+   "e": 40.6,
+   "y": 1260,
+   "base": 130,
+   "lines": [
+    {
+     "text": "KENAPA?",
+     "color": "a"
+    }
+   ]
+  },
+  {
+   "type": "strike",
+   "s": 41.95,
+   "e": 44.5,
+   "y": 1300,
+   "old": "MANUAL",
+   "new": "ONLINE",
+   "strike_at": 42.55,
+   "new_at": 43.98
+  },
+  {
+   "type": "calendar",
+   "s": 45.3,
+   "e": 47.45,
+   "cx": 830,
+   "cy": 560,
+   "old": "2026",
+   "new": "2027",
+   "flip_at": 45.5,
+   "sub": "DAH TAHUN DEPAN",
+   "sub_at": 45.9,
+   "sub_y": 1250
+  },
+  {
+   "type": "bigtext",
+   "s": 47.5,
+   "e": 48.6,
+   "y": 1260,
+   "base": 130,
+   "lines": [
+    {
+     "text": "APA LAGI?",
+     "color": "a"
+    }
+   ]
+  }
+ ],
+ "end_card": 1.5,
+ "cta": "Hubungi kami untuk keterangan lanjut"
+}

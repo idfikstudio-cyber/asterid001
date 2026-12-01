@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,96,&H00FFFFFF,&H00FFFFFF,&H00201F23,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,60,200,520,1
+Style: CapKey,Inter Black,96,&H00E2AB29,&H00FFFFFF,&H00201F23,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,60,200,520,1
+Style: Label,Inter SemiBold,40,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H00000000,0,0,0,0,100,100,0.5,0,3,14,0,7,70,200,250,1
+Style: Tag,Inter SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H00000000,0,0,0,0,100,100,0.3,0,3,11,0,7,70,200,250,1
+Style: Num,Inter Black,170,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H64000000,0,0,0,0,100,100,0,0,1,16,6,5,60,200,0,1
+Style: HookW,Inter Black,150,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H00000000,0,0,0,0,100,100,0,0,3,22,0,2,60,190,0,1
+Style: HookK,Inter Black,170,&H00FFFFFF,&H00FFFFFF,&H00E2AB29,&H00000000,0,0,0,0,100,100,0,0,3,24,0,2,60,190,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.10,0:00:02.28,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}SATU KELEBIHAN
+Dialogue: 2,0:00:02.28,0:00:03.22,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KALAU KITA BUAT
+Dialogue: 2,0:00:03.22,0:00:03.48,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}SECARA
+Dialogue: 2,0:00:03.48,0:00:03.84,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}ONLINE{\c&H00FFFFFF&}
+Dialogue: 2,0:00:21.26,0:00:21.80,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}JADINYA
+Dialogue: 2,0:00:21.80,0:00:22.64,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}WALAUPUN KITA
+Dialogue: 2,0:00:22.64,0:00:23.48,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}BERADA DENGAN
+Dialogue: 2,0:00:23.48,0:00:24.60,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}ANAK-ANAK DEKAT
+Dialogue: 2,0:00:24.60,0:00:25.04,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}LUAR
+Dialogue: 2,0:00:25.04,0:00:26.40,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}DEKAT REKREASI
+Dialogue: 2,0:00:26.40,0:00:27.04,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}DENGAN LUAR
+Dialogue: 2,0:00:31.34,0:00:32.02,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}ORANG BOLEH
+Dialogue: 2,0:00:32.02,0:00:32.60,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}BAYAR{\c&H00FFFFFF&} DI
+Dialogue: 2,0:00:32.60,0:00:33.22,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}MANA-MANA
+Dialogue: 2,0:00:33.22,0:00:33.70,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}ORANG BOLEH
+Dialogue: 2,0:00:33.70,0:00:34.96,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}BAYAR{\c&H00FFFFFF&}
+Dialogue: 2,0:00:41.68,0:00:41.90,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KENAPA KITA
+Dialogue: 2,0:00:41.90,0:00:42.42,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}MASIH LAGI
+Dialogue: 2,0:00:42.42,0:00:43.02,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}MENGGUNAKAN
+Dialogue: 2,0:00:50.30,0:00:50.86,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}{\c&H00E2AB29&}HUBUNGI{\c&H00FFFFFF&}
+Dialogue: 2,0:00:50.86,0:00:51.34,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KAMI UNTUK
+Dialogue: 2,0:00:51.34,0:00:51.76,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}KETERANGAN
+Dialogue: 2,0:00:51.76,0:00:52.24,Cap,,0,0,0,,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\fs96}LANJUT
+Dialogue: 3,0:00:01.15,0:00:03.75,Label,,0,0,0,,{\fad(200,250)}Farhan · Yuran.my
+Dialogue: 3,0:00:11.75,0:00:21.20,Tag,,0,0,0,,{\an7\pos(70,250)\fad(150,150)}Sekejap… layan anak dulu
+Dialogue: 3,0:00:31.40,0:00:33.70,Tag,,0,0,0,,{\an7\pos(70,250)\fad(150,150)}Bayar online melalui FPX (apps Yuran.my)
+Dialogue: 5,0:00:00.00,0:00:01.00,HookW,,0,0,0,,{\an2\pos(470,1150)\fs103}DI MANA-MANA,
+Dialogue: 5,0:00:00.00,0:00:01.00,HookW,,0,0,0,,{\an2\pos(470,1290)\fs121}SISTEM TETAP
+Dialogue: 5,0:00:00.00,0:00:01.00,HookK,,0,0,0,,{\an2\pos(470,1450)\fs150}BERJALAN

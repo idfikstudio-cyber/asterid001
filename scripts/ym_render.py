@@ -5,6 +5,8 @@ work_dir: bokeh_full.mp4, a_src.wav (audio asal), br/<clip>.mp4, music.wav, sfx/
           logo_white.png (BRAND/Logo Yuran White.png)
 """
 import sys, os, json, re, subprocess, numpy as np, cv2
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ym_anim
 from PIL import Image, ImageDraw, ImageFont
 
 WD, ED, OUT, THUMB, SIZE, CRF = sys.argv[1:7]
@@ -117,6 +119,12 @@ if not (os.environ.get("REUSE") == "1" and os.path.exists(tmp)):
                 if ok2:
                     a = min(1.0, (t - b["s"]) / 0.15, (b["e"] - t) / 0.15)
                     out = cv2.addWeighted(bf, a, out, 1 - a, 0) if a < 1 else bf
+        for an in P.get("anims") or []:
+            if an["s"] <= t < an["e"]:
+                ov = ym_anim.draw(an, t - an["s"])
+                if ov is not None:
+                    o = np.asarray(ov, dtype=np.float32); al = o[..., 3:] / 255
+                    out = (out.astype(np.float32) * (1 - al) + o[..., 2::-1] * al).astype(np.uint8)
         last = out; enc.stdin.write(out.tobytes())
     ec = end_card()
     for k in range(int(round(END * FPS))):
@@ -134,7 +142,7 @@ flt = [f"[0:a]highpass=f=70,afftdn=nr=8:nf=-42,loudnorm=I=-14:TP=-2:LRA=9,aresam
 mix = ["[v]", "[m]"]
 for k, s in enumerate(P["sfx"]):
     inputs += ["-i", f"{WD}/sfx/{s['f']}.wav"]
-    d = int((s["t"] + OFF) * 1000); vol = {"pop": 0.16, "whoosh": 0.12}[s["f"]]
+    d = int((s["t"] + OFF) * 1000); vol = {"pop": 0.16, "whoosh": 0.12, "tick": 0.18}[s["f"]]
     flt.append(f"[{k+2}:a]aresample=48000,aformat=channel_layouts=stereo,volume={vol},adelay={d}|{d}[s{k}]"); mix.append(f"[s{k}]")
 flt.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first[a]")
 apath = OUT + ".a.wav"

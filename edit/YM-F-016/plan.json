@@ -1,0 +1,592 @@
+{
+ "offset": 1.0,
+ "thumb_t": 7.2,
+ "face": [
+  440,
+  900
+ ],
+ "src_dur": 51.8,
+ "end_card": 1.5,
+ "total": 54.3,
+ "hook": "DI MANA-MANA, SISTEM TETAP BERJALAN",
+ "label": {
+  "s": 0.15,
+  "e": 2.75,
+  "text": "Farhan · Yuran.my"
+ },
+ "nums": [],
+ "broll": [
+  {
+   "s": 30.4,
+   "e": 32.7,
+   "clip": "b1",
+   "type": "image",
+   "src": "B-ROLL/Apps Yuran.my.MP4 @1:15.5 (skrin Pay With, senarai bank FPX; tiada data peribadi)",
+   "why": "'Orang boleh bayar di mana-mana'"
+  }
+ ],
+ "tags": [
+  {
+   "s": 10.75,
+   "e": 20.2,
+   "text": "Sekejap… layan anak dulu"
+  },
+  {
+   "s": 30.4,
+   "e": 32.7,
+   "text": "Bayar online melalui FPX (apps Yuran.my)"
+  }
+ ],
+ "zoom": [
+  {
+   "s": 0.1,
+   "e": 10.64,
+   "z0": 1.0,
+   "z1": 1.06
+  },
+  {
+   "s": 20.26,
+   "e": 30.12,
+   "z0": 1.06,
+   "z1": 1.0
+  },
+  {
+   "s": 30.34,
+   "e": 38.78,
+   "z0": 1.0,
+   "z1": 1.06
+  },
+  {
+   "s": 39.06,
+   "e": 40.66,
+   "z0": 1.06,
+   "z1": 1.0
+  },
+  {
+   "s": 40.68,
+   "e": 44.56,
+   "z0": 1.0,
+   "z1": 1.06
+  },
+  {
+   "s": 45.34,
+   "e": 47.18,
+   "z0": 1.06,
+   "z1": 1.0
+  },
+  {
+   "s": 47.5,
+   "e": 48.28,
+   "z0": 1.0,
+   "z1": 1.06
+  },
+  {
+   "s": 49.3,
+   "e": 51.12,
+   "z0": 1.06,
+   "z1": 1.0
+  }
+ ],
+ "sfx": [
+  {
+   "t": 30.279999999999998,
+   "f": "whoosh"
+  },
+  {
+   "t": 2.84,
+   "f": "pop"
+  },
+  {
+   "t": 3.84,
+   "f": "pop"
+  },
+  {
+   "t": 4.59,
+   "f": "pop"
+  },
+  {
+   "t": 6.86,
+   "f": "pop"
+  },
+  {
+   "t": 26.04,
+   "f": "pop"
+  },
+  {
+   "t": 27.26,
+   "f": "tick"
+  },
+  {
+   "t": 28.36,
+   "f": "tick"
+  },
+  {
+   "t": 33.9,
+   "f": "pop"
+  },
+  {
+   "t": 37.2,
+   "f": "pop"
+  },
+  {
+   "t": 39.05,
+   "f": "pop"
+  },
+  {
+   "t": 41.95,
+   "f": "pop"
+  },
+  {
+   "t": 42.55,
+   "f": "whoosh"
+  },
+  {
+   "t": 43.98,
+   "f": "pop"
+  },
+  {
+   "t": 45.3,
+   "f": "pop"
+  },
+  {
+   "t": 45.5,
+   "f": "whoosh"
+  },
+  {
+   "t": 47.5,
+   "f": "pop"
+  }
+ ],
+ "chunks": [
+  {
+   "text": "SATU KELEBIHAN",
+   "s": 0.1,
+   "e": 1.28
+  },
+  {
+   "text": "KALAU KITA BUAT",
+   "s": 1.28,
+   "e": 2.22
+  },
+  {
+   "text": "SECARA",
+   "s": 2.22,
+   "e": 2.48
+  },
+  {
+   "text": "ONLINE",
+   "s": 2.48,
+   "e": 2.84
+  },
+  {
+   "text": "WALAUPUN",
+   "s": 2.84,
+   "e": 3.66
+  },
+  {
+   "text": "DEKAT MANA-MANA",
+   "s": 3.66,
+   "e": 4.34
+  },
+  {
+   "text": "KITA PERGI",
+   "s": 4.34,
+   "e": 5.04
+  },
+  {
+   "text": "WALAUPUN DEKAT",
+   "s": 5.04,
+   "e": 5.5
+  },
+  {
+   "text": "MANA-MANA KITA",
+   "s": 5.5,
+   "e": 6.02
+  },
+  {
+   "text": "ADA",
+   "s": 6.02,
+   "e": 6.86
+  },
+  {
+   "text": "SISTEM",
+   "s": 6.86,
+   "e": 7.53
+  },
+  {
+   "text": "KITA TETAP",
+   "s": 8.44,
+   "e": 9.02
+  },
+  {
+   "text": "BERJALAN",
+   "s": 9.02,
+   "e": 9.4
+  },
+  {
+   "text": "PENAGIHAN",
+   "s": 9.4,
+   "e": 9.74
+  },
+  {
+   "text": "KITA TETAP",
+   "s": 9.74,
+   "e": 10.3
+  },
+  {
+   "text": "BERJALAN",
+   "s": 10.3,
+   "e": 10.76
+  },
+  {
+   "text": "JADINYA",
+   "s": 20.26,
+   "e": 20.8
+  },
+  {
+   "text": "WALAUPUN KITA",
+   "s": 20.8,
+   "e": 21.64
+  },
+  {
+   "text": "BERADA DENGAN",
+   "s": 21.64,
+   "e": 22.48
+  },
+  {
+   "text": "ANAK-ANAK DEKAT",
+   "s": 22.48,
+   "e": 23.6
+  },
+  {
+   "text": "LUAR",
+   "s": 23.6,
+   "e": 24.04
+  },
+  {
+   "text": "DEKAT REKREASI",
+   "s": 24.04,
+   "e": 25.4
+  },
+  {
+   "text": "DENGAN LUAR",
+   "s": 25.4,
+   "e": 26.04
+  },
+  {
+   "text": "KITA PUNYA",
+   "s": 26.04,
+   "e": 27.26
+  },
+  {
+   "text": "PENAGIHAN",
+   "s": 27.26,
+   "e": 27.82
+  },
+  {
+   "text": "KITA PUNYA",
+   "s": 27.82,
+   "e": 28.36
+  },
+  {
+   "text": "KEWANGAN",
+   "s": 28.36,
+   "e": 29.32
+  },
+  {
+   "text": "TETAP AKAN",
+   "s": 29.32,
+   "e": 29.78
+  },
+  {
+   "text": "BERJALAN",
+   "s": 29.78,
+   "e": 30.34
+  },
+  {
+   "text": "ORANG BOLEH",
+   "s": 30.34,
+   "e": 31.02
+  },
+  {
+   "text": "BAYAR DI",
+   "s": 31.02,
+   "e": 31.6
+  },
+  {
+   "text": "MANA-MANA",
+   "s": 31.6,
+   "e": 32.22
+  },
+  {
+   "text": "ORANG BOLEH",
+   "s": 32.22,
+   "e": 32.7
+  },
+  {
+   "text": "BAYAR",
+   "s": 32.7,
+   "e": 33.96
+  },
+  {
+   "text": "IKUT WAKTU DIA",
+   "s": 33.96,
+   "e": 35.9
+  },
+  {
+   "text": "KAN",
+   "s": 35.9,
+   "e": 36.919999999999995
+  },
+  {
+   "text": "TAK PAYAH NAK",
+   "s": 37.24,
+   "e": 38.1
+  },
+  {
+   "text": "TUNGGU-TUNGGU",
+   "s": 38.1,
+   "e": 38.54
+  },
+  {
+   "text": "KITA",
+   "s": 38.54,
+   "e": 39.06
+  },
+  {
+   "text": "JADI",
+   "s": 39.06,
+   "e": 39.68
+  },
+  {
+   "text": "KENAPA",
+   "s": 39.68,
+   "e": 40.68
+  },
+  {
+   "text": "KENAPA KITA",
+   "s": 40.68,
+   "e": 40.9
+  },
+  {
+   "text": "MASIH LAGI",
+   "s": 40.9,
+   "e": 41.42
+  },
+  {
+   "text": "MENGGUNAKAN",
+   "s": 41.42,
+   "e": 42.02
+  },
+  {
+   "text": "SISTEM",
+   "s": 42.02,
+   "e": 42.3
+  },
+  {
+   "text": "MANUAL",
+   "s": 42.3,
+   "e": 42.66
+  },
+  {
+   "text": "KALAU KITA BOLEH",
+   "s": 42.66,
+   "e": 43.58
+  },
+  {
+   "text": "GO UNTUK",
+   "s": 43.58,
+   "e": 43.98
+  },
+  {
+   "text": "ONLINE",
+   "s": 43.98,
+   "e": 44.68
+  },
+  {
+   "text": "2027 DAH TAHUN",
+   "s": 45.34,
+   "e": 46.8
+  },
+  {
+   "text": "DEPAN NI",
+   "s": 46.8,
+   "e": 47.5
+  },
+  {
+   "text": "APA LAGI",
+   "s": 47.5,
+   "e": 48.4
+  },
+  {
+   "text": "HUBUNGI",
+   "s": 49.3,
+   "e": 49.86
+  },
+  {
+   "text": "KAMI UNTUK",
+   "s": 49.86,
+   "e": 50.34
+  },
+  {
+   "text": "KETERANGAN",
+   "s": 50.34,
+   "e": 50.76
+  },
+  {
+   "text": "LANJUT",
+   "s": 50.76,
+   "e": 51.239999999999995
+  }
+ ],
+ "cta": "Hubungi kami untuk keterangan lanjut",
+ "thumb_bg": null,
+ "anims": [
+  {
+   "type": "pins",
+   "s": 2.84,
+   "e": 6.5,
+   "text": "DI MANA-MANA",
+   "y": 1250,
+   "r": 72,
+   "pins": [
+    [
+     880,
+     560,
+     0.0
+    ],
+    [
+     170,
+     430,
+     0.75
+    ],
+    [
+     960,
+     880,
+     1.5
+    ]
+   ]
+  },
+  {
+   "type": "gear",
+   "s": 6.86,
+   "e": 10.7,
+   "gx": 860,
+   "gy": 560,
+   "y": 1235,
+   "lines": [
+    {
+     "text": "SISTEM TETAP",
+     "color": "w"
+    },
+    {
+     "text": "BERJALAN",
+     "color": "a",
+     "delay": 2.0
+    }
+   ],
+   "r": 120
+  },
+  {
+   "type": "checklist",
+   "s": 26.04,
+   "e": 30.3,
+   "y": 1170,
+   "items": [
+    {
+     "text": "Penagihan",
+     "at": 27.26
+    },
+    {
+     "text": "Kewangan",
+     "at": 28.36
+    }
+   ],
+   "footer": "TETAP BERJALAN",
+   "footer_at": 29.32,
+   "x0": 60,
+   "x1": 700
+  },
+  {
+   "type": "clock",
+   "s": 33.9,
+   "e": 36.3,
+   "cx": 860,
+   "cy": 560,
+   "y": 1250,
+   "lines": [
+    {
+     "text": "IKUT WAKTU DIA",
+     "color": "w"
+    }
+   ],
+   "r": 140
+  },
+  {
+   "type": "bigtext",
+   "s": 37.2,
+   "e": 38.95,
+   "y": 1235,
+   "base": 104,
+   "lines": [
+    {
+     "text": "TAK PAYAH",
+     "color": "w"
+    },
+    {
+     "text": "TUNGGU-TUNGGU",
+     "color": "a"
+    }
+   ]
+  },
+  {
+   "type": "bigtext",
+   "s": 39.05,
+   "e": 40.6,
+   "y": 1260,
+   "base": 130,
+   "lines": [
+    {
+     "text": "KENAPA?",
+     "color": "a"
+    }
+   ]
+  },
+  {
+   "type": "strike",
+   "s": 41.95,
+   "e": 44.5,
+   "y": 1300,
+   "old": "MANUAL",
+   "new": "ONLINE",
+   "strike_at": 42.55,
+   "new_at": 43.98
+  },
+  {
+   "type": "calendar",
+   "s": 45.3,
+   "e": 47.45,
+   "cx": 830,
+   "cy": 560,
+   "old": "2026",
+   "new": "2027",
+   "flip_at": 45.5,
+   "sub": "DAH TAHUN DEPAN",
+   "sub_at": 45.9,
+   "sub_y": 1250
+  },
+  {
+   "type": "bigtext",
+   "s": 47.5,
+   "e": 48.6,
+   "y": 1260,
+   "base": 130,
+   "lines": [
+    {
+     "text": "APA LAGI?",
+     "color": "a"
+    }
+   ]
+  }
+ ]
+}
