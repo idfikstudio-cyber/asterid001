@@ -1,0 +1,383 @@
+{
+ "id": "YM-F-017",
+ "topik": "Kutipan Yuran Free Ke",
+ "tag": "TOFU",
+ "raw": "free.mp4",
+ "face": "free_face.json",
+ "bokeh": "free_bokeh.mp4",
+ "drive_raw": "01_RAW/2026-12-05_Farhan/Kutipan Yuran Free Ke.mp4",
+ "src_dur": 43.5,
+ "thumb_t": 33.8,
+ "hook": [
+  "KUTIP YURAN",
+  "FREE KE?"
+ ],
+ "hook_key": [
+  "FREE KE?"
+ ],
+ "fix_at": {
+  "1.8": "percuma",
+  "15.8": "tally",
+  "3.1": "WhatsApp"
+ },
+ "key": [
+  "MAHAL",
+  "FREE",
+  "PERCUMA",
+  "RESIT",
+  "TALLY",
+  "BANK",
+  "TERTUNGGAK",
+  "JAM",
+  "SEMINGGU",
+  "KOMEN",
+  "MASA"
+ ],
+ "label": {
+  "s": 0.1,
+  "e": 3.1,
+  "text": "Farhan · Yuran.my"
+ },
+ "zoom": [
+  [
+   0,
+   1.0
+  ],
+  [
+   1.2,
+   1.1
+  ],
+  [
+   4.1,
+   1.0
+  ],
+  [
+   7.2,
+   1.12
+  ],
+  [
+   9.2,
+   1.0
+  ],
+  [
+   17.8,
+   1.1
+  ],
+  [
+   20.2,
+   1.0
+  ],
+  [
+   23.5,
+   1.12
+  ],
+  [
+   25.9,
+   1.0
+  ],
+  [
+   32.5,
+   1.15
+  ],
+  [
+   34.6,
+   1.0
+  ],
+  [
+   37.1,
+   1.1
+  ],
+  [
+   38.4,
+   1.0,
+   0.25
+  ],
+  [
+   39.0,
+   1.06,
+   4.0
+  ]
+ ],
+ "ov": [
+  {
+   "type": "big",
+   "s": 0.8,
+   "e": 2.1,
+   "text": "MAHAL",
+   "color": "acc",
+   "y": 0.6
+  },
+  {
+   "type": "big",
+   "s": 4.1,
+   "e": 7.1,
+   "text": "FREE?",
+   "y": 0.13
+  },
+  {
+   "type": "chat",
+   "s": 5.8,
+   "e": 7.1,
+   "y": 0.52,
+   "items": [
+    {
+     "t": 5.8,
+     "who": "kita",
+     "text": "Reminder yuran"
+    }
+   ]
+  },
+  {
+   "type": "timer",
+   "s": 7.2,
+   "e": 26.0,
+   "speed": 24
+  },
+  {
+   "type": "card",
+   "s": 9.2,
+   "e": 18.8,
+   "y": 0.5,
+   "title": "Masa yang kita guna",
+   "items": [
+    {
+     "t": 9.2,
+     "text": "Kaunter / tanya pelajar"
+    },
+    {
+     "t": 12.4,
+     "text": "Tulis resit"
+    },
+    {
+     "t": 13.8,
+     "text": "Kira duit & tally kutipan"
+    },
+    {
+     "t": 17.8,
+     "text": "Pergi bank"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "s": 18.9,
+   "e": 20.15,
+   "text": "BERAPA MASA?",
+   "y": 0.6
+  },
+  {
+   "type": "big",
+   "s": 28.8,
+   "e": 32.4,
+   "text": "MASA = FREE?",
+   "y": 0.6
+  },
+  {
+   "type": "big",
+   "s": 33.6,
+   "e": 34.55,
+   "text": "PERCUMA KE?",
+   "color": "acc",
+   "y": 0.6
+  },
+  {
+   "type": "week",
+   "s": 34.6,
+   "e": 36.6,
+   "y": 0.52
+  },
+  {
+   "type": "big",
+   "s": 37.1,
+   "e": 38.35,
+   "text": "ACCOUNTANT?",
+   "y": 0.6
+  },
+  {
+   "type": "chat",
+   "s": 38.6,
+   "e": 43.5,
+   "y": 0.52,
+   "title": "Komen",
+   "items": [
+    {
+     "t": 38.6,
+     "who": "komen",
+     "text": "Berapa lama ambil masa untuk update payment?"
+    }
+   ]
+  }
+ ],
+ "broll": [
+  {
+   "s": 14.4,
+   "e": 16.6,
+   "file": "duitlaci.jpg",
+   "kind": "image",
+   "src": "B-ROLL/Duit dalam laci.jpeg",
+   "why": "'kira duit dan tally dengan kutipan'"
+  },
+  {
+   "s": 20.6,
+   "e": 23.4,
+   "file": "admin1.mov",
+   "t0": 3.0,
+   "kind": "video",
+   "scale": 0.92,
+   "blur": [
+    [
+     0.22,
+     0.3,
+     0.86,
+     0.72
+    ]
+   ],
+   "src": "B-ROLL/B-RollMryAdmin/B-RollAdmin1.MOV @0:03",
+   "why": "'kira siapa yang tertunggak' (skrin monitor blur ringan)"
+  }
+ ],
+ "sfx": [
+  [
+   0.8,
+   "pop"
+  ],
+  [
+   4.1,
+   "pop"
+  ],
+  [
+   5.8,
+   "ding"
+  ],
+  [
+   7.2,
+   "tick"
+  ],
+  [
+   9.2,
+   "tick"
+  ],
+  [
+   12.4,
+   "tick"
+  ],
+  [
+   13.8,
+   "tick"
+  ],
+  [
+   14.3,
+   "whoosh"
+  ],
+  [
+   16.5,
+   "whoosh"
+  ],
+  [
+   17.8,
+   "tick"
+  ],
+  [
+   18.9,
+   "pop"
+  ],
+  [
+   20.5,
+   "whoosh"
+  ],
+  [
+   23.3,
+   "whoosh"
+  ],
+  [
+   28.8,
+   "pop"
+  ],
+  [
+   33.6,
+   "pop"
+  ],
+  [
+   34.6,
+   "tick"
+  ],
+  [
+   37.1,
+   "pop"
+  ],
+  [
+   38.6,
+   "pop"
+  ]
+ ],
+ "end": {
+  "type": "comment",
+  "cta": "Komen berapa lama anda ambil masa update payment"
+ },
+ "perlu_semak": [
+  [
+   "Ejaan 'percuma' (0:02.8)",
+   "Transkrip dengar 'penjuma'; ditulis 'percuma' (Farhan: teruskan)."
+  ],
+  [
+   "Ejaan 'tally' (0:16.8)",
+   "Transkrip pertama 'daily', semakan kedua 'tally'; ditulis 'tally'."
+  ],
+  [
+   "Durasi 46.0 s",
+   "Lebih 1 s dari sasaran TOFU 45 s; isi tidak dipotong (video sudah ditrim Farhan)."
+  ]
+ ],
+ "caption_tiktok": "Kutip yuran guna WhatsApp nampak macam free… tapi cuba kira balik masa dekat kaunter, tulis resit, kira duit, pergi bank dan update siapa yang tertunggak. Percuma ke? Komen berapa lama anda ambil masa setiap minggu.",
+ "hashtags": "#yuranmy #yuransekolah #kutipanyuran #adminsekolah #pengurusansekolah",
+ "seg": [
+  [
+   0,
+   1,
+   "Thumbnail",
+   "Hook “KUTIP YURAN / FREE KE?”"
+  ],
+  [
+   1,
+   8.1,
+   "Hook: mahal?",
+   "Kutip yuran sebenarnya mahal; nampak percuma sebab guna WhatsApp. Teks MAHAL, FREE?, gelembung reminder."
+  ],
+  [
+   8.1,
+   21.2,
+   "Kira semula masa",
+   "Jam randik MASA berjalan; kad senarai kaunter, resit, tally, bank; B-roll duit; BERAPA MASA?"
+  ],
+  [
+   21.2,
+   26.9,
+   "Tertunggak",
+   "B-roll admin (skrin blur ringan); kira & update siapa tertunggak."
+  ],
+  [
+   26.9,
+   35.6,
+   "Masa = free?",
+   "MASA = FREE? → PERCUMA KE? (punch-in 115%)."
+  ],
+  [
+   35.6,
+   39.4,
+   "Berapa jam seminggu",
+   "Grid minggu terisi; ACCOUNTANT?"
+  ],
+  [
+   39.4,
+   44.5,
+   "CTA komen",
+   "Kotak komen: berapa lama ambil masa untuk update payment?"
+  ],
+  [
+   44.5,
+   46.0,
+   "End card",
+   "Ruang komen + logo + tagline + hello@yuran.my"
+  ]
+ ]
+}

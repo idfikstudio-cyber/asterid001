@@ -1,0 +1,66 @@
+RINGKASAN EDIT — YM-F-019_Anak Jatuh Malu (preview v1)
+Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
+Durasi: 43.9 s (1 s thumbnail + 41.4 s isi + 1.5 s end card)
+DNA: yuran-my/CLAUDE.md v2
+
+1) TEKS HOOK / THUMBNAIL
+   "ANAK JATUH MALU / SEBAB YURAN" atas frame Farhan (sumber 0:09.6).
+
+2) CAPTION PENUH (ikut percakapan; masa ikut video preview)
+   [0:01.00] Kita dah hantar reminder dah untuk parents buat bayaran tapi kadang-kadang parents ni lupa.
+   [0:05.10] Jadi kita bagitahu kat anak, suruh bagitahu kat ayah ataupun mak untuk bayar yuran.
+   [0:09.58] Tiba-tiba anak muka sedih je.
+   [0:11.32] Ingatkan mak ayah dia tak ada duit.
+   [0:13.18] Balik pun bagitahu mak ayah, mak tadi cikgu cakap kat saya suruh bayar yuran nanti susah nak masuk kelas.
+   [0:20.00] Kan tak pasal-pasal muka anak jadi malu sebabnya cikgu tegur anak pasal yuran dalam kelas.
+   [0:25.68] Kalau bayar pakai apps kan senang, hantar je reminder dalam apps, parents akan dapat.
+   [0:30.38] So tinggal nak bayar je.
+   [0:31.76] Jadi parents ni boleh bayar bila-bila masa, di mana saja dia berada.
+   [0:36.16] Asalkan ada internet sahaja.
+   [0:37.44] DM kami untuk maklumat macam mana nak uruskan pengurusan yuran yang lebih sistematik.
+
+3) SFX, ANIMASI, B-ROLL, ZOOM (masa ikut video preview)
+   Bokeh lembut pada latar; subjek dijernihkan sedikit.
+   0:00.00–0:01.00 Thumbnail: Hook “ANAK JATUH MALU / SEBAB YURAN” atas frame Farhan (sumber 0:09.6), latar bokeh
+   0:01.10–0:04.10 Label: Pil biru “Farhan · Yuran.my”
+   0:01.40–0:04.75 Chat: Status: Reminder dihantar ✓
+   0:05.30–0:09.45 Kad senarai: Cikgu → Anak (0:05.5) · Anak → Mak / Ayah (0:06.8)
+   0:14.90–0:19.60 Kad petikan: Kad kelabu: “Mak, tadi cikgu cakap kat saya suruh bayar yuran, nanti susah nak masuk kelas.”
+   0:21.90–0:23.50 Teks besar: “MALU” (biru aksen)
+   0:27.80–0:30.30 B-roll: B-ROLL/Apps Yuran.my.MP4 @0:07 (Latest Announcements) (video, 2.5 s) pada 'hantar je reminder dalam apps, parents akan dapat'; blur ringan pada data/avatar; callout biru
+   0:31.80–0:34.60 B-roll: B-ROLL/Apps Yuran.my.MP4 @0:13 (Pay With — senarai bank FPX) (video, 2.8 s) pada 'boleh bayar bila-bila masa, di mana saja'
+   0:34.70–0:37.30 Teks besar: “BILA-BILA MASA / DI MANA SAJA” (putih, outline gelap)
+   0:37.40–0:42.35 Pil CTA: Pil biru aksen “DM kami”
+   0:42.35–0:43.85 End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “DM kami untuk maklumat lanjut” + hello@yuran.my
+   0:01.40 SFX ding lembut
+   0:05.50 SFX whoosh lembut
+   0:06.80 SFX whoosh lembut
+   0:14.90 SFX pop lembut
+   0:21.90 SFX pop lembut
+   0:27.70 SFX whoosh lembut
+   0:28.40 SFX ding lembut
+   0:30.20 SFX whoosh lembut
+   0:31.70 SFX whoosh lembut
+   0:34.50 SFX whoosh lembut
+   0:34.70 SFX pop lembut
+   0:37.40 SFX pop lembut
+   0:42.20 SFX whoosh lembut (end card)
+   Zoom: 0:01.00 kembali → 106%; 0:05.10 punch-in → 117%; 0:09.60 kembali → 106%; 0:09.90 zoom perlahan → 122% (3.2 s); 0:13.20 kembali → 106%; 0:20.00 punch-in → 119%; 0:25.70 kembali → 106%; 0:30.40 punch-in → 117%; 0:31.80 kembali → 106%; 0:37.40 punch-in → 114%; 0:38.60 zoom perlahan → 106% (3.5 s)
+
+   Warna & audio:
+   - Bokeh lembut (MediaPipe), subjek dijernihkan (bilateral + unsharp 0.35); reframe 106%.
+   - Grade: kecerahan +0.015, kontras ×1.04, saturasi ×1.03; warna kulit asli kekal.
+   - Audio: high-pass 70 Hz, denoise ringan 10 dB, -14.3 LUFS, true peak -1.3 dBTP.
+   - Muzik dijana sendiri (MUSIC/ kosong), ~24 dB bawah suara + ducking.
+
+4) CTA
+   Disebut & end card: "DM kami untuk maklumat lanjut" + hello@yuran.my (arahan Farhan: kekal DM).
+
+5) PERLU SEMAK
+   - Topik sensitif: Tiada grafik kartun/emoji anak sedih; zoom perlahan pada muka Farhan semasa 'muka sedih'.
+   - Tiada video rujukan-gaya: Tiada rujukan-gaya-*.mp4 dalam BRAND/; diteruskan ikut DNA dan gaya YM-F-016.
+   - Preview MP4 di Drive: Alat Drive tidak boleh muat naik fail video besar; RINGKASAN & THUMB dimuat naik ke _PREVIEW, video ada di halaman ini.
+
+6) CAPTION TIKTOK
+   Reminder dah hantar, tapi parents terlupa… akhirnya anak yang kena tegur dalam kelas dan jatuh malu. Dengan apps, reminder terus sampai kepada parents — bayar bila-bila masa, di mana saja. DM kami untuk maklumat lanjut.
+   #yuranmy #yuransekolah #ibubapa #cikgu #kutipanyuran

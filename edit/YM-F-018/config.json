@@ -1,0 +1,408 @@
+{
+ "id": "YM-F-018",
+ "topik": "Jangan Tuduh-Tuduh Ye",
+ "tag": "TOFU",
+ "raw": "tuduh.mp4",
+ "face": "tuduh_face.json",
+ "bokeh": "tuduh_bokeh.mp4",
+ "drive_raw": "01_RAW/2026-12-05_Farhan/Jangan Tuduh-Tuduh Ye!.mp4",
+ "src_dur": 51.15,
+ "thumb_t": 12.0,
+ "hook": [
+  "IBU BAPA",
+  "LIAT BAYAR?",
+  "JANGAN TUDUH!"
+ ],
+ "hook_key": [
+  "JANGAN TUDUH!"
+ ],
+ "fix_at": {
+  "37.9": "tangguh.",
+  "43.0": "11",
+  "46.4": "DM"
+ },
+ "key": [
+  "LIAT",
+  "LUPA",
+  "10",
+  "11",
+  "SEPARUH",
+  "TUNGGAKAN",
+  "TERTUNGGAK",
+  "LAMBAT",
+  "TANGGUH",
+  "APPS",
+  "MALAM",
+  "DM",
+  "REMINDER"
+ ],
+ "label": {
+  "s": 0.1,
+  "e": 3.1,
+  "text": "Farhan · Yuran.my"
+ },
+ "zoom": [
+  [
+   0,
+   1.0
+  ],
+  [
+   1.7,
+   1.1
+  ],
+  [
+   5.4,
+   1.0
+  ],
+  [
+   10.6,
+   1.15
+  ],
+  [
+   14.8,
+   1.0
+  ],
+  [
+   20.2,
+   1.1
+  ],
+  [
+   23.0,
+   1.0
+  ],
+  [
+   30.5,
+   1.1
+  ],
+  [
+   31.2,
+   1.0
+  ],
+  [
+   36.7,
+   1.12
+  ],
+  [
+   38.3,
+   1.0
+  ],
+  [
+   44.9,
+   1.12
+  ],
+  [
+   46.4,
+   1.0,
+   1.2
+  ]
+ ],
+ "ov": [
+  {
+   "type": "big",
+   "s": 2.0,
+   "e": 5.25,
+   "text": "10 HARI BULAN",
+   "y": 0.59,
+   "sub": "bayar SEPARUH je"
+  },
+  {
+   "type": "chat",
+   "s": 5.6,
+   "e": 10.4,
+   "y": 0.5,
+   "items": [
+    {
+     "t": 5.7,
+     "who": "kita",
+     "text": "Peringatan yuran"
+    },
+    {
+     "t": 7.1,
+     "who": "ibu",
+     "text": "Minggu depan"
+    },
+    {
+     "t": 8.6,
+     "who": "ibu",
+     "text": "Minggu depan…"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "s": 11.7,
+   "e": 14.6,
+   "text": "LIAT",
+   "y": 0.57,
+   "strike_t": 12.0
+  },
+  {
+   "type": "big",
+   "s": 13.3,
+   "e": 14.6,
+   "text": "LUPA",
+   "y": 0.665,
+   "color": "acc",
+   "size": 150
+  },
+  {
+   "type": "chat",
+   "s": 16.9,
+   "e": 21.3,
+   "y": 0.5,
+   "items": [
+    {
+     "t": 17.0,
+     "who": "ibu",
+     "text": "Berapa tunggakan?"
+    },
+    {
+     "t": 19.2,
+     "who": "status",
+     "text": "belum dibalas…"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "s": 21.4,
+   "e": 22.9,
+   "text": "TERTUNGGAK",
+   "color": "acc",
+   "y": 0.6
+  },
+  {
+   "type": "card",
+   "s": 23.0,
+   "e": 31.1,
+   "y": 0.5,
+   "title": "Saling lupa-melupa",
+   "items": [
+    {
+     "t": 25.0,
+     "text": "Kita hantar reminder → dia lupa"
+    },
+    {
+     "t": 27.4,
+     "text": "Dia ingat → kita lambat respon"
+    }
+   ]
+  },
+  {
+   "type": "big",
+   "s": 42.7,
+   "e": 44.65,
+   "text": "PUKUL 11 MALAM",
+   "color": "acc",
+   "y": 0.59,
+   "sub": "masih bayar lagi"
+  },
+  {
+   "type": "pill",
+   "s": 46.4,
+   "e": 51.15,
+   "text": "DM untuk keterangan lanjut",
+   "y": 0.6,
+   "size": 50
+  }
+ ],
+ "broll": [
+  {
+   "s": 33.9,
+   "e": 36.5,
+   "file": "apps.mp4",
+   "t0": 9.0,
+   "kind": "video",
+   "scale": 0.55,
+   "blur": [
+    [
+     0.82,
+     0.02,
+     0.99,
+     0.085
+    ]
+   ],
+   "callout": [
+    [
+     0.03,
+     0.13,
+     0.97,
+     0.7,
+     0.5
+    ]
+   ],
+   "src": "B-ROLL/Apps Yuran.my.MP4 @0:09 (Unpaid Invoices)",
+   "why": "'buka je handphone, dah tahu dah nak kena bayar apa'"
+  },
+  {
+   "s": 38.3,
+   "e": 41.0,
+   "file": "apps.mp4",
+   "t0": 0.3,
+   "kind": "video",
+   "scale": 0.55,
+   "src": "B-ROLL/Apps Yuran.my.MP4 @0:00 (ikon apps Yuran.my)",
+   "why": "'semuanya pakai apps'"
+  }
+ ],
+ "sfx": [
+  [
+   2.0,
+   "pop"
+  ],
+  [
+   5.7,
+   "ding"
+  ],
+  [
+   7.1,
+   "ding"
+  ],
+  [
+   8.6,
+   "ding"
+  ],
+  [
+   12.0,
+   "pop"
+  ],
+  [
+   13.3,
+   "whoosh"
+  ],
+  [
+   17.0,
+   "ding"
+  ],
+  [
+   19.2,
+   "tick"
+  ],
+  [
+   21.4,
+   "pop"
+  ],
+  [
+   23.0,
+   "whoosh"
+  ],
+  [
+   25.0,
+   "pop"
+  ],
+  [
+   27.4,
+   "pop"
+  ],
+  [
+   33.8,
+   "whoosh"
+  ],
+  [
+   36.4,
+   "whoosh"
+  ],
+  [
+   38.6,
+   "click"
+  ],
+  [
+   40.9,
+   "whoosh"
+  ],
+  [
+   42.7,
+   "pop"
+  ],
+  [
+   46.4,
+   "pop"
+  ]
+ ],
+ "end": {
+  "type": "dm",
+  "cta": "DM untuk keterangan lanjut"
+ },
+ "perlu_semak": [
+  [
+   "Angka 'pukul 11 malam' (0:44.0)",
+   "Transkrip dengar '19'; Farhan sahkan '11 malam'. Caption & teks besar: PUKUL 11 MALAM."
+  ],
+  [
+   "'Dari 10 hari bulan' (0:02.7)",
+   "Caption ikut transkrip 'Dari'; mungkin 'Dah'. Angka 10 tepat."
+  ],
+  [
+   "Ejaan 'tangguh' (0:38.9)",
+   "Transkrip pertama 'tanggung', semakan kedua 'tangguh'; ditulis 'tangguh'."
+  ],
+  [
+   "Durasi 53.7 s",
+   "Melebihi sasaran TOFU 45 s; isi tidak dipotong (video sudah ditrim Farhan)."
+  ]
+ ],
+ "caption_tiktok": "Ibu bapa liat bayar yuran? Jangan tuduh dulu. Kadang-kadang bukan liat, tapi lupa — kita hantar reminder dia lupa, dia ingat kita pula lambat respon. Dengan apps, buka handphone dah tahu nak bayar apa. DM untuk keterangan lanjut.",
+ "hashtags": "#yuranmy #pusattuisyen #yurantuisyen #ibubapa #kutipanyuran",
+ "seg": [
+  [
+   0,
+   1,
+   "Thumbnail",
+   "Hook “IBU BAPA / LIAT BAYAR? / JANGAN TUDUH!”"
+  ],
+  [
+   1,
+   6.3,
+   "Hook: liat?",
+   "Ibu bapa liat bayar? Teks 10 HARI BULAN + bayar SEPARUH je."
+  ],
+  [
+   6.3,
+   11.5,
+   "Janji minggu depan",
+   "Chat: Peringatan yuran → Minggu depan ×2."
+  ],
+  [
+   11.5,
+   15.7,
+   "Bukan liat, lupa",
+   "LIAT dicoret → LUPA (punch-in 115%)."
+  ],
+  [
+   15.7,
+   24.0,
+   "Lambat respon",
+   "Chat “Berapa tunggakan?” belum dibalas → TERTUNGGAK."
+  ],
+  [
+   24.0,
+   32.2,
+   "Saling lupa-melupa",
+   "Kad kitaran reminder ↔ respon."
+  ],
+  [
+   32.2,
+   42.0,
+   "Pakai apps",
+   "Bila-bila masa; B-roll Unpaid Invoices & ikon apps; kurang alasan nak tangguh."
+  ],
+  [
+   42.0,
+   47.4,
+   "Pukul 11 malam",
+   "PUKUL 11 MALAM, masih bayar lagi; pusat tuition tak nak macam tu?"
+  ],
+  [
+   47.4,
+   52.15,
+   "CTA DM",
+   "Pil “DM untuk keterangan lanjut”."
+  ],
+  [
+   52.15,
+   53.65,
+   "End card",
+   "Logo + tagline + “DM untuk keterangan lanjut” + hello@yuran.my"
+  ]
+ ]
+}

@@ -1,0 +1,83 @@
+RINGKASAN EDIT — YM-F-017_Kutipan Yuran Free Ke (preview 1)
+Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
+Durasi: 46.0 s (1 s thumbnail + 43.5 s isi + 1.5 s end card)
+DNA: yuran-my/CLAUDE.md v2
+
+1) TEKS HOOK / THUMBNAIL
+   "KUTIP YURAN / FREE KE?" atas frame Farhan (sumber 0:33.8).
+
+2) CAPTION PENUH (ikut percakapan; masa ikut video preview)
+   [0:01.00] Kutip yuran ni sebenarnya mahal.
+   [0:02.20] Nampak macam percuma sebabnya kita perlu WhatsApp sahaja kan?
+   [0:05.08] Free.
+   [0:05.70] Tak ada bayar apa-apa, hanya reminder sahaja.
+   [0:08.18] Tapi cuba kira semula ataupun cuba tengok semula.
+   [0:10.24] Masa dekat kaunter ataupun masa kita nak tanya dekat pelajar,
+   [0:13.42] masa nak tulis resit, masa untuk kita kira duit dan tally dengan kutipan yang kita kutip.
+   [0:18.80] Lepas tu nak pergi bank lagi, berapa masa kita ambil?
+   [0:21.18] Itu belum masuk lagi masa kita kira siapa yang tertunggak dan kita nak update apa yang tertunggak.
+   [0:26.92] Semua tu kan masa yang mana kita rasakan masa itu free.
+   [0:30.22] Tapi kita tak kisah kan sebab masa tu free.
+   [0:33.48] Cuba renung-renungkan, percuma ke?
+   [0:35.56] Berapa jam seminggu kita habiskan?
+   [0:38.08] Dah macam accountant dah.
+   [0:39.42] Cuba komen berapa lama ambil masa untuk update payment-payment ni.
+
+3) SFX, ANIMASI, B-ROLL, ZOOM (masa ikut video preview)
+   Bokeh lembut pada latar; subjek dijernihkan sedikit.
+   0:00.00–0:01.00 Thumbnail: Hook “KUTIP YURAN / FREE KE?” atas frame Farhan (sumber 0:33.8), latar bokeh
+   0:01.10–0:04.10 Label: Pil biru “Farhan · Yuran.my”
+   0:01.80–0:03.10 Teks besar: “MAHAL” (biru aksen)
+   0:05.10–0:08.10 Teks besar: “FREE?” (putih, outline gelap)
+   0:06.80–0:08.10 Chat: Kita: Reminder yuran
+   0:08.20–0:27.00 Jam randik: Pil “MASA 00:00” berjalan laju (atas kanan, dalam safe zone)
+   0:10.20–0:19.80 Kad senarai: “Masa yang kita guna”: Kaunter / tanya pelajar (0:10.2) · Tulis resit (0:13.4) · Kira duit & tally kutipan (0:14.8) · Pergi bank (0:18.8)
+   0:15.40–0:17.60 B-roll: B-ROLL/Duit dalam laci.jpeg (gambar, zoom perlahan, 2.2 s) pada 'kira duit dan tally dengan kutipan'
+   0:19.90–0:21.15 Teks besar: “BERAPA MASA?” (putih, outline gelap)
+   0:21.60–0:24.40 B-roll: B-ROLL/B-RollMryAdmin/B-RollAdmin1.MOV @0:03 (video, 2.8 s) pada 'kira siapa yang tertunggak' (skrin monitor blur ringan); blur ringan pada data/avatar
+   0:29.80–0:33.40 Teks besar: “MASA = FREE?” (putih, outline gelap)
+   0:34.60–0:35.55 Teks besar: “PERCUMA KE?” (biru aksen)
+   0:35.60–0:37.60 Grid minggu: Kad “Seminggu” Isn–Jum, petak terisi satu-satu (tiada angka jam)
+   0:38.10–0:39.35 Teks besar: “ACCOUNTANT?” (putih, outline gelap)
+   0:39.60–0:44.50 Chat: Kotak komen: Berapa lama ambil masa untuk update payment?
+   0:44.50–0:46.00 End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + ruang komen “Berapa lama anda ambil masa untuk update payment?” dengan kotak “Tulis komen…” & kursor berkelip + hello@yuran.my
+   0:01.80 SFX pop lembut
+   0:05.10 SFX pop lembut
+   0:06.80 SFX ding lembut
+   0:08.20 SFX tick lembut
+   0:10.20 SFX tick lembut
+   0:13.40 SFX tick lembut
+   0:14.80 SFX tick lembut
+   0:15.30 SFX whoosh lembut
+   0:17.50 SFX whoosh lembut
+   0:18.80 SFX tick lembut
+   0:19.90 SFX pop lembut
+   0:21.50 SFX whoosh lembut
+   0:24.30 SFX whoosh lembut
+   0:29.80 SFX pop lembut
+   0:34.60 SFX pop lembut
+   0:35.60 SFX tick lembut
+   0:38.10 SFX pop lembut
+   0:39.60 SFX pop lembut
+   0:44.35 SFX whoosh lembut (end card)
+   Zoom: 0:01.00 kembali → 106%; 0:02.20 punch-in → 117%; 0:05.10 kembali → 106%; 0:08.20 punch-in → 119%; 0:10.20 kembali → 106%; 0:18.80 punch-in → 117%; 0:21.20 kembali → 106%; 0:24.50 punch-in → 119%; 0:26.90 kembali → 106%; 0:33.50 punch-in → 122%; 0:35.60 kembali → 106%; 0:38.10 punch-in → 117%; 0:39.40 kembali → 106%; 0:40.00 zoom perlahan → 112% (4.0 s)
+
+   Warna & audio:
+   - Bokeh lembut (MediaPipe), subjek dijernihkan (bilateral + unsharp 0.35); reframe 106%.
+   - Grade: kecerahan +0.015, kontras ×1.04, saturasi ×1.03; warna kulit asli kekal.
+   - Audio: high-pass 70 Hz, denoise ringan 10 dB, -14.3 LUFS, true peak -1.2 dBTP.
+   - Muzik dijana sendiri (MUSIC/ kosong), ~24 dB bawah suara + ducking.
+
+4) CTA
+   End card ruang komen: "Berapa lama anda ambil masa untuk update payment?" + kotak "Tulis komen…" + hello@yuran.my (arahan Farhan: kekal komen).
+
+5) PERLU SEMAK
+   - Ejaan 'percuma' (0:02.8): Transkrip dengar 'penjuma'; ditulis 'percuma' (Farhan: teruskan).
+   - Ejaan 'tally' (0:16.8): Transkrip pertama 'daily', semakan kedua 'tally'; ditulis 'tally'.
+   - Durasi 46.0 s: Lebih 1 s dari sasaran TOFU 45 s; isi tidak dipotong (video sudah ditrim Farhan).
+   - Tiada video rujukan-gaya: Tiada rujukan-gaya-*.mp4 dalam BRAND/; diteruskan ikut DNA dan gaya YM-F-016.
+   - Preview MP4 di Drive: Alat Drive tidak boleh muat naik fail video besar; RINGKASAN & THUMB dimuat naik ke _PREVIEW, video ada di halaman ini.
+
+6) CAPTION TIKTOK
+   Kutip yuran guna WhatsApp nampak macam free… tapi cuba kira balik masa dekat kaunter, tulis resit, kira duit, pergi bank dan update siapa yang tertunggak. Percuma ke? Komen berapa lama anda ambil masa setiap minggu.
+   #yuranmy #yuransekolah #kutipanyuran #adminsekolah #pengurusansekolah
