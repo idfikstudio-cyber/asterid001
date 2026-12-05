@@ -1,0 +1,987 @@
+[
+ {
+  "id": "YM-F-017",
+  "topik": "Kutipan Yuran Free Ke",
+  "raw": "free.mp4",
+  "drive_raw": "01_RAW/2026-12-05_Farhan/Kutipan Yuran Free Ke.mp4",
+  "tag": "TOFU",
+  "src_dur": 43.5,
+  "out_dur": 46.0,
+  "keys": [
+   "MAHAL",
+   "FREE",
+   "FREE.",
+   "PERCUMA",
+   "RESIT",
+   "TERTUNGGAK",
+   "JAM",
+   "SEMINGGU",
+   "KOMEN",
+   "TALLY",
+   "BANK"
+  ],
+  "beats": [
+   {
+    "kind": "thumb",
+    "out": "0:00.0–0:01.0",
+    "src": 33.8,
+    "srcr": "frame 0:33.8",
+    "hook": [
+     "KUTIP YURAN",
+     "FREE KE?"
+    ],
+    "hook_key": [
+     "FREE KE?"
+    ],
+    "say": "(tiada — gambar statik)",
+    "vis": "Thumbnail statik: frame Farhan masa sebut 'percuma ke?' (dahi berkerut, ekspresi bertanya). Hook 2 baris; 'FREE KE?' biru aksen. Latar bokeh lembut.",
+    "sfx": "—",
+    "zoom_desc": "100%"
+   },
+   {
+    "out": "0:01.0–0:05.0",
+    "src": 0.9,
+    "srcr": "0:00.0–0:04.0",
+    "cap": "sebenarnya MAHAL.",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "Farhan · Yuran.my",
+      "y": 0.06
+     },
+     {
+      "t": "big",
+      "text": "MAHAL",
+      "y": 0.6,
+      "color": "#29ABE2"
+     }
+    ],
+    "say": "Kutip yuran ni sebenarnya mahal. Nampak macam percuma sebabnya kita perlu WhatsApp sahaja kan?",
+    "vis": "Label 'Farhan · Yuran.my' 0:01.1–0:04.1. Teks besar 'MAHAL' pop pada 0:01.8 (1.2 s). Pada 'WhatsApp' (0:04.1): ikon chat ringkas muncul di sebelah kiri.",
+    "sfx": "pop lembut 0:01.8",
+    "zoom_desc": "100% → punch-in 110% pada 0:02.2",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:05.1–0:08.0",
+    "src": 5.4,
+    "srcr": "0:04.1–0:07.0",
+    "cap": "hanya REMINDER sahaja",
+    "ov": [
+     {
+      "t": "big",
+      "text": "FREE?",
+      "y": 0.13,
+      "size": 58
+     },
+     {
+      "t": "card",
+      "title": "WhatsApp",
+      "lines": [
+       "Peringatan: yuran bulan ini"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Free. Tak ada bayar apa-apa, hanya reminder sahaja.",
+    "vis": "Teks 'FREE?' di atas kepala; gelembung chat WhatsApp ringkas (ikon generik, bukan logo) 'Peringatan: yuran bulan ini' masuk dari kiri.",
+    "sfx": "pop lembut 0:05.1, ding lembut 0:06.9",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:08.2–0:10.1",
+    "src": 8.0,
+    "srcr": "0:07.2–0:09.1",
+    "cap": "cuba KIRA SEMULA",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "MASA 00:00",
+      "x": 290,
+      "y": 0.06,
+      "size": 22
+     }
+    ],
+    "say": "Tapi cuba kira semula ataupun cuba tengok semula.",
+    "vis": "Punch-in. Jam randik kecil muncul di atas kanan (dalam safe zone) dan mula berjalan — kekal sepanjang senarai kerja.",
+    "sfx": "tick lembut 0:08.2",
+    "zoom_desc": "112%",
+    "zoom": 1.12
+   },
+   {
+    "out": "0:10.2–0:21.1",
+    "src": 15.0,
+    "srcr": "0:09.2–0:20.1",
+    "cap": "kira duit dan TALLY",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "MASA 03:45",
+      "x": 290,
+      "y": 0.06,
+      "size": 22
+     },
+     {
+      "t": "card",
+      "title": "Masa yang kita guna",
+      "lines": [
+       "Kaunter / tanya pelajar",
+       "Tulis resit",
+       "Kira duit & tally kutipan",
+       "Pergi bank"
+      ],
+      "ticks": [
+       "✓",
+       "✓",
+       "✓",
+       "…"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Masa dekat kaunter ataupun masa kita nak tanya dekat pelajar, masa nak tulis resit, masa untuk kita kira duit dan tally dengan kutipan yang kita kutip. Lepas tu nak pergi bank lagi, berapa masa kita ambil?",
+    "vis": "Kad senarai tersusun satu-satu ikut sebutan: Kaunter (0:10.2), Tulis resit (0:13.4), Kira duit & tally (0:14.8), Pergi bank (0:18.8). Jam randik makin laju. Akhir: 'BERAPA MASA?' teks besar 0:19.9.",
+    "sfx": "tick 0:10.2, 0:13.4, 0:14.8, 0:18.8; pop 0:19.9",
+    "zoom_desc": "100% → 110% pada 0:18.8",
+    "zoom": 1.0
+   },
+   {
+    "kind": "broll",
+    "out": "0:15.4–0:17.6",
+    "srcr": "(atas suara 0:14.4–0:16.6)",
+    "broll": {
+     "file": "duitlaci.jpg",
+     "scale": 0.7
+    },
+    "cap": "kira DUIT dan TALLY",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: Duit dalam laci.jpeg",
+      "y": 0.83,
+      "size": 16,
+      "x": 12
+     }
+    ],
+    "say": "…kira duit dan tally dengan kutipan…",
+    "vis": "B-roll 2.2 s: B-ROLL/Duit dalam laci.jpeg (kad + zoom perlahan). Suara terus berjalan.",
+    "sfx": "whoosh lembut masuk/keluar",
+    "zoom_desc": "Ken Burns 100→106%"
+   },
+   {
+    "kind": "broll",
+    "out": "0:21.6–0:24.4",
+    "srcr": "(atas suara 0:20.6–0:23.4)",
+    "broll": {
+     "file": "admin1.mov",
+     "t": 4.0,
+     "scale": 0.86,
+     "blur": [
+      [
+       0.25,
+       0.25,
+       0.85,
+       0.75
+      ]
+     ]
+    },
+    "cap": "siapa yang TERTUNGGAK",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: B-RollAdmin1.MOV (skrin diblur)",
+      "y": 0.83,
+      "size": 16,
+      "x": 12
+     }
+    ],
+    "say": "Itu belum masuk lagi masa kita kira siapa yang tertunggak…",
+    "vis": "B-roll 2.8 s: B-ROLL/B-RollMryAdmin/B-RollAdmin1.MOV — admin di depan komputer. Skrin monitor diblur (data). 'TERTUNGGAK' biru aksen.",
+    "sfx": "whoosh lembut",
+    "zoom_desc": "—"
+   },
+   {
+    "out": "0:24.5–0:26.8",
+    "src": 24.5,
+    "srcr": "0:23.5–0:25.8",
+    "cap": "UPDATE apa yang TERTUNGGAK",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "MASA 07:30",
+      "x": 290,
+      "y": 0.06,
+      "size": 22
+     }
+    ],
+    "say": "…dan kita nak update apa yang tertunggak.",
+    "vis": "Kembali talking head, punch-in. Jam randik masih berjalan.",
+    "sfx": "—",
+    "zoom_desc": "112%",
+    "zoom": 1.12
+   },
+   {
+    "out": "0:26.9–0:33.4",
+    "src": 28.6,
+    "srcr": "0:25.9–0:32.4",
+    "cap": "masa itu FREE",
+    "ov": [
+     {
+      "t": "big",
+      "text": "MASA = FREE?",
+      "y": 0.6,
+      "size": 54
+     }
+    ],
+    "say": "Semua tu kan masa yang mana kita rasakan masa itu free. Tapi kita tak kisah kan sebab masa tu free.",
+    "vis": "Jam randik berhenti & hilang. Teks 'MASA = FREE?' muncul pada 0:29.8 (sebutan 'free').",
+    "sfx": "pop lembut 0:29.8",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:33.5–0:35.5",
+    "src": 33.9,
+    "srcr": "0:32.5–0:34.5",
+    "cap": "PERCUMA ke?",
+    "ov": [
+     {
+      "t": "big",
+      "text": "PERCUMA KE?",
+      "y": 0.6,
+      "color": "#29ABE2",
+      "size": 60
+     }
+    ],
+    "say": "Cuba renung-renungkan, percuma ke?",
+    "vis": "Punch-in paling rapat (115%) — baris klimaks. Teks besar 'PERCUMA KE?' biru aksen.",
+    "sfx": "pop lembut 0:34.6",
+    "zoom_desc": "115%",
+    "zoom": 1.15
+   },
+   {
+    "out": "0:35.6–0:37.5",
+    "src": 35.4,
+    "srcr": "0:34.6–0:36.5",
+    "cap": "berapa JAM SEMINGGU",
+    "ov": [
+     {
+      "t": "card",
+      "title": "Seminggu",
+      "lines": [
+       "Isn  Sel  Rab  Kha  Jum"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Berapa jam seminggu kita habiskan?",
+    "vis": "Grid minggu ringkas (Isn–Jum) dengan petak jam terisi satu-satu (tiada angka jam — tidak disebut).",
+    "sfx": "tick halus x5",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:38.1–0:39.3",
+    "src": 37.6,
+    "srcr": "0:37.1–0:38.3",
+    "cap": "dah macam ACCOUNTANT dah",
+    "ov": [
+     {
+      "t": "big",
+      "text": "ACCOUNTANT?",
+      "y": 0.6,
+      "size": 50
+     }
+    ],
+    "say": "Dah macam accountant dah.",
+    "vis": "Ikon kalkulator ringkas (garis, warna brand) muncul sebentar. Farhan senyum — kekalkan.",
+    "sfx": "pop lembut",
+    "zoom_desc": "110%",
+    "zoom": 1.1
+   },
+   {
+    "out": "0:39.4–0:44.4",
+    "src": 40.0,
+    "srcr": "0:38.4–0:43.4",
+    "cap": "cuba KOMEN berapa lama",
+    "ov": [
+     {
+      "t": "card",
+      "title": "Komen",
+      "lines": [
+       "Berapa lama ambil masa",
+       "untuk update payment?"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Cuba komen berapa lama ambil masa untuk update payment-payment ni.",
+    "vis": "Kotak komen ringkas (gaya generik, bukan UI TikTok) dengan ayat yang disebut. Ikon komen berdenyut perlahan.",
+    "sfx": "pop lembut 0:39.6",
+    "zoom_desc": "100% → zoom out perlahan",
+    "zoom": 1.0
+   },
+   {
+    "kind": "end",
+    "out": "0:44.5–0:46.0",
+    "srcr": "—",
+    "cta": "Follow untuk tips urus yuran sekolah",
+    "say": "(muzik sahaja)",
+    "vis": "End card 1.5 s: latar biru #2A3B8F, Logo Yuran White, 'Cara MUDAH Urus Yuran', butang CTA TOFU, hello@yuran.my.",
+    "sfx": "swoosh lembut masuk",
+    "zoom_desc": "—"
+   }
+  ],
+  "perlu_semak": [
+   "'percuma' pada 0:01.8 sumber: transkrip dengar 'penjuma' — saya tulis 'percuma' (Farhan sebut 'Free' selepas itu).",
+   "'tally' pada 0:15.8 sumber: transkrip pertama dengar 'daily'; semakan kedua 'tally'. Saya guna 'tally'.",
+   "Durasi 46.0 s: lebih 1 s dari sasaran TOFU 45 s; isi tidak dipotong.",
+   "CTA: Farhan sebut 'Cuba komen…'; end card guna CTA TOFU DNA 'Follow untuk tips urus yuran sekolah'. Nak tukar kepada 'Komen berapa lama anda ambil'?",
+   "B-roll admin (B-RollMryAdmin) dari pejabat pelanggan MRY — skrin diblur. OK guna, atau nak motion graphic sahaja?"
+  ],
+  "caption_tiktok": "Kutip yuran guna WhatsApp nampak macam free… tapi cuba kira balik masa dekat kaunter, tulis resit, kira duit, pergi bank, update siapa tertunggak. Percuma ke? Komen berapa lama anda ambil setiap minggu.",
+  "hashtags": "#yuranmy #yuransekolah #kutipanyuran #adminsekolah #pengurusansekolah"
+ },
+ {
+  "id": "YM-F-018",
+  "topik": "Jangan Tuduh-Tuduh Ye",
+  "raw": "tuduh.mp4",
+  "drive_raw": "01_RAW/2026-12-05_Farhan/Jangan Tuduh-Tuduh Ye!.mp4",
+  "tag": "TOFU",
+  "src_dur": 51.2,
+  "out_dur": 53.7,
+  "keys": [
+   "LIAT",
+   "LUPA",
+   "LUPA.",
+   "10",
+   "SEPARUH",
+   "TERTUNGGAK",
+   "LAMBAT",
+   "TANGGUH",
+   "APPS",
+   "MALAM",
+   "DM"
+  ],
+  "beats": [
+   {
+    "kind": "thumb",
+    "out": "0:00.0–0:01.0",
+    "src": 12.0,
+    "srcr": "frame 0:12.0",
+    "hook": [
+     "IBU BAPA",
+     "LIAT BAYAR?",
+     "JANGAN TUDUH!"
+    ],
+    "hook_key": [
+     "JANGAN TUDUH!"
+    ],
+    "say": "(tiada — gambar statik)",
+    "vis": "Thumbnail: frame Farhan masa sebut 'bukan liat' (ekspresi tegas tapi senyum). Hook 3 baris, 'JANGAN TUDUH!' biru aksen.",
+    "sfx": "—",
+    "zoom_desc": "100%"
+   },
+   {
+    "out": "0:01.0–0:02.7",
+    "src": 0.8,
+    "srcr": "0:00.0–0:01.7",
+    "cap": "ibu bapa LIAT ke",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "Farhan · Yuran.my",
+      "y": 0.06
+     }
+    ],
+    "say": "Ibu bapa liat ke nak bayar yuran ni?",
+    "vis": "Label 'Farhan · Yuran.my' 0:01.1–0:04.1.",
+    "sfx": "—",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:02.7–0:06.2",
+    "src": 3.0,
+    "srcr": "0:01.7–0:05.2",
+    "cap": "10 hari bulan lah",
+    "ov": [
+     {
+      "t": "big",
+      "text": "10 HARI BULAN",
+      "y": 0.6,
+      "size": 50,
+      "sub": "baru bayar SEPARUH"
+     }
+    ],
+    "say": "Dari 10 hari bulan, 10 hari bulan lah bayar separuh je.",
+    "vis": "Kalendar kecil flip ke '10'; teks besar '10 HARI BULAN' (1.5 s) + 'baru bayar SEPARUH' dengan bar separuh penuh.",
+    "sfx": "pop lembut 0:03.0",
+    "zoom_desc": "110%",
+    "zoom": 1.1
+   },
+   {
+    "out": "0:06.4–0:11.3",
+    "src": 8.5,
+    "srcr": "0:05.4–0:10.3",
+    "cap": "minggu depan JANJI LAGI",
+    "ov": [
+     {
+      "t": "card",
+      "lines": [
+       "Kita: Peringatan yuran",
+       "Ibu bapa: Minggu depan",
+       "Ibu bapa: Minggu depan…"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Kita hantar peringatan, ibu bapa janji nak bayar minggu depan, minggu depan janji lagi.",
+    "vis": "Gelembung chat ringkas tersusun ikut sebutan (0:06.7, 0:08.8, 0:9.6). Hanya ayat yang disebut.",
+    "sfx": "ding halus x3",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:11.6–0:15.5",
+    "src": 13.4,
+    "srcr": "0:10.6–0:14.5",
+    "cap": "tapi LUPA nak bayar",
+    "ov": [
+     {
+      "t": "big",
+      "text": "LIAT",
+      "y": 0.57,
+      "size": 64,
+      "strike": "LIAT"
+     },
+     {
+      "t": "big",
+      "text": "LUPA",
+      "y": 0.66,
+      "size": 70,
+      "color": "#29ABE2"
+     }
+    ],
+    "say": "Sebenarnya, kadang-kadang bukan liat nak bayar, tapi lupa nak bayar.",
+    "vis": "'LIAT' dicoret merah (0:13.0) → 'LUPA' masuk biru aksen (0:14.3). Babak utama.",
+    "sfx": "pop 0:13.0, whoosh lembut 0:14.3",
+    "zoom_desc": "115%",
+    "zoom": 1.15
+   },
+   {
+    "out": "0:15.8–0:23.3",
+    "src": 19.0,
+    "srcr": "0:14.8–0:22.3",
+    "cap": "LAMBAT nak respon",
+    "ov": [
+     {
+      "t": "card",
+      "lines": [
+       "Ibu bapa: Berapa tunggakan?",
+       "(belum dibalas)"
+      ],
+      "ticks": [
+       "",
+       "…"
+      ],
+      "y": 0.52
+     },
+     {
+      "t": "big",
+      "text": "TERTUNGGAK",
+      "y": 0.6,
+      "size": 44,
+      "color": "#29ABE2"
+     }
+    ],
+    "say": "Sebabnya, tengah nak bayar, dia tanya kat kita, berapa tunggakan, kita lupa nak respon, lambat nak respon, dah tertunggak, dah terlupa.",
+    "vis": "Chat ibu bapa 'Berapa tunggakan?' (0:18.0); jam pasir 'belum dibalas' (0:20.2); 'TERTUNGGAK' muncul pada 0:22.4.",
+    "sfx": "ding 0:18.0, tick 0:20.2, pop 0:22.4",
+    "zoom_desc": "100% → 110% pada 0:20.2",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:24.0–0:32.1",
+    "src": 27.0,
+    "srcr": "0:23.0–0:31.1",
+    "cap": "saling LUPA-MELUPA",
+    "ov": [
+     {
+      "t": "card",
+      "title": "Saling lupa-melupa",
+      "lines": [
+       "Kita hantar reminder → dia lupa",
+       "Dia ingat → kita lambat respon"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Jadi, prosesnya saling lupa-melupa. Bila kita hantar reminder, dia pula lupa. Bila dia ingat, kita pula lambat respon. Sebab masing-masing buat kerja kan.",
+    "vis": "Kitaran 2 anak panah (Sekolah ⇄ Ibu bapa) berputar perlahan; baris kad keluar ikut sebutan (0:26.0, 0:28.4).",
+    "sfx": "whoosh lembut 0:24.2; pop 0:26.0, 0:28.4",
+    "zoom_desc": "100% → 110% pada 0:30.5",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:32.2–0:34.8",
+    "src": 33.0,
+    "srcr": "0:31.2–0:33.8",
+    "cap": "BILA-BILA MASA pun boleh",
+    "ov": [],
+    "say": "Bila parents ni nak bayar, bila-bila masa pun boleh,",
+    "vis": "Talking head; nada bertukar lega — muzik naik sedikit.",
+    "sfx": "—",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "kind": "broll",
+    "out": "0:34.9–0:37.5",
+    "srcr": "(atas suara 0:33.9–0:36.5)",
+    "broll": {
+     "file": "apps.mp4",
+     "t": 9.5,
+     "scale": 0.62,
+     "callout": [
+      [
+       0.03,
+       0.13,
+       0.97,
+       0.7
+      ]
+     ],
+     "blur": [
+      [
+       0.82,
+       0.02,
+       0.99,
+       0.085
+      ]
+     ]
+    },
+    "cap": "tahu nak BAYAR APA",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: Apps Yuran.my.MP4 @0:09.5 (Unpaid Invoices)",
+      "y": 0.83,
+      "size": 15,
+      "x": 12
+     }
+    ],
+    "say": "…buka je handphone, dah tahu dah nak kena bayar apa.",
+    "vis": "B-roll 2.6 s: skrin apps 'Unpaid Invoices' (Sek Integrasi Demo) dengan callout biru pada senarai invois. Nama demo diblur. Avatar pengguna (atas kanan) diblur.",
+    "sfx": "whoosh lembut",
+    "zoom_desc": "zoom perlahan ke senarai"
+   },
+   {
+    "out": "0:37.7–0:39.2",
+    "src": 37.4,
+    "srcr": "0:36.7–0:38.2",
+    "cap": "kurang alasan nak TANGGUH",
+    "ov": [],
+    "say": "Kurang alasan dia nak tangguh.",
+    "vis": "Punch-in.",
+    "sfx": "—",
+    "zoom_desc": "112%",
+    "zoom": 1.12
+   },
+   {
+    "kind": "broll",
+    "out": "0:39.3–0:42.0",
+    "srcr": "(atas suara 0:38.3–0:41.0)",
+    "broll": {
+     "file": "apps.mp4",
+     "t": 1.0,
+     "scale": 0.62,
+     "blur": [
+      [
+       0.82,
+       0.02,
+       0.99,
+       0.085
+      ]
+     ]
+    },
+    "cap": "semuanya pakai APPS",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: Apps Yuran.my.MP4 @0:00 (ikon apps)",
+      "y": 0.83,
+      "size": 15,
+      "x": 12
+     }
+    ],
+    "say": "Ibu bapa yang menggunakan sistem Yuran.my, semuanya pakai apps.",
+    "vis": "B-roll 2.7 s: skrin telefon dengan ikon apps Yuran.my, ketuk buka. Avatar pengguna (atas kanan) diblur.",
+    "sfx": "click lembut",
+    "zoom_desc": "—"
+   },
+   {
+    "out": "0:43.1–0:45.7",
+    "src": 43.4,
+    "srcr": "0:42.1–0:44.7",
+    "cap": "pukul ?? MALAM pun",
+    "ov": [
+     {
+      "t": "big",
+      "text": "PUKUL ?? MALAM",
+      "y": 0.6,
+      "size": 50,
+      "sub": "masih bayar lagi"
+     }
+    ],
+    "say": "Kadang-kadang pukul [19? / 11?] malam pun dia masih bayar lagi.",
+    "vis": "Ikon bulan + jam; teks besar jam yang disebut (PERLU SEMAK — lihat bawah).",
+    "sfx": "pop lembut 0:44.0",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:45.9–0:47.2",
+    "src": 45.5,
+    "srcr": "0:44.9–0:46.2",
+    "cap": "nak MACAM TU ke?",
+    "ov": [],
+    "say": "Pusat tuition tak nak macam tu ke?",
+    "vis": "Punch-in, soalan retorik.",
+    "sfx": "—",
+    "zoom_desc": "112%",
+    "zoom": 1.12
+   },
+   {
+    "out": "0:47.4–0:51.8",
+    "src": 48.5,
+    "srcr": "0:46.4–0:50.8",
+    "cap": "DM untuk keterangan lanjut",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "DM untuk keterangan lanjut",
+      "x": 60,
+      "y": 0.58,
+      "size": 22
+     }
+    ],
+    "say": "DM untuk keterangan lanjut, kot-kot sesuai, sistem kita boleh bantu pusat-pusat tuition.",
+    "vis": "Pil 'DM untuk keterangan lanjut' (ikut sebutan) muncul 0:47.4.",
+    "sfx": "pop lembut",
+    "zoom_desc": "100% → zoom out",
+    "zoom": 1.0
+   },
+   {
+    "kind": "end",
+    "out": "0:52.2–0:53.7",
+    "srcr": "—",
+    "cta": "DM untuk keterangan lanjut",
+    "say": "(muzik sahaja)",
+    "vis": "End card 1.5 s: biru #2A3B8F, Logo Yuran White, tagline, CTA (cadangan: ikut sebutan 'DM untuk keterangan lanjut'), hello@yuran.my.",
+    "sfx": "swoosh lembut",
+    "zoom_desc": "—"
+   }
+  ],
+  "perlu_semak": [
+   "ANGKA 'pukul 19 malam' (0:43.0 sumber): Whisper dengar '19'; semakan kedua dengar 'sebelas'. Saya tidak pilih sendiri — Farhan, apa yang disebut? (11 malam?)",
+   "'Dari 10 hari bulan' (0:01.7): mungkin 'Dah 10 hari bulan'. Angka 10 konsisten.",
+   "'tangguh' (0:37.9): transkrip pertama 'tanggung', semakan kedua 'tangguh'. Saya guna 'tangguh'.",
+   "Farhan sebut 'pusat tuition' (bukan sekolah/KAFA). Caption ikut sebutan — sahkan sasaran video ini.",
+   "CTA: TOFU tetapi Farhan sebut 'DM untuk keterangan lanjut'. Cadangan end card ikut sebutan; atau guna CTA TOFU DNA 'Follow untuk tips urus yuran sekolah'?",
+   "Durasi 53.7 s: melebihi TOFU 45 s; footage sudah ditrim, isi tidak dipotong."
+  ],
+  "caption_tiktok": "Ibu bapa liat bayar yuran? Jangan tuduh dulu. Kadang-kadang bukan liat, tapi lupa — kita hantar reminder dia lupa, dia ingat kita pula lambat respon. Dengan apps, buka handphone dah tahu nak bayar apa. DM untuk keterangan lanjut.",
+  "hashtags": "#yuranmy #yuransekolah #pusattuisyen #ibubapa #kutipanyuran"
+ },
+ {
+  "id": "YM-F-019",
+  "topik": "Anak Jatuh Malu",
+  "raw": "malu.mp4",
+  "drive_raw": "01_RAW/2026-12-05_Farhan/Anak Jatuh Malu.mp4",
+  "tag": "TOFU",
+  "src_dur": 41.4,
+  "out_dur": 43.9,
+  "keys": [
+   "LUPA.",
+   "LUPA",
+   "SEDIH",
+   "MALU",
+   "REMINDER",
+   "APPS",
+   "APPS,",
+   "INTERNET",
+   "DM",
+   "SISTEMATIK."
+  ],
+  "beats": [
+   {
+    "kind": "thumb",
+    "out": "0:00.0–0:01.0",
+    "src": 9.6,
+    "srcr": "frame 0:09.6",
+    "hook": [
+     "ANAK JATUH MALU",
+     "SEBAB YURAN"
+    ],
+    "hook_key": [
+     "ANAK JATUH MALU"
+    ],
+    "say": "(tiada — gambar statik)",
+    "vis": "Thumbnail: frame Farhan masa sebut 'muka sedih je' (ekspresi serius/simpati). Hook 2 baris.",
+    "sfx": "—",
+    "zoom_desc": "100%"
+   },
+   {
+    "out": "0:01.0–0:05.0",
+    "src": 2.0,
+    "srcr": "0:00.0–0:04.0",
+    "cap": "parents ni LUPA",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "Farhan · Yuran.my",
+      "y": 0.06
+     },
+     {
+      "t": "card",
+      "lines": [
+       "Reminder dihantar ✓"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Kita dah hantar reminder dah untuk parents buat bayaran, tapi kadang-kadang parents ni lupa.",
+    "vis": "Label 0:01.1–0:04.1. Notifikasi 'Reminder dihantar ✓' masuk 0:01.4, pudar pada 'lupa' (0:04.7).",
+    "sfx": "ding lembut 0:01.4",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:05.1–0:09.4",
+    "src": 6.0,
+    "srcr": "0:04.1–0:08.4",
+    "cap": "bagitahu kat ANAK",
+    "ov": [
+     {
+      "t": "card",
+      "lines": [
+       "Cikgu → Anak → Mak / Ayah"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Jadi kita bagitahu kat anak, suruh bagitahu kat ayah ataupun mak untuk bayar yuran.",
+    "vis": "Rantai ikon ringkas Cikgu → Anak → Mak/Ayah, anak panah bergerak ikut sebutan.",
+    "sfx": "whoosh halus x2",
+    "zoom_desc": "110%",
+    "zoom": 1.1
+   },
+   {
+    "out": "0:09.6–0:13.1",
+    "src": 9.6,
+    "srcr": "0:08.6–0:12.1",
+    "cap": "anak muka SEDIH je",
+    "ov": [],
+    "say": "Tiba-tiba anak muka sedih je. Ingatkan mak ayah dia tak ada duit.",
+    "vis": "Zoom perlahan 100→115% (tiada grafik — biar emosi muka Farhan). Muzik turun sedikit.",
+    "sfx": "—",
+    "zoom_desc": "zoom perlahan → 115%",
+    "zoom": 1.15
+   },
+   {
+    "out": "0:13.2–0:19.4",
+    "src": 15.0,
+    "srcr": "0:12.2–0:18.4",
+    "cap": "SUSAH nak masuk kelas",
+    "ov": [
+     {
+      "t": "card",
+      "lines": [
+       "“Mak, tadi cikgu cakap kat saya",
+       "suruh bayar yuran, nanti",
+       "susah nak masuk kelas.”"
+      ],
+      "y": 0.52
+     }
+    ],
+    "say": "Balik pun bagitahu mak ayah, 'mak tadi cikgu cakap kat saya suruh bayar yuran nanti susah nak masuk kelas.'",
+    "vis": "Kad petikan (kelabu #E7E8E9, teks hitam) muncul pada 0:14.9 dengan ayat anak seperti disebut.",
+    "sfx": "pop lembut 0:14.9",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:20.0–0:24.8",
+    "src": 21.0,
+    "srcr": "0:19.0–0:23.8",
+    "cap": "muka anak jadi MALU",
+    "ov": [
+     {
+      "t": "big",
+      "text": "MALU",
+      "y": 0.6,
+      "color": "#29ABE2",
+      "size": 72
+     }
+    ],
+    "say": "Kan tak pasal-pasal muka anak jadi malu sebabnya cikgu tegur anak pasal yuran dalam kelas.",
+    "vis": "Teks besar 'MALU' (0:21.9, 1.5 s). Punch-in.",
+    "sfx": "pop lembut 0:21.9",
+    "zoom_desc": "112%",
+    "zoom": 1.12
+   },
+   {
+    "out": "0:25.7–0:27.7",
+    "src": 25.8,
+    "srcr": "0:24.7–0:26.7",
+    "cap": "pakai APPS kan senang",
+    "ov": [],
+    "say": "Kalau bayar pakai apps kan senang,",
+    "vis": "Peralihan nada: muzik naik, senyum Farhan.",
+    "sfx": "swoosh lembut",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "kind": "broll",
+    "out": "0:27.8–0:30.3",
+    "srcr": "(atas suara 0:26.8–0:29.3)",
+    "broll": {
+     "file": "apps.mp4",
+     "t": 34.0,
+     "scale": 0.62,
+     "callout": [
+      [
+       0.03,
+       0.18,
+       0.97,
+       0.36
+      ]
+     ],
+     "blur": [
+      [
+       0.82,
+       0.02,
+       0.99,
+       0.085
+      ]
+     ]
+    },
+    "cap": "REMINDER dalam APPS",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: Apps Yuran.my.MP4 @0:34 (Latest Announcements)",
+      "y": 0.83,
+      "size": 15,
+      "x": 12
+     }
+    ],
+    "say": "…hantar je reminder dalam apps, parents akan dapat.",
+    "vis": "B-roll 2.5 s: skrin apps 'Latest Announcements' dengan callout pada pengumuman. Avatar pengguna (atas kanan) diblur.",
+    "sfx": "ding lembut",
+    "zoom_desc": "zoom perlahan"
+   },
+   {
+    "out": "0:30.4–0:31.6",
+    "src": 30.0,
+    "srcr": "0:29.4–0:30.6",
+    "cap": "tinggal nak BAYAR je",
+    "ov": [],
+    "say": "So tinggal nak bayar je.",
+    "vis": "Punch-in.",
+    "sfx": "—",
+    "zoom_desc": "110%",
+    "zoom": 1.1
+   },
+   {
+    "kind": "broll",
+    "out": "0:31.8–0:34.6",
+    "srcr": "(atas suara 0:30.8–0:33.6)",
+    "broll": {
+     "file": "apps.mp4",
+     "t": 14.0,
+     "scale": 0.62,
+     "blur": [
+      [
+       0.82,
+       0.02,
+       0.99,
+       0.085
+      ]
+     ]
+    },
+    "cap": "BILA-BILA MASA",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "B-roll: Apps Yuran.my.MP4 @0:14 (Pay With — FPX)",
+      "y": 0.83,
+      "size": 15,
+      "x": 12
+     }
+    ],
+    "say": "Jadi parents ni boleh bayar bila-bila masa, di mana saja dia berada.",
+    "vis": "B-roll 2.8 s: skrin 'Pay With' senarai bank FPX (tiada data peribadi). Avatar pengguna (atas kanan) diblur.",
+    "sfx": "whoosh lembut",
+    "zoom_desc": "—"
+   },
+   {
+    "out": "0:34.7–0:37.0",
+    "src": 35.4,
+    "srcr": "0:33.7–0:36.3",
+    "cap": "asalkan ada INTERNET",
+    "ov": [
+     {
+      "t": "big",
+      "text": "BILA-BILA MASA\\nDI MANA SAJA",
+      "y": 0.6,
+      "size": 40
+     }
+    ],
+    "say": "…di mana saja dia berada. Asalkan ada internet sahaja.",
+    "vis": "Teks 2 baris 'BILA-BILA MASA / DI MANA SAJA' + ikon wifi kecil pada 'internet'.",
+    "sfx": "pop lembut",
+    "zoom_desc": "100%",
+    "zoom": 1.0
+   },
+   {
+    "out": "0:37.4–0:42.2",
+    "src": 38.5,
+    "srcr": "0:36.4–0:41.2",
+    "cap": "pengurusan yuran SISTEMATIK",
+    "ov": [
+     {
+      "t": "pill",
+      "text": "DM kami",
+      "x": 150,
+      "y": 0.58,
+      "size": 24
+     }
+    ],
+    "say": "DM kami untuk maklumat macam mana nak uruskan pengurusan yuran yang lebih sistematik.",
+    "vis": "Pil 'DM kami' muncul 0:37.4.",
+    "sfx": "pop lembut",
+    "zoom_desc": "108% → zoom out",
+    "zoom": 1.08
+   },
+   {
+    "kind": "end",
+    "out": "0:42.4–0:43.9",
+    "srcr": "—",
+    "cta": "DM kami untuk maklumat lanjut",
+    "say": "(muzik sahaja)",
+    "vis": "End card 1.5 s: biru #2A3B8F, Logo Yuran White, tagline, CTA (cadangan ikut sebutan 'DM kami'), hello@yuran.my.",
+    "sfx": "swoosh lembut",
+    "zoom_desc": "—"
+   }
+  ],
+  "perlu_semak": [
+   "CTA: TOFU tetapi Farhan sebut 'DM kami untuk maklumat…'. Cadangan end card ikut sebutan; atau CTA TOFU DNA 'Follow untuk tips urus yuran sekolah'?",
+   "Topik sensitif (anak malu): tiada grafik emoji/kartun anak sedih — biar muka Farhan bercerita. Setuju?"
+  ],
+  "caption_tiktok": "Reminder dah hantar, tapi parents terlupa… akhirnya anak yang kena tegur dalam kelas dan jatuh malu. Dengan apps, reminder terus sampai kepada parents — bayar bila-bila masa, di mana saja. DM kami untuk maklumat lanjut.",
+  "hashtags": "#yuranmy #yuransekolah #ibubapa #cikgu #kutipanyuran"
+ }
+]
