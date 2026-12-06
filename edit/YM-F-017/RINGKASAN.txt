@@ -1,4 +1,4 @@
-RINGKASAN EDIT — YM-F-017_Kutipan Yuran Free Ke (preview 1)
+RINGKASAN EDIT — YM-F-017_Kutipan Yuran Free Ke (preview v2)
 Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
 Durasi: 46.0 s (1 s thumbnail + 43.5 s isi + 1.5 s end card)
 DNA: yuran-my/CLAUDE.md v2
@@ -72,6 +72,7 @@ DNA: yuran-my/CLAUDE.md v2
    End card ruang komen: "Berapa lama anda ambil masa untuk update payment?" + kotak "Tulis komen…" + hello@yuran.my (arahan Farhan: kekal komen).
 
 5) PERLU SEMAK
+   - Pembetulan v2 (komen Farhan): Teks hook thumbnail diturunkan ke bawah paras hidung supaya tidak terpotong di paparan feed.
    - Ejaan 'percuma' (0:02.8): Transkrip dengar 'penjuma'; ditulis 'percuma' (Farhan: teruskan).
    - Ejaan 'tally' (0:16.8): Transkrip pertama 'daily', semakan kedua 'tally'; ditulis 'tally'.
    - Durasi 46.0 s: Lebih 1 s dari sasaran TOFU 45 s; isi tidak dipotong (video sudah ditrim Farhan).

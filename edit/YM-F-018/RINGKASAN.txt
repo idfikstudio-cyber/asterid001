@@ -1,4 +1,4 @@
-RINGKASAN EDIT — YM-F-018_Jangan Tuduh-Tuduh Ye (preview 1)
+RINGKASAN EDIT — YM-F-018_Jangan Tuduh-Tuduh Ye (preview v2)
 Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
 Durasi: 53.6 s (1 s thumbnail + 51.1 s isi + 1.5 s end card)
 DNA: yuran-my/CLAUDE.md v2
@@ -70,6 +70,7 @@ DNA: yuran-my/CLAUDE.md v2
    Disebut & end card: "DM untuk keterangan lanjut" + hello@yuran.my (arahan Farhan: kekal DM).
 
 5) PERLU SEMAK
+   - Pembetulan v2 (komen Farhan): Teks hook thumbnail diturunkan ke bawah paras hidung supaya tidak terpotong di paparan feed.
    - Angka 'pukul 11 malam' (0:44.0): Transkrip dengar '19'; Farhan sahkan '11 malam'. Caption & teks besar: PUKUL 11 MALAM.
    - 'Dari 10 hari bulan' (0:02.7): Caption ikut transkrip 'Dari'; mungkin 'Dah'. Angka 10 tepat.
    - Ejaan 'tangguh' (0:38.9): Transkrip pertama 'tanggung', semakan kedua 'tangguh'; ditulis 'tangguh'.

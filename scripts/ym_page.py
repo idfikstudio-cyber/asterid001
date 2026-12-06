@@ -4,6 +4,7 @@ python3 ym_page.py <edit_dir> <render_out_dir> <page_dir> <ver>
 Baca config.json & transcript.json (edit_dir) dan plan.json (render_out_dir, dari ym_render.py).
 Tulis <page_dir>/index.html (video: preview.mp4, poster: thumb.jpg), <edit_dir>/RINGKASAN.txt, <edit_dir>/edit-log-row.csv.
 """
+import time
 import json, sys, re, os, html
 
 ED, RO, PD, VER = sys.argv[1:5]
@@ -121,7 +122,7 @@ L += ["", "   Warna & audio:", "   - Bokeh lembut (MediaPipe), subjek dijernihka
                 if E["type"] == "comment" else f"   Disebut & end card: \"{E['cta']}\" + hello@yuran.my (arahan Farhan: kekal DM)."), "",
       "5) PERLU SEMAK"] + [f"   - {a}: {b}" for a, b in TODO] + ["", "6) CAPTION TIKTOK", "   " + C["caption_tiktok"], "   " + C["hashtags"]]
 open(f"{ED}/RINGKASAN.txt", "w").write("\n".join(L) + "\n")
-note = (f"Preview {VER} 5/12/2026. {D:.1f}s; footage trim Farhan (isi tidak dipotong). "
+note = (f"Preview {VER} {time.strftime('%-d/%-m/%Y')}. {D:.1f}s; footage trim Farhan (isi tidak dipotong). "
         + ("CTA ruang komen (arahan Farhan). " if E["type"] == "comment" else f"CTA '{E['cta']}' ikut sebutan (arahan Farhan). ")
         + "Tiada rujukan-gaya; muzik dijana sendiri (MUSIC/ kosong); font Inter ganti Acumin Pro; B-roll blur ringan.")
 open(f"{ED}/edit-log-row.csv", "w").write(f"{C['id']},{C['topik'].replace(' ', '')},FARHAN,{C['tag']},{D:.1f},PREVIEW,\"{note}\"\n")

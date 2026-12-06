@@ -374,11 +374,14 @@ def thumb_frame():
     cap = cv2.VideoCapture(VSRC); cap.set(cv2.CAP_PROP_POS_MSEC, C["thumb_t"] * 1000)
     ok, f = cap.read(); i = int(C["thumb_t"] * FPS)
     f = grade(punch(f, 1.0, i))
-    g = np.linspace(0.55, 0, int(H * 0.42))[:, None, None]     # gelapkan atas sedikit utk teks
-    f[:len(g)] = (f[:len(g)] * (1 - g)).astype(np.uint8)
+    # hook di bawah paras hidung (komen Farhan: terlalu tinggi, terpotong di feed)
+    y0 = int(H * C.get("thumb_y", 0.52))
+    g = np.concatenate([np.linspace(0, 0.5, int(H * 0.08)), np.full(H - y0 + int(H * 0.04) - int(H * 0.08), 0.5)])[:, None, None]
+    a0 = y0 - int(H * 0.04)
+    f[a0:a0 + len(g)] = (f[a0:a0 + len(g)] * (1 - g[:H - a0])).astype(np.uint8)
     im = Image.fromarray(cv2.cvtColor(f, cv2.COLOR_BGR2RGB)).convert("RGBA")
     lines = C["hook"]; fh = fit_font("k", 124, lines, int(W * 0.82))
-    y = int(H * 0.11)
+    y = y0
     for ln in lines:
         sp = text_sprite([ln], fh, ACC if ln in C["hook_key"] else WHITE, stroke=14, gap=1.0)
         im.alpha_composite(sp, (CX - sp.width // 2, y)); y += int(fh.size * 1.12)

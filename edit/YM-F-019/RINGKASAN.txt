@@ -1,4 +1,4 @@
-RINGKASAN EDIT — YM-F-019_Anak Jatuh Malu (preview v1)
+RINGKASAN EDIT — YM-F-019_Anak Jatuh Malu (preview v2)
 Brand: Yuran.my | Spokesperson: Farhan | Tag skrip: TOFU
 Durasi: 43.9 s (1 s thumbnail + 41.4 s isi + 1.5 s end card)
 DNA: yuran-my/CLAUDE.md v2
@@ -50,13 +50,14 @@ DNA: yuran-my/CLAUDE.md v2
    Warna & audio:
    - Bokeh lembut (MediaPipe), subjek dijernihkan (bilateral + unsharp 0.35); reframe 106%.
    - Grade: kecerahan +0.015, kontras ×1.04, saturasi ×1.03; warna kulit asli kekal.
-   - Audio: high-pass 70 Hz, denoise ringan 10 dB, -14.3 LUFS, true peak -1.3 dBTP.
+   - Audio: high-pass 70 Hz, denoise ringan 10 dB, -14.3 LUFS, true peak -1.2 dBTP.
    - Muzik dijana sendiri (MUSIC/ kosong), ~24 dB bawah suara + ducking.
 
 4) CTA
    Disebut & end card: "DM kami untuk maklumat lanjut" + hello@yuran.my (arahan Farhan: kekal DM).
 
 5) PERLU SEMAK
+   - Pembetulan v2 (komen Farhan): Teks hook thumbnail diturunkan ke bawah paras hidung supaya tidak terpotong di paparan feed.
    - Topik sensitif: Tiada grafik kartun/emoji anak sedih; zoom perlahan pada muka Farhan semasa 'muka sedih'.
    - Tiada video rujukan-gaya: Tiada rujukan-gaya-*.mp4 dalam BRAND/; diteruskan ikut DNA dan gaya YM-F-016.
    - Preview MP4 di Drive: Alat Drive tidak boleh muat naik fail video besar; RINGKASAN & THUMB dimuat naik ke _PREVIEW, video ada di halaman ini.
