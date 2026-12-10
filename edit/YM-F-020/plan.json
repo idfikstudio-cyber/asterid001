@@ -1,0 +1,721 @@
+{
+ "offset": 1.0,
+ "content": 95.9,
+ "end_card": 1.5,
+ "total": 98.4,
+ "zoom": [
+  {
+   "t": 1.06,
+   "z": 1.1
+  },
+  {
+   "t": 10.8,
+   "z": 1.2
+  },
+  {
+   "t": 15.84,
+   "z": 1.1
+  },
+  {
+   "t": 22.74,
+   "z": 1.2
+  },
+  {
+   "t": 35.04,
+   "z": 1.1
+  },
+  {
+   "t": 44.8,
+   "z": 1.2
+  },
+  {
+   "t": 53.68,
+   "z": 1.1
+  },
+  {
+   "t": 60.46,
+   "z": 1.2
+  },
+  {
+   "t": 64.9,
+   "z": 1.1
+  },
+  {
+   "t": 71.26,
+   "z": 1.2
+  },
+  {
+   "t": 77.48,
+   "z": 1.1
+  },
+  {
+   "t": 83.1,
+   "z": 1.2
+  },
+  {
+   "t": 89.5,
+   "z": 1.1
+  },
+  {
+   "t": 94.84,
+   "z": 1.2
+  }
+ ],
+ "sfx": [
+  {
+   "t": 1.15,
+   "f": "pop"
+  },
+  {
+   "t": 7.3,
+   "f": "pop"
+  },
+  {
+   "t": 13.6,
+   "f": "pop"
+  },
+  {
+   "t": 15.8,
+   "f": "pop"
+  },
+  {
+   "t": 23.1,
+   "f": "whoosh"
+  },
+  {
+   "t": 31.4,
+   "f": "pop"
+  },
+  {
+   "t": 32.9,
+   "f": "click"
+  },
+  {
+   "t": 36.3,
+   "f": "pop"
+  },
+  {
+   "t": 40.9,
+   "f": "whoosh"
+  },
+  {
+   "t": 42.48,
+   "f": "whoosh"
+  },
+  {
+   "t": 46.6,
+   "f": "whoosh"
+  },
+  {
+   "t": 49.18,
+   "f": "whoosh"
+  },
+  {
+   "t": 54.4,
+   "f": "pop"
+  },
+  {
+   "t": 55.7,
+   "f": "click"
+  },
+  {
+   "t": 60.8,
+   "f": "bonk"
+  },
+  {
+   "t": 64.0,
+   "f": "pop"
+  },
+  {
+   "t": 65.28,
+   "f": "whoosh"
+  },
+  {
+   "t": 70.1,
+   "f": "pop"
+  },
+  {
+   "t": 72.0,
+   "f": "pop"
+  },
+  {
+   "t": 72.9,
+   "f": "click"
+  },
+  {
+   "t": 74.6,
+   "f": "click"
+  },
+  {
+   "t": 76.6,
+   "f": "click"
+  },
+  {
+   "t": 78.0,
+   "f": "click"
+  },
+  {
+   "t": 80.7,
+   "f": "click"
+  },
+  {
+   "t": 84.4,
+   "f": "pop"
+  },
+  {
+   "t": 91.0,
+   "f": "pop"
+  },
+  {
+   "t": 94.1,
+   "f": "pop"
+  },
+  {
+   "t": 94.14999999999999,
+   "f": "ding"
+  },
+  {
+   "t": 95.6,
+   "f": "pop"
+  },
+  {
+   "t": 96.8,
+   "f": "whoosh"
+  }
+ ],
+ "chunks": [
+  {
+   "text": "Sekarang ni belum",
+   "s": 1.06,
+   "e": 2.68
+  },
+  {
+   "text": "habis sepenuhnya",
+   "s": 2.68,
+   "e": 4.34
+  },
+  {
+   "text": "apa yang Encik Asri",
+   "s": 4.34,
+   "e": 5.04
+  },
+  {
+   "text": "maklumkan tadi.",
+   "s": 5.04,
+   "e": 5.98
+  },
+  {
+   "text": "Kita guna pakai lah.",
+   "s": 5.98,
+   "e": 6.9
+  },
+  {
+   "text": "Kita baru pakai",
+   "s": 6.9,
+   "e": 7.48
+  },
+  {
+   "text": "separuh sahaja",
+   "s": 7.48,
+   "e": 8.24
+  },
+  {
+   "text": "features yang ada",
+   "s": 8.24,
+   "e": 9.52
+  },
+  {
+   "text": "dekat Yuran.my.",
+   "s": 9.52,
+   "e": 10.73
+  },
+  {
+   "text": "Kenapa Meatech",
+   "s": 10.8,
+   "e": 11.7
+  },
+  {
+   "text": "pakai?",
+   "s": 11.7,
+   "e": 12.09
+  },
+  {
+   "text": "Sebab main reason,",
+   "s": 12.2,
+   "e": 13.67
+  },
+  {
+   "text": "star rating lah.",
+   "s": 13.7,
+   "e": 14.38
+  },
+  {
+   "text": "Kita terikat dengan",
+   "s": 14.38,
+   "e": 15.28
+  },
+  {
+   "text": "star rating.",
+   "s": 15.28,
+   "e": 15.75
+  },
+  {
+   "text": "Tiga elemen dalam",
+   "s": 15.84,
+   "e": 16.92
+  },
+  {
+   "text": "star rating yang",
+   "s": 16.92,
+   "e": 18.24
+  },
+  {
+   "text": "kami dah masukkan.",
+   "s": 18.24,
+   "e": 19.41
+  },
+  {
+   "text": "Kita akan masukkan",
+   "s": 19.46,
+   "e": 20.5
+  },
+  {
+   "text": "lagi.",
+   "s": 20.5,
+   "e": 20.8
+  },
+  {
+   "text": "Kita akan minta",
+   "s": 20.8,
+   "e": 21.32
+  },
+  {
+   "text": "untuk Encik Asri",
+   "s": 21.32,
+   "e": 22.18
+  },
+  {
+   "text": "masukkan lagi.",
+   "s": 22.18,
+   "e": 22.74
+  },
+  {
+   "text": "So elemen pertama",
+   "s": 22.74,
+   "e": 23.66
+  },
+  {
+   "text": "of course untuk",
+   "s": 23.66,
+   "e": 25.18
+  },
+  {
+   "text": "staff.",
+   "s": 25.18,
+   "e": 25.87
+  },
+  {
+   "text": "Pengurusan data",
+   "s": 25.92,
+   "e": 26.76
+  },
+  {
+   "text": "staff.",
+   "s": 26.76,
+   "e": 27.12
+  },
+  {
+   "text": "Sebabnya kami boleh,",
+   "s": 27.12,
+   "e": 28.37
+  },
+  {
+   "text": "Yuran.my ni dia",
+   "s": 28.4,
+   "e": 29.48
+  },
+  {
+   "text": "boleh walaupun",
+   "s": 29.48,
+   "e": 30.42
+  },
+  {
+   "text": "contoh saya owner",
+   "s": 30.42,
+   "e": 32.16
+  },
+  {
+   "text": "dan juga HOD semua",
+   "s": 32.16,
+   "e": 34.38
+  },
+  {
+   "text": "ada ID.",
+   "s": 34.38,
+   "e": 34.93
+  },
+  {
+   "text": "Tapi HOD tak boleh",
+   "s": 35.04,
+   "e": 36.4
+  },
+  {
+   "text": "nampak pun internal",
+   "s": 36.4,
+   "e": 37.8
+  },
+  {
+   "text": "HR punya function",
+   "s": 37.8,
+   "e": 39.72
+  },
+  {
+   "text": "lah kat dalam tu.",
+   "s": 39.72,
+   "e": 40.46
+  },
+  {
+   "text": "Dan yang keduanya",
+   "s": 40.46,
+   "e": 41.3
+  },
+  {
+   "text": "mempercepatkan untuk",
+   "s": 41.3,
+   "e": 42.52
+  },
+  {
+   "text": "proses dapat report",
+   "s": 42.52,
+   "e": 44.46
+  },
+  {
+   "text": "tu.",
+   "s": 44.46,
+   "e": 44.77
+  },
+  {
+   "text": "So and then dalam",
+   "s": 44.8,
+   "e": 46.24
+  },
+  {
+   "text": "satu lagi elemen",
+   "s": 46.24,
+   "e": 47.0
+  },
+  {
+   "text": "dalam star rating",
+   "s": 47.0,
+   "e": 48.16
+  },
+  {
+   "text": "adalah penggunaan",
+   "s": 48.16,
+   "e": 49.34
+  },
+  {
+   "text": "sistem pengurusan",
+   "s": 49.34,
+   "e": 51.56
+  },
+  {
+   "text": "pelajar secara",
+   "s": 51.56,
+   "e": 52.6
+  },
+  {
+   "text": "online sepenuhnya.",
+   "s": 52.6,
+   "e": 53.68
+  },
+  {
+   "text": "Sebab kalau kita",
+   "s": 53.68,
+   "e": 54.26
+  },
+  {
+   "text": "pakai Google Drive,",
+   "s": 54.26,
+   "e": 55.09
+  },
+  {
+   "text": "kita pakai Excel",
+   "s": 55.12,
+   "e": 56.52
+  },
+  {
+   "text": "dekat dalam Google",
+   "s": 56.52,
+   "e": 57.58
+  },
+  {
+   "text": "punya platform,",
+   "s": 57.58,
+   "e": 58.95
+  },
+  {
+   "text": "kami dah guna",
+   "s": 59.04,
+   "e": 59.82
+  },
+  {
+   "text": "sebelum tu.",
+   "s": 59.82,
+   "e": 60.37
+  },
+  {
+   "text": "JPK tak mengiktiraf",
+   "s": 60.46,
+   "e": 61.5
+  },
+  {
+   "text": "lah itu sebagai",
+   "s": 61.5,
+   "e": 62.08
+  },
+  {
+   "text": "online sepenuhnya.",
+   "s": 62.08,
+   "e": 62.92
+  },
+  {
+   "text": "So dia memang nak",
+   "s": 62.92,
+   "e": 63.96
+  },
+  {
+   "text": "college management",
+   "s": 63.96,
+   "e": 64.48
+  },
+  {
+   "text": "system.",
+   "s": 64.48,
+   "e": 64.9
+  },
+  {
+   "text": "So bila buka sahaja",
+   "s": 64.9,
+   "e": 66.24
+  },
+  {
+   "text": "Yuran.my dekat depan",
+   "s": 66.24,
+   "e": 67.86
+  },
+  {
+   "text": "pegawai ataupun",
+   "s": 67.86,
+   "e": 68.78
+  },
+  {
+   "text": "panel JPK,",
+   "s": 68.78,
+   "e": 69.68
+  },
+  {
+   "text": "memang dia kata ah",
+   "s": 69.68,
+   "e": 70.5
+  },
+  {
+   "text": "ok cukup dah.",
+   "s": 70.5,
+   "e": 71.26
+  },
+  {
+   "text": "So dia dah nampak",
+   "s": 71.26,
+   "e": 71.96
+  },
+  {
+   "text": "maklumat disiplin",
+   "s": 71.96,
+   "e": 73.34
+  },
+  {
+   "text": "pelajar dekat situ,",
+   "s": 73.34,
+   "e": 74.11
+  },
+  {
+   "text": "maklumat result",
+   "s": 74.16,
+   "e": 74.84
+  },
+  {
+   "text": "keputusan pelajar",
+   "s": 74.84,
+   "e": 75.64
+  },
+  {
+   "text": "dekat situ,",
+   "s": 75.64,
+   "e": 76.11
+  },
+  {
+   "text": "maklumat informasi",
+   "s": 76.16,
+   "e": 77.16
+  },
+  {
+   "text": "dia,",
+   "s": 77.16,
+   "e": 77.47
+  },
+  {
+   "text": "atau pinjaman",
+   "s": 77.48,
+   "e": 78.48
+  },
+  {
+   "text": "pelajar dekat situ.",
+   "s": 78.48,
+   "e": 79.41
+  },
+  {
+   "text": "Dia ada maklumat",
+   "s": 79.46,
+   "e": 80.68
+  },
+  {
+   "text": "peribadi pelajar",
+   "s": 80.68,
+   "e": 81.42
+  },
+  {
+   "text": "pun kita boleh",
+   "s": 81.42,
+   "e": 81.92
+  },
+  {
+   "text": "access at any time.",
+   "s": 81.92,
+   "e": 83.03
+  },
+  {
+   "text": "So itu semua dah",
+   "s": 83.1,
+   "e": 84.44
+  },
+  {
+   "text": "cukup merangkumi",
+   "s": 84.44,
+   "e": 86.0
+  },
+  {
+   "text": "apa yang pihak JPK",
+   "s": 86.0,
+   "e": 86.9
+  },
+  {
+   "text": "nak lah.",
+   "s": 86.9,
+   "e": 87.24
+  },
+  {
+   "text": "Itu yang kelebihan",
+   "s": 87.24,
+   "e": 88.58
+  },
+  {
+   "text": "Yuran.my tersendiri.",
+   "s": 88.58,
+   "e": 89.39
+  },
+  {
+   "text": "So dekat sini,",
+   "s": 89.5,
+   "e": 90.23
+  },
+  {
+   "text": "memang ada 3 elemen",
+   "s": 90.24,
+   "e": 92.4
+  },
+  {
+   "text": "dekat dalam",
+   "s": 92.4,
+   "e": 92.92
+  },
+  {
+   "text": "penilaian tu kami",
+   "s": 92.92,
+   "e": 93.94
+  },
+  {
+   "text": "dapat markah penuh.",
+   "s": 93.94,
+   "e": 94.84
+  },
+  {
+   "text": "Based on kita buka",
+   "s": 94.84,
+   "e": 96.06
+  },
+  {
+   "text": "portal Yuran.my je.",
+   "s": 96.06,
+   "e": 96.97
+  }
+ ],
+ "sents": [
+  [
+   1.06,
+   10.58
+  ],
+  [
+   10.8,
+   15.6
+  ],
+  [
+   15.84,
+   22.74
+  ],
+  [
+   22.74,
+   34.78
+  ],
+  [
+   35.04,
+   44.62
+  ],
+  [
+   44.8,
+   53.56
+  ],
+  [
+   53.68,
+   60.22
+  ],
+  [
+   60.46,
+   64.9
+  ],
+  [
+   64.9,
+   71.16
+  ],
+  [
+   71.26,
+   77.32
+  ],
+  [
+   77.48,
+   82.88
+  ],
+  [
+   83.1,
+   89.24
+  ],
+  [
+   89.5,
+   94.76
+  ],
+  [
+   94.84,
+   96.82
+  ]
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "fix_at": {
+  "10.4": "Yuran.my",
+  "31.54": "Pengurusan",
+  "34.48": "Yuran.my",
+  "38.0": "owner",
+  "44.02": "internal",
+  "46.26": "function",
+  "76.3": "JPK",
+  "77.14": "mengiktiraf",
+  "80.3": "college",
+  "86.1": "Yuran.my",
+  "88.96": "JPK",
+  "103.18": "any",
+  "107.98": "JPK",
+  "109.52": "kelebihan",
+  "110.32": "Yuran.my",
+  "110.7": "",
+  "110.8": "tersendiri",
+  "116.78": "markah",
+  "119.08": "Yuran.my"
+ },
+ "audio": "/tmp/claude-0/s/951446928151/scratchpad/ym/clean2.wav",
+ "start": 1.45,
+ "end": 119.9,
+ "sil_db": -45,
+ "force_cut": [
+  [
+   59.2,
+   60.1
+  ],
+  [
+   61.12,
+   64.35
+  ]
+ ],
+ "force_keep": [
+  [
+   60.1,
+   61.12
+  ],
+  [
+   64.35,
+   65.6
+  ]
+ ],
+ "id": "YM-F-020",
+ "topik": "Testimoni Meatech Star Rating",
+ "tag": "TOFU",
+ "face": [
+  580,
+  755
+ ],
+ "z_base": 1.1,
+ "z_punch": 1.2,
+ "thumb_o": 89.6,
+ "hook": {
+  "chip": "TESTIMONI",
+  "l1": "KENAPA MEATECH",
+  "l2": "PAKAI YURAN.MY?"
+ },
+ "key": [
+  "star",
+  "rating",
+  "Tiga",
+  "3",
+  "elemen",
+  "report",
+  "online",
+  "sepenuhnya",
+  "Yuran.my",
+  "markah",
+  "penuh.",
+  "ID.",
+  "JPK",
+  "JPK,",
+  "mengiktiraf",
+  "separuh",
+  "cepat"
+ ],
+ "anim": [
+  {
+   "k": "label",
+   "s": 1.15,
+   "e": 4.6,
+   "text": "Wakil Meatech International College"
+  },
+  {
+   "k": "progress",
+   "s": 7.3,
+   "e": 10.6,
+   "text": "Baru guna separuh features",
+   "fill": 0.5
+  },
+  {
+   "k": "stars",
+   "s": 13.6,
+   "e": 15.75,
+   "text": "STAR RATING"
+  },
+  {
+   "k": "big",
+   "s": 15.8,
+   "e": 17.6,
+   "text": "3 ELEMEN"
+  },
+  {
+   "k": "header",
+   "s": 23.1,
+   "e": 40.4,
+   "n": "ELEMEN 1",
+   "text": "Data staff"
+  },
+  {
+   "k": "ids",
+   "s": 31.4,
+   "e": 35.0,
+   "items": [
+    [
+     31.5,
+     "Owner",
+     "ada ID"
+    ],
+    [
+     32.9,
+     "HOD",
+     "ada ID"
+    ]
+   ]
+  },
+  {
+   "k": "lock",
+   "s": 36.3,
+   "e": 40.3,
+   "text": "HOD tak nampak fungsi internal HR"
+  },
+  {
+   "k": "header",
+   "s": 40.9,
+   "e": 46.3,
+   "n": "ELEMEN 2",
+   "text": "Report lebih cepat"
+  },
+  {
+   "k": "header",
+   "s": 46.6,
+   "e": 64.8,
+   "n": "ELEMEN 3",
+   "text": "Pengurusan pelajar online"
+  },
+  {
+   "k": "compare",
+   "s": 54.4,
+   "e": 62.9,
+   "items": [
+    [
+     54.5,
+     "Google Drive"
+    ],
+    [
+     55.7,
+     "Excel"
+    ]
+   ],
+   "x_at": 60.8,
+   "x_text": "Tidak diiktiraf online sepenuhnya"
+  },
+  {
+   "k": "check",
+   "s": 64.0,
+   "e": 65.4,
+   "text": "College management system"
+  },
+  {
+   "k": "quote",
+   "s": 70.1,
+   "e": 71.9,
+   "text": "“OK, cukup dah.”",
+   "by": "Panel JPK"
+  },
+  {
+   "k": "checklist",
+   "s": 72.0,
+   "e": 83.0,
+   "title": "Panel nampak dalam Yuran.my",
+   "items": [
+    [
+     72.9,
+     "Disiplin pelajar"
+    ],
+    [
+     74.6,
+     "Keputusan pelajar"
+    ],
+    [
+     76.6,
+     "Informasi pelajar"
+    ],
+    [
+     78.0,
+     "Pinjaman pelajar"
+    ],
+    [
+     80.7,
+     "Maklumat peribadi"
+    ]
+   ],
+   "foot": [
+    81.9,
+    "Akses bila-bila masa"
+   ]
+  },
+  {
+   "k": "check",
+   "s": 84.4,
+   "e": 89.3,
+   "text": "Merangkumi keperluan JPK"
+  },
+  {
+   "k": "big",
+   "s": 91.0,
+   "e": 92.6,
+   "text": "3 ELEMEN"
+  },
+  {
+   "k": "big",
+   "s": 94.1,
+   "e": 95.6,
+   "text": "MARKAH PENUH"
+  },
+  {
+   "k": "cta",
+   "s": 95.6,
+   "e": 96.94,
+   "text": "Follow untuk tips urus yuran sekolah"
+  }
+ ],
+ "broll": [
+  {
+   "s": 42.6,
+   "e": 45.3,
+   "clip": "b1",
+   "src": "B-ROLL/B-Roll_SistemYuran.my.mp4",
+   "at": 115.6,
+   "crop": [
+    0,
+    60,
+    1150,
+    972
+   ],
+   "tag": "Report dalam Yuran.my",
+   "why": "'mempercepatkan untuk proses dapat report tu' (skrin Report sistem Yuran.my)"
+  },
+  {
+   "s": 49.3,
+   "e": 52.1,
+   "clip": "b2",
+   "src": "B-ROLL/Sek-Integrasi-Demo-Yuran.My",
+   "at": 0.8,
+   "crop": [
+    0,
+    60,
+    1920,
+    972
+   ],
+   "blur": [
+    [
+     1150,
+     455,
+     1520,
+     500
+    ]
+   ],
+   "tag": "Sistem online Yuran.my",
+   "why": "'penggunaan sistem pengurusan pelajar secara online' (log masuk portal Yuran.my; emel diblur)"
+  },
+  {
+   "s": 65.4,
+   "e": 68.2,
+   "clip": "b3",
+   "src": "B-ROLL/B-Roll Pantau Yuran.mp4",
+   "at": 8.0,
+   "crop": [
+    0,
+    90,
+    1080,
+    1920
+   ],
+   "tag": "Portal Yuran.my",
+   "why": "'bila buka sahaja Yuran.my dekat depan pegawai' (dashboard Yuran.my di telefon)"
+  }
+ ],
+ "cta": "Follow untuk tips urus yuran sekolah",
+ "tagline": "Cara MUDAH Urus Yuran",
+ "email": "hello@yuran.my"
+}

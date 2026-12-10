@@ -1,0 +1,265 @@
+{
+ "tajuk": "Testimoni Meatech: kenapa pakai Yuran.my untuk star rating",
+ "status": "Preview v1",
+ "ver": "v1",
+ "tarikh": "10 Dis 2026",
+ "spokesperson": "Wakil Meatech International College (nama belum disahkan)",
+ "edit_intro": "Rakaman majlis (telefon, tiada mikrofon) 2:03 dipotong kepada 95.9 s isi: senyap > 0.3 s dan ulangan/gagap dibuang, semua ayat yang disebut dikekalkan. Thumbnail 1 s + isi 95.9 s + end card 1.5 s = 98.4 s. Animasi muncul lebih kurang setiap 7 saat, setiap satu tepat pada perkataan yang disebut. Cerita: baru guna separuh features → kenapa Meatech: star rating, 3 elemen → Elemen 1 data staff → Elemen 2 report → Elemen 3 online sepenuhnya → depan panel: “OK, cukup dah” → markah penuh.",
+ "seg": [
+  [
+   0,
+   1.0,
+   "Thumbnail",
+   "Chip TESTIMONI + KENAPA MEATECH / PAKAI YURAN.MY?"
+  ],
+  [
+   1.0,
+   10.8,
+   "Pembuka",
+   "Label wakil Meatech; baru guna separuh features Yuran.my"
+  ],
+  [
+   10.8,
+   22.7,
+   "Kenapa: star rating",
+   "Bintang STAR RATING, teks besar 3 ELEMEN"
+  ],
+  [
+   22.7,
+   40.5,
+   "Elemen 1: data staff",
+   "Owner & HOD ada ID; HOD tak nampak fungsi internal HR"
+  ],
+  [
+   40.5,
+   44.8,
+   "Elemen 2: report",
+   "B-roll skrin Report Yuran.my"
+  ],
+  [
+   44.8,
+   64.9,
+   "Elemen 3: online",
+   "B-roll log masuk portal; Google Drive / Excel ✗ tidak diiktiraf; ✓ college management system"
+  ],
+  [
+   64.9,
+   89.5,
+   "Depan panel JPK",
+   "B-roll dashboard; “OK, cukup dah.”; senarai maklumat pelajar ✓; merangkumi keperluan JPK"
+  ],
+  [
+   89.5,
+   96.9,
+   "Keputusan",
+   "3 ELEMEN, MARKAH PENUH, pil CTA Follow"
+  ],
+  [
+   96.9,
+   98.4,
+   "End card",
+   "Logo putih + Cara MUDAH Urus Yuran + CTA + hello@yuran.my"
+  ]
+ ],
+ "beats_why": {
+  "1.15": "(awal isi) label nama",
+  "7.3": "“baru pakai separuh sahaja features”",
+  "13.6": "“main reason, star rating”",
+  "15.8": "“Tiga elemen dalam star rating”",
+  "23.1": "“elemen pertama… untuk staff”",
+  "31.4": "“contoh saya owner dan juga HOD semua ada ID”",
+  "36.3": "“HOD tak boleh nampak… internal HR”",
+  "40.9": "“yang keduanya mempercepatkan… report”",
+  "42.6": "“proses dapat report tu”",
+  "46.6": "“satu lagi elemen dalam star rating”",
+  "49.3": "“sistem pengurusan pelajar secara online”",
+  "54.4": "“kalau kita pakai Google Drive… Excel”",
+  "60.8": "",
+  "64.0": "“college management system”",
+  "65.4": "“bila buka sahaja Yuran.my depan pegawai”",
+  "70.1": "“dia kata ah ok cukup dah”",
+  "72.0": "“maklumat disiplin… keputusan… pinjaman… peribadi”",
+  "84.4": "“merangkumi apa yang pihak JPK nak”",
+  "91.0": "“memang ada 3 elemen”",
+  "94.1": "“kami dapat markah penuh”",
+  "95.6": "(CTA TOFU, sebelum end card)"
+ },
+ "grd": [
+  [
+   "Bokeh latar",
+   "MediaPipe, jejari 8",
+   "Latar bilik kabur lembut; spokesperson dan rakan di sebelah tajam (gaya guideline)."
+  ],
+  [
+   "Reframe",
+   "110% / 120%",
+   "Ruang siling kosong dikurangkan; muka di sepertiga atas."
+  ],
+  [
+   "Kecerahan & kontras",
+   "+0.02, ×1.05",
+   "Lebih terang dan jelas di bawah lampu dewan."
+  ],
+  [
+   "Saturasi",
+   "×1.04",
+   "Sedikit sahaja; warna kulit asli kekal (tiada anjakan oren/merah)."
+  ],
+  [
+   "B-roll skrin",
+   "tiada grade",
+   "Rakaman skrin Yuran.my kekal warna asal."
+  ]
+ ],
+ "done": [
+  [
+   "Animasi setiap ±7 saat",
+   "20 animasi + B-roll (label, bar SEPARUH, bintang star rating, 3 ELEMEN, tajuk Elemen 1/2/3, kad ID, kunci HR, Drive/Excel ✗, ✓ college management system, petikan “OK, cukup dah.”, senarai semak, ✓ keperluan JPK, MARKAH PENUH, CTA). Jarak paling jauh antara animasi baharu ±7 s; lihat jadual dalam Pelan edit.",
+   7.3
+  ],
+  [
+   "Audio dijelaskan (tiada mikrofon)",
+   "High-pass/low-pass, denoise FFT adaptif + NLM, EQ buang dengung bilik & tambah kejelasan, expander lembut kurangkan gema antara perkataan, compressor, de-esser, -14 LUFS. Dengar perbandingan dalam tab Warna & audio.",
+   24.0
+  ],
+  [
+   "Potongan",
+   "Senyap > 0.3 s dan ulangan dibuang: 2:03 → 95.9 s isi. Disemak dengan transkrip semula audio yang dipotong (tiada perkataan hilang).",
+   1.0
+  ],
+  [
+   "Thumbnail 1 saat",
+   "Chip TESTIMONI + KENAPA MEATECH / PAKAI YURAN.MY? (dari sebutan “Kenapa Meatech pakai?”). PNG 1080×1920 dieksport.",
+   0.3
+  ],
+  [
+   "B-roll sistem Yuran.my (3)",
+   "Skrin Report, log masuk portal (emel diblur), dashboard telefon (angka agregat sahaja, tiada data individu). Setiap satu < 3 s, suara terus berjalan.",
+   42.6
+  ],
+  [
+   "Caption",
+   "Sepanjang isi, 1–4 perkataan, Inter ExtraBold putih + outline gelap (Inter ganti Acumin Pro), kata kunci biru #29ABE2, dalam safe zone.",
+   2.0
+  ],
+  [
+   "End card",
+   "Logo putih atas biru #2A3B8F (tiada shadow/lutsinar), Cara MUDAH Urus Yuran, CTA TOFU, hello@yuran.my. Tiada logo di awal.",
+   96.9
+  ]
+ ],
+ "todo": [
+  [
+   "Dengar & sahkan perkataan yang dibetulkan",
+   "Audio bilik kurang jelas; Whisper dengar lain. Caption guna: Yuran.my (dengar “MyYuran”), “Pengurusan data staff” (dengar “Pekerjaan/bekalan”), “contoh saya owner” (dengar “online”), “internal HR punya function” (dengar “interval HR punya mention”), “mengiktiraf” (dengar “mengedit”), “college management system” (dengar “polish”), “at any time” (dengar “at easy time”), “kelebihan Yuran.my tersendiri” (dengar “mengalami MyYuran dekat sendiri”, paling tidak pasti).",
+   28.4
+  ],
+  [
+   "“markah penuh” atau “maklumat penuh”?",
+   "Dua daripada tiga transkrip dengar “maklumat penuh”. Caption & teks besar MARKAH PENUH guna “markah penuh” kerana sesuai dengan “3 elemen dalam penilaian”. Ini dakwaan fakta: sila dengar dan sahkan sebelum siar.",
+   94.1
+  ],
+  [
+   "JPK atau GPK?",
+   "Whisper dengar “GPK” (3 kali). Saya tulis “JPK” (badan yang menilai star rating kolej kemahiran). Sahkan nama badan yang betul.",
+   60.5
+  ],
+  [
+   "Nama & jawatan spokesperson",
+   "Label sekarang “Wakil Meatech International College”. Beri nama dan jawatan untuk label.",
+   1.15
+  ],
+  [
+   "Kebenaran papar nama Meatech",
+   "DNA Yuran.my minta nama pelanggan diblur, tapi testimoni ini perlu nama kolej (hook, label, caption). Sahkan Meatech setuju."
+  ],
+  [
+   "Ulangan / gagap yang dibuang",
+   "Bahagian yang Whisper tidak transkrip dianggap ulangan dan dibuang (masa sumber): 0:14.9–0:15.7, 0:48.7–0:50.2, 0:59.2–1:00.1, 1:01.1–1:04.4, 1:10.5–1:11.4, 1:21.8–1:24.5, 1:32.5–1:32.9, 1:53.3–1:54.2. Sila dengar terutama 0:49–0:53 video (“sistem pengurusan pelajar”).",
+   49.3
+  ],
+  [
+   "CTA TOFU (tiada skrip)",
+   "Tiada fail skrip, jadi ikut peraturan: CTA TOFU “Follow untuk tips urus yuran sekolah”. Testimoni lepas (YM-F-011/012) guna BOFU; tukar jika mahu."
+  ],
+  [
+   "Durasi 98.4 s",
+   "Melebihi sasaran TOFU 20–45 s. Tiada ayat dibuang selain ulangan. Jika mahu lebih pendek, cadangan: buang pembuka 0:01–0:10.8 dan “Kita akan masukkan lagi…” (±8 s)."
+  ],
+  [
+   "Tiada muzik latar",
+   "Folder MUSIC/ tiada dalam Konten › Yuran.my, jadi tiada muzik (peraturan: muzik dari MUSIC/ sahaja). Muat naik muzik jika mahu."
+  ],
+  [
+   "Tiada video rujukan gaya",
+   "BRAND/ tiada rujukan-gaya-*.mp4; diteruskan ikut DNA dan gaya YM-F-012/019."
+  ],
+  [
+   "Pembersih audio AI tidak digunakan",
+   "Model DeepFilterNet (dari sumber pihak ketiga) disekat oleh semakan keselamatan, jadi guna penapis ffmpeg. Bunyi bilik berkurang banyak tetapi sedikit gema masih ada."
+  ],
+  [
+   "Preview MP4 & log belum di Drive",
+   "Alat Drive tidak boleh muat naik video besar atau tulis ganti log. RINGKASAN & THUMB dimuat naik ke _PREVIEW; tambah baris log manual."
+  ]
+ ],
+ "tt": "Kenapa Meatech International College pakai Yuran.my? Sebab star rating. Data staff, report lebih cepat dan pengurusan pelajar online sepenuhnya, semua dalam satu portal. Follow untuk tips urus yuran sekolah.",
+ "hs": "#yuranmy #testimoni #starrating #pengurusankolej #sistemonline",
+ "aud": [
+  [
+   "Asal",
+   "−30.0 LUFS, SNR ±16 dB",
+   "Suara perlahan dan tenggelam dalam dengung dewan (telefon, tiada mikrofon)."
+  ],
+  [
+   "High-pass / low-pass",
+   "90 Hz / 11 kHz",
+   "Buang dengung rendah aircond/PA dan desis tinggi."
+  ],
+  [
+   "Denoise FFT adaptif",
+   "15 dB, ikut profil bunyi",
+   "Bunyi latar bilik berkurang tanpa suara jadi “robot”."
+  ],
+  [
+   "Denoise NLM",
+   "s=3",
+   "Kurangkan desis yang tinggal."
+  ],
+  [
+   "EQ",
+   "−4 dB @220 Hz, −2 dB @450 Hz",
+   "Kurangkan bunyi “boomy”/gema dewan."
+  ],
+  [
+   "EQ kejelasan",
+   "+3.5 dB @3.2 kHz, +1.5 dB @6.5 kHz",
+   "Konsonan lebih jelas, mudah difahami."
+  ],
+  [
+   "Expander lembut",
+   "maks −8 dB",
+   "Ekor gema antara perkataan lebih senyap; tidak dipotong habis."
+  ],
+  [
+   "Compressor + de-esser",
+   "3:1",
+   "Suara lebih sekata; bunyi “s” tidak tajam."
+  ],
+  [
+   "Selepas bersih",
+   "SNR ±41 dB",
+   "Beza suara dengan bunyi latar naik ±25 dB."
+  ],
+  [
+   "SFX",
+   "pop, whoosh, klik, ding lembut",
+   "Ikut kemunculan animasi; dijana sendiri, tiada muzik (MUSIC/ tiada)."
+  ],
+  [
+   "Loudness akhir",
+   "(diukur selepas render)",
+   ""
+  ]
+ ]
+}

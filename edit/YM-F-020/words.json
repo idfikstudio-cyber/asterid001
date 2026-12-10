@@ -1,0 +1,2288 @@
+[
+ {
+  "w": "Sekarang",
+  "s": 1.5,
+  "e": 2.0,
+  "fixed": false,
+  "sent_end": false,
+  "os": 0.06,
+  "oe": 0.56
+ },
+ {
+  "w": "ni",
+  "s": 2.0,
+  "e": 2.18,
+  "fixed": false,
+  "sent_end": false,
+  "os": 0.56,
+  "oe": 0.74
+ },
+ {
+  "w": "belum",
+  "s": 2.18,
+  "e": 3.12,
+  "fixed": false,
+  "sent_end": false,
+  "os": 0.74,
+  "oe": 1.68
+ },
+ {
+  "w": "habis",
+  "s": 3.12,
+  "e": 4.18,
+  "fixed": false,
+  "sent_end": false,
+  "os": 1.68,
+  "oe": 2.74
+ },
+ {
+  "w": "sepenuhnya",
+  "s": 4.18,
+  "e": 4.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 2.74,
+  "oe": 3.34
+ },
+ {
+  "w": "apa",
+  "s": 4.78,
+  "e": 4.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 3.34,
+  "oe": 3.54
+ },
+ {
+  "w": "yang",
+  "s": 4.98,
+  "e": 5.06,
+  "fixed": false,
+  "sent_end": false,
+  "os": 3.54,
+  "oe": 3.62
+ },
+ {
+  "w": "Encik",
+  "s": 5.06,
+  "e": 5.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 3.62,
+  "oe": 3.82
+ },
+ {
+  "w": "Asri",
+  "s": 5.26,
+  "e": 5.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 3.82,
+  "oe": 4.04
+ },
+ {
+  "w": "maklumkan",
+  "s": 5.48,
+  "e": 6.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 4.04,
+  "oe": 4.64
+ },
+ {
+  "w": "tadi.",
+  "s": 6.08,
+  "e": 6.36,
+  "fixed": false,
+  "sent_end": false,
+  "os": 4.64,
+  "oe": 4.92
+ },
+ {
+  "w": "Kita",
+  "s": 6.42,
+  "e": 6.64,
+  "fixed": false,
+  "sent_end": false,
+  "os": 4.98,
+  "oe": 5.2
+ },
+ {
+  "w": "guna",
+  "s": 6.64,
+  "e": 6.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 5.2,
+  "oe": 5.42
+ },
+ {
+  "w": "pakai",
+  "s": 6.86,
+  "e": 7.12,
+  "fixed": false,
+  "sent_end": false,
+  "os": 5.42,
+  "oe": 5.68
+ },
+ {
+  "w": "lah.",
+  "s": 7.12,
+  "e": 7.28,
+  "fixed": false,
+  "sent_end": false,
+  "os": 5.68,
+  "oe": 5.84
+ },
+ {
+  "w": "Kita",
+  "s": 7.34,
+  "e": 7.54,
+  "fixed": false,
+  "sent_end": false,
+  "os": 5.9,
+  "oe": 6.1
+ },
+ {
+  "w": "baru",
+  "s": 7.54,
+  "e": 7.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 6.1,
+  "oe": 6.3
+ },
+ {
+  "w": "pakai",
+  "s": 7.74,
+  "e": 7.92,
+  "fixed": false,
+  "sent_end": false,
+  "os": 6.3,
+  "oe": 6.48
+ },
+ {
+  "w": "separuh",
+  "s": 7.92,
+  "e": 8.36,
+  "fixed": false,
+  "sent_end": false,
+  "os": 6.48,
+  "oe": 6.92
+ },
+ {
+  "w": "sahaja",
+  "s": 8.36,
+  "e": 8.68,
+  "fixed": false,
+  "sent_end": false,
+  "os": 6.92,
+  "oe": 7.24
+ },
+ {
+  "w": "features",
+  "s": 8.68,
+  "e": 9.32,
+  "fixed": false,
+  "sent_end": false,
+  "os": 7.24,
+  "oe": 7.88
+ },
+ {
+  "w": "yang",
+  "s": 9.32,
+  "e": 9.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 7.88,
+  "oe": 8.18
+ },
+ {
+  "w": "ada",
+  "s": 9.62,
+  "e": 9.96,
+  "fixed": false,
+  "sent_end": false,
+  "os": 8.18,
+  "oe": 8.52
+ },
+ {
+  "w": "dekat",
+  "s": 9.96,
+  "e": 10.4,
+  "fixed": false,
+  "sent_end": false,
+  "os": 8.52,
+  "oe": 8.96
+ },
+ {
+  "w": "Yuran.my.",
+  "s": 10.4,
+  "e": 11.02,
+  "fixed": true,
+  "sent_end": true,
+  "os": 8.96,
+  "oe": 9.58
+ },
+ {
+  "w": "Kenapa",
+  "s": 13.08,
+  "e": 13.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 9.8,
+  "oe": 10.3
+ },
+ {
+  "w": "Meatech",
+  "s": 13.58,
+  "e": 13.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 10.3,
+  "oe": 10.7
+ },
+ {
+  "w": "pakai?",
+  "s": 13.98,
+  "e": 14.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 10.7,
+  "oe": 10.94
+ },
+ {
+  "w": "Sebab",
+  "s": 14.48,
+  "e": 14.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 11.2,
+  "oe": 11.58
+ },
+ {
+  "w": "main",
+  "s": 14.86,
+  "e": 16.5,
+  "fixed": false,
+  "sent_end": false,
+  "os": 11.58,
+  "oe": 12.18
+ },
+ {
+  "w": "reason,",
+  "s": 16.5,
+  "e": 16.84,
+  "fixed": false,
+  "sent_end": false,
+  "os": 12.18,
+  "oe": 12.52
+ },
+ {
+  "w": "star",
+  "s": 17.02,
+  "e": 17.2,
+  "fixed": false,
+  "sent_end": false,
+  "os": 12.7,
+  "oe": 12.88
+ },
+ {
+  "w": "rating",
+  "s": 17.2,
+  "e": 17.38,
+  "fixed": false,
+  "sent_end": false,
+  "os": 12.88,
+  "oe": 13.06
+ },
+ {
+  "w": "lah.",
+  "s": 17.38,
+  "e": 17.64,
+  "fixed": false,
+  "sent_end": false,
+  "os": 13.06,
+  "oe": 13.32
+ },
+ {
+  "w": "Kita",
+  "s": 17.7,
+  "e": 18.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 13.38,
+  "oe": 13.76
+ },
+ {
+  "w": "terikat",
+  "s": 18.08,
+  "e": 18.44,
+  "fixed": false,
+  "sent_end": false,
+  "os": 13.76,
+  "oe": 14.12
+ },
+ {
+  "w": "dengan",
+  "s": 18.44,
+  "e": 18.6,
+  "fixed": false,
+  "sent_end": false,
+  "os": 14.12,
+  "oe": 14.28
+ },
+ {
+  "w": "star",
+  "s": 18.6,
+  "e": 18.76,
+  "fixed": false,
+  "sent_end": false,
+  "os": 14.28,
+  "oe": 14.44
+ },
+ {
+  "w": "rating.",
+  "s": 18.76,
+  "e": 18.92,
+  "fixed": false,
+  "sent_end": true,
+  "os": 14.44,
+  "oe": 14.6
+ },
+ {
+  "w": "Tiga",
+  "s": 20.38,
+  "e": 20.88,
+  "fixed": false,
+  "sent_end": false,
+  "os": 14.84,
+  "oe": 15.34
+ },
+ {
+  "w": "elemen",
+  "s": 20.88,
+  "e": 21.24,
+  "fixed": false,
+  "sent_end": false,
+  "os": 15.34,
+  "oe": 15.7
+ },
+ {
+  "w": "dalam",
+  "s": 21.24,
+  "e": 21.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 15.7,
+  "oe": 15.92
+ },
+ {
+  "w": "star",
+  "s": 21.46,
+  "e": 21.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 15.92,
+  "oe": 16.2
+ },
+ {
+  "w": "rating",
+  "s": 21.74,
+  "e": 22.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 16.2,
+  "oe": 16.54
+ },
+ {
+  "w": "yang",
+  "s": 22.08,
+  "e": 23.04,
+  "fixed": false,
+  "sent_end": false,
+  "os": 16.54,
+  "oe": 17.24
+ },
+ {
+  "w": "kami",
+  "s": 23.04,
+  "e": 23.4,
+  "fixed": false,
+  "sent_end": false,
+  "os": 17.24,
+  "oe": 17.6
+ },
+ {
+  "w": "dah",
+  "s": 23.4,
+  "e": 23.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 17.6,
+  "oe": 17.78
+ },
+ {
+  "w": "masukkan.",
+  "s": 23.58,
+  "e": 24.06,
+  "fixed": false,
+  "sent_end": false,
+  "os": 17.78,
+  "oe": 18.26
+ },
+ {
+  "w": "Kita",
+  "s": 24.26,
+  "e": 24.68,
+  "fixed": false,
+  "sent_end": false,
+  "os": 18.46,
+  "oe": 18.88
+ },
+ {
+  "w": "akan",
+  "s": 24.68,
+  "e": 24.92,
+  "fixed": false,
+  "sent_end": false,
+  "os": 18.88,
+  "oe": 19.12
+ },
+ {
+  "w": "masukkan",
+  "s": 24.92,
+  "e": 25.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 19.12,
+  "oe": 19.5
+ },
+ {
+  "w": "lagi.",
+  "s": 25.3,
+  "e": 25.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 19.5,
+  "oe": 19.68
+ },
+ {
+  "w": "Kita",
+  "s": 25.6,
+  "e": 25.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 19.8,
+  "oe": 19.94
+ },
+ {
+  "w": "akan",
+  "s": 25.74,
+  "e": 25.88,
+  "fixed": false,
+  "sent_end": false,
+  "os": 19.94,
+  "oe": 20.08
+ },
+ {
+  "w": "minta",
+  "s": 25.88,
+  "e": 26.12,
+  "fixed": false,
+  "sent_end": false,
+  "os": 20.08,
+  "oe": 20.32
+ },
+ {
+  "w": "untuk",
+  "s": 26.12,
+  "e": 26.24,
+  "fixed": false,
+  "sent_end": false,
+  "os": 20.32,
+  "oe": 20.44
+ },
+ {
+  "w": "Encik",
+  "s": 26.24,
+  "e": 26.8,
+  "fixed": false,
+  "sent_end": false,
+  "os": 20.44,
+  "oe": 21.0
+ },
+ {
+  "w": "Asri",
+  "s": 26.8,
+  "e": 26.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 21.0,
+  "oe": 21.18
+ },
+ {
+  "w": "masukkan",
+  "s": 26.98,
+  "e": 27.36,
+  "fixed": false,
+  "sent_end": false,
+  "os": 21.18,
+  "oe": 21.56
+ },
+ {
+  "w": "lagi.",
+  "s": 27.36,
+  "e": 27.54,
+  "fixed": false,
+  "sent_end": true,
+  "os": 21.56,
+  "oe": 21.74
+ },
+ {
+  "w": "So",
+  "s": 27.54,
+  "e": 28.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 21.74,
+  "oe": 22.1
+ },
+ {
+  "w": "elemen",
+  "s": 28.16,
+  "e": 28.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 22.1,
+  "oe": 22.4
+ },
+ {
+  "w": "pertama",
+  "s": 28.48,
+  "e": 28.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 22.4,
+  "oe": 22.66
+ },
+ {
+  "w": "of",
+  "s": 28.74,
+  "e": 29.18,
+  "fixed": false,
+  "sent_end": false,
+  "os": 22.66,
+  "oe": 23.1
+ },
+ {
+  "w": "course",
+  "s": 29.18,
+  "e": 29.9,
+  "fixed": false,
+  "sent_end": false,
+  "os": 23.1,
+  "oe": 23.82
+ },
+ {
+  "w": "untuk",
+  "s": 29.9,
+  "e": 30.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 23.82,
+  "oe": 24.18
+ },
+ {
+  "w": "staff.",
+  "s": 30.26,
+  "e": 30.8,
+  "fixed": false,
+  "sent_end": false,
+  "os": 24.18,
+  "oe": 24.72
+ },
+ {
+  "w": "Pengurusan",
+  "s": 31.54,
+  "e": 32.24,
+  "fixed": true,
+  "sent_end": false,
+  "os": 24.92,
+  "oe": 25.62
+ },
+ {
+  "w": "data",
+  "s": 32.24,
+  "e": 32.38,
+  "fixed": false,
+  "sent_end": false,
+  "os": 25.62,
+  "oe": 25.76
+ },
+ {
+  "w": "staff.",
+  "s": 32.38,
+  "e": 32.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 25.76,
+  "oe": 26.0
+ },
+ {
+  "w": "Sebabnya",
+  "s": 32.92,
+  "e": 33.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 26.12,
+  "oe": 26.54
+ },
+ {
+  "w": "kami",
+  "s": 33.62,
+  "e": 33.9,
+  "fixed": false,
+  "sent_end": false,
+  "os": 26.54,
+  "oe": 26.82
+ },
+ {
+  "w": "boleh,",
+  "s": 33.9,
+  "e": 34.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 26.82,
+  "oe": 27.22
+ },
+ {
+  "w": "Yuran.my",
+  "s": 34.48,
+  "e": 35.22,
+  "fixed": true,
+  "sent_end": false,
+  "os": 27.4,
+  "oe": 28.14
+ },
+ {
+  "w": "ni",
+  "s": 35.22,
+  "e": 35.36,
+  "fixed": false,
+  "sent_end": false,
+  "os": 28.14,
+  "oe": 28.28
+ },
+ {
+  "w": "dia",
+  "s": 35.36,
+  "e": 35.56,
+  "fixed": false,
+  "sent_end": false,
+  "os": 28.28,
+  "oe": 28.48
+ },
+ {
+  "w": "boleh",
+  "s": 35.56,
+  "e": 35.84,
+  "fixed": false,
+  "sent_end": false,
+  "os": 28.48,
+  "oe": 28.76
+ },
+ {
+  "w": "walaupun",
+  "s": 35.84,
+  "e": 36.94,
+  "fixed": false,
+  "sent_end": false,
+  "os": 28.76,
+  "oe": 29.42
+ },
+ {
+  "w": "contoh",
+  "s": 36.94,
+  "e": 37.66,
+  "fixed": false,
+  "sent_end": false,
+  "os": 29.42,
+  "oe": 30.14
+ },
+ {
+  "w": "saya",
+  "s": 37.66,
+  "e": 38.0,
+  "fixed": false,
+  "sent_end": false,
+  "os": 30.14,
+  "oe": 30.48
+ },
+ {
+  "w": "owner",
+  "s": 38.0,
+  "e": 38.68,
+  "fixed": true,
+  "sent_end": false,
+  "os": 30.48,
+  "oe": 31.16
+ },
+ {
+  "w": "dan",
+  "s": 38.68,
+  "e": 39.18,
+  "fixed": false,
+  "sent_end": false,
+  "os": 31.16,
+  "oe": 31.66
+ },
+ {
+  "w": "juga",
+  "s": 39.18,
+  "e": 39.44,
+  "fixed": false,
+  "sent_end": false,
+  "os": 31.66,
+  "oe": 31.92
+ },
+ {
+  "w": "HOD",
+  "s": 39.44,
+  "e": 40.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 31.92,
+  "oe": 32.78
+ },
+ {
+  "w": "semua",
+  "s": 40.3,
+  "e": 41.02,
+  "fixed": false,
+  "sent_end": false,
+  "os": 32.78,
+  "oe": 33.38
+ },
+ {
+  "w": "ada",
+  "s": 41.02,
+  "e": 41.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 33.38,
+  "oe": 33.58
+ },
+ {
+  "w": "ID.",
+  "s": 41.22,
+  "e": 41.42,
+  "fixed": false,
+  "sent_end": true,
+  "os": 33.58,
+  "oe": 33.78
+ },
+ {
+  "w": "Tapi",
+  "s": 41.68,
+  "e": 42.38,
+  "fixed": false,
+  "sent_end": false,
+  "os": 34.04,
+  "oe": 34.32
+ },
+ {
+  "w": "HOD",
+  "s": 42.38,
+  "e": 43.2,
+  "fixed": false,
+  "sent_end": false,
+  "os": 34.32,
+  "oe": 35.14
+ },
+ {
+  "w": "tak",
+  "s": 43.2,
+  "e": 43.34,
+  "fixed": false,
+  "sent_end": false,
+  "os": 35.14,
+  "oe": 35.28
+ },
+ {
+  "w": "boleh",
+  "s": 43.34,
+  "e": 43.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 35.28,
+  "oe": 35.4
+ },
+ {
+  "w": "nampak",
+  "s": 43.46,
+  "e": 43.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 35.4,
+  "oe": 35.8
+ },
+ {
+  "w": "pun",
+  "s": 43.86,
+  "e": 44.02,
+  "fixed": false,
+  "sent_end": false,
+  "os": 35.8,
+  "oe": 35.96
+ },
+ {
+  "w": "internal",
+  "s": 44.02,
+  "e": 44.86,
+  "fixed": true,
+  "sent_end": false,
+  "os": 35.96,
+  "oe": 36.8
+ },
+ {
+  "w": "HR",
+  "s": 44.86,
+  "e": 45.88,
+  "fixed": false,
+  "sent_end": false,
+  "os": 36.8,
+  "oe": 37.82
+ },
+ {
+  "w": "punya",
+  "s": 45.88,
+  "e": 46.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 37.82,
+  "oe": 38.2
+ },
+ {
+  "w": "function",
+  "s": 46.26,
+  "e": 46.78,
+  "fixed": true,
+  "sent_end": false,
+  "os": 38.2,
+  "oe": 38.72
+ },
+ {
+  "w": "lah",
+  "s": 46.78,
+  "e": 47.0,
+  "fixed": false,
+  "sent_end": false,
+  "os": 38.72,
+  "oe": 38.94
+ },
+ {
+  "w": "kat",
+  "s": 47.0,
+  "e": 47.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 38.94,
+  "oe": 39.1
+ },
+ {
+  "w": "dalam",
+  "s": 47.16,
+  "e": 47.28,
+  "fixed": false,
+  "sent_end": false,
+  "os": 39.1,
+  "oe": 39.22
+ },
+ {
+  "w": "tu.",
+  "s": 47.28,
+  "e": 47.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 39.22,
+  "oe": 39.36
+ },
+ {
+  "w": "Dan",
+  "s": 47.52,
+  "e": 48.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 39.46,
+  "oe": 39.72
+ },
+ {
+  "w": "yang",
+  "s": 48.08,
+  "e": 48.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 39.72,
+  "oe": 39.9
+ },
+ {
+  "w": "keduanya",
+  "s": 48.26,
+  "e": 48.66,
+  "fixed": false,
+  "sent_end": false,
+  "os": 39.9,
+  "oe": 40.3
+ },
+ {
+  "w": "mempercepatkan",
+  "s": 48.66,
+  "e": 51.0,
+  "fixed": false,
+  "sent_end": false,
+  "os": 40.3,
+  "oe": 41.32
+ },
+ {
+  "w": "untuk",
+  "s": 51.0,
+  "e": 51.2,
+  "fixed": false,
+  "sent_end": false,
+  "os": 41.32,
+  "oe": 41.52
+ },
+ {
+  "w": "proses",
+  "s": 51.2,
+  "e": 51.76,
+  "fixed": false,
+  "sent_end": false,
+  "os": 41.52,
+  "oe": 42.08
+ },
+ {
+  "w": "dapat",
+  "s": 51.76,
+  "e": 52.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 42.08,
+  "oe": 42.38
+ },
+ {
+  "w": "report",
+  "s": 52.42,
+  "e": 53.5,
+  "fixed": false,
+  "sent_end": false,
+  "os": 42.38,
+  "oe": 43.46
+ },
+ {
+  "w": "tu.",
+  "s": 53.5,
+  "e": 53.66,
+  "fixed": false,
+  "sent_end": true,
+  "os": 43.46,
+  "oe": 43.62
+ },
+ {
+  "w": "So",
+  "s": 54.599999999999994,
+  "e": 55.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 43.8,
+  "oe": 44.36
+ },
+ {
+  "w": "and",
+  "s": 55.16,
+  "e": 55.72,
+  "fixed": false,
+  "sent_end": false,
+  "os": 44.36,
+  "oe": 44.92
+ },
+ {
+  "w": "then",
+  "s": 55.72,
+  "e": 55.88,
+  "fixed": false,
+  "sent_end": false,
+  "os": 44.92,
+  "oe": 45.08
+ },
+ {
+  "w": "dalam",
+  "s": 55.88,
+  "e": 56.04,
+  "fixed": false,
+  "sent_end": false,
+  "os": 45.08,
+  "oe": 45.24
+ },
+ {
+  "w": "satu",
+  "s": 56.04,
+  "e": 56.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 45.24,
+  "oe": 45.42
+ },
+ {
+  "w": "lagi",
+  "s": 56.22,
+  "e": 56.44,
+  "fixed": false,
+  "sent_end": false,
+  "os": 45.42,
+  "oe": 45.64
+ },
+ {
+  "w": "elemen",
+  "s": 56.44,
+  "e": 56.8,
+  "fixed": false,
+  "sent_end": false,
+  "os": 45.64,
+  "oe": 46.0
+ },
+ {
+  "w": "dalam",
+  "s": 56.8,
+  "e": 57.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 46.0,
+  "oe": 46.28
+ },
+ {
+  "w": "star",
+  "s": 57.08,
+  "e": 57.72,
+  "fixed": false,
+  "sent_end": false,
+  "os": 46.28,
+  "oe": 46.92
+ },
+ {
+  "w": "rating",
+  "s": 57.72,
+  "e": 57.96,
+  "fixed": false,
+  "sent_end": false,
+  "os": 46.92,
+  "oe": 47.16
+ },
+ {
+  "w": "adalah",
+  "s": 57.96,
+  "e": 58.24,
+  "fixed": false,
+  "sent_end": false,
+  "os": 47.16,
+  "oe": 47.44
+ },
+ {
+  "w": "penggunaan",
+  "s": 58.24,
+  "e": 59.14,
+  "fixed": false,
+  "sent_end": false,
+  "os": 47.44,
+  "oe": 48.34
+ },
+ {
+  "w": "sistem",
+  "s": 59.14,
+  "e": 61.04,
+  "fixed": false,
+  "sent_end": false,
+  "os": 48.34,
+  "oe": 49.34
+ },
+ {
+  "w": "pengurusan",
+  "s": 61.04,
+  "e": 65.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 49.34,
+  "oe": 50.56
+ },
+ {
+  "w": "pelajar",
+  "s": 65.48,
+  "e": 66.12,
+  "fixed": false,
+  "sent_end": false,
+  "os": 50.56,
+  "oe": 51.2
+ },
+ {
+  "w": "secara",
+  "s": 66.12,
+  "e": 66.52,
+  "fixed": false,
+  "sent_end": false,
+  "os": 51.2,
+  "oe": 51.6
+ },
+ {
+  "w": "online",
+  "s": 66.52,
+  "e": 66.92,
+  "fixed": false,
+  "sent_end": false,
+  "os": 51.6,
+  "oe": 52.0
+ },
+ {
+  "w": "sepenuhnya.",
+  "s": 66.92,
+  "e": 67.48,
+  "fixed": false,
+  "sent_end": true,
+  "os": 52.0,
+  "oe": 52.56
+ },
+ {
+  "w": "Sebab",
+  "s": 67.82,
+  "e": 68.38,
+  "fixed": false,
+  "sent_end": false,
+  "os": 52.68,
+  "oe": 52.82
+ },
+ {
+  "w": "kalau",
+  "s": 68.38,
+  "e": 68.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 52.82,
+  "oe": 53.02
+ },
+ {
+  "w": "kita",
+  "s": 68.58,
+  "e": 68.82,
+  "fixed": false,
+  "sent_end": false,
+  "os": 53.02,
+  "oe": 53.26
+ },
+ {
+  "w": "pakai",
+  "s": 68.82,
+  "e": 69.04,
+  "fixed": false,
+  "sent_end": false,
+  "os": 53.26,
+  "oe": 53.48
+ },
+ {
+  "w": "Google",
+  "s": 69.04,
+  "e": 69.24,
+  "fixed": false,
+  "sent_end": false,
+  "os": 53.48,
+  "oe": 53.68
+ },
+ {
+  "w": "Drive,",
+  "s": 69.24,
+  "e": 69.5,
+  "fixed": false,
+  "sent_end": false,
+  "os": 53.68,
+  "oe": 53.94
+ },
+ {
+  "w": "kita",
+  "s": 69.68,
+  "e": 70.14,
+  "fixed": false,
+  "sent_end": false,
+  "os": 54.12,
+  "oe": 54.34
+ },
+ {
+  "w": "pakai",
+  "s": 70.14,
+  "e": 70.52,
+  "fixed": false,
+  "sent_end": false,
+  "os": 54.34,
+  "oe": 54.72
+ },
+ {
+  "w": "Excel",
+  "s": 70.52,
+  "e": 72.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 54.72,
+  "oe": 55.52
+ },
+ {
+  "w": "dekat",
+  "s": 72.16,
+  "e": 72.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 55.52,
+  "oe": 55.82
+ },
+ {
+  "w": "dalam",
+  "s": 72.46,
+  "e": 72.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 55.82,
+  "oe": 56.1
+ },
+ {
+  "w": "Google",
+  "s": 72.74,
+  "e": 73.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 56.1,
+  "oe": 56.58
+ },
+ {
+  "w": "punya",
+  "s": 73.22,
+  "e": 74.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 56.58,
+  "oe": 57.44
+ },
+ {
+  "w": "platform,",
+  "s": 74.08,
+  "e": 74.44,
+  "fixed": false,
+  "sent_end": false,
+  "os": 57.44,
+  "oe": 57.8
+ },
+ {
+  "w": "kami",
+  "s": 74.68,
+  "e": 75.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 58.04,
+  "oe": 58.38
+ },
+ {
+  "w": "dah",
+  "s": 75.22,
+  "e": 75.4,
+  "fixed": false,
+  "sent_end": false,
+  "os": 58.38,
+  "oe": 58.56
+ },
+ {
+  "w": "guna",
+  "s": 75.4,
+  "e": 75.66,
+  "fixed": false,
+  "sent_end": false,
+  "os": 58.56,
+  "oe": 58.82
+ },
+ {
+  "w": "sebelum",
+  "s": 75.66,
+  "e": 75.92,
+  "fixed": false,
+  "sent_end": false,
+  "os": 58.82,
+  "oe": 59.08
+ },
+ {
+  "w": "tu.",
+  "s": 75.92,
+  "e": 76.06,
+  "fixed": false,
+  "sent_end": true,
+  "os": 59.08,
+  "oe": 59.22
+ },
+ {
+  "w": "JPK",
+  "s": 76.3,
+  "e": 76.86,
+  "fixed": true,
+  "sent_end": false,
+  "os": 59.46,
+  "oe": 59.78
+ },
+ {
+  "w": "tak",
+  "s": 76.86,
+  "e": 77.14,
+  "fixed": false,
+  "sent_end": false,
+  "os": 59.78,
+  "oe": 60.06
+ },
+ {
+  "w": "mengiktiraf",
+  "s": 77.14,
+  "e": 77.58,
+  "fixed": true,
+  "sent_end": false,
+  "os": 60.06,
+  "oe": 60.5
+ },
+ {
+  "w": "lah",
+  "s": 77.58,
+  "e": 77.72,
+  "fixed": false,
+  "sent_end": false,
+  "os": 60.5,
+  "oe": 60.64
+ },
+ {
+  "w": "itu",
+  "s": 77.72,
+  "e": 77.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 60.64,
+  "oe": 60.78
+ },
+ {
+  "w": "sebagai",
+  "s": 77.86,
+  "e": 78.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 60.78,
+  "oe": 61.08
+ },
+ {
+  "w": "online",
+  "s": 78.16,
+  "e": 78.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 61.08,
+  "oe": 61.4
+ },
+ {
+  "w": "sepenuhnya.",
+  "s": 78.48,
+  "e": 78.9,
+  "fixed": false,
+  "sent_end": false,
+  "os": 61.4,
+  "oe": 61.82
+ },
+ {
+  "w": "So",
+  "s": 79.06,
+  "e": 79.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 61.92,
+  "oe": 62.28
+ },
+ {
+  "w": "dia",
+  "s": 79.62,
+  "e": 79.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 62.28,
+  "oe": 62.44
+ },
+ {
+  "w": "memang",
+  "s": 79.78,
+  "e": 80.06,
+  "fixed": false,
+  "sent_end": false,
+  "os": 62.44,
+  "oe": 62.72
+ },
+ {
+  "w": "nak",
+  "s": 80.06,
+  "e": 80.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 62.72,
+  "oe": 62.96
+ },
+ {
+  "w": "college",
+  "s": 80.3,
+  "e": 80.64,
+  "fixed": true,
+  "sent_end": false,
+  "os": 62.96,
+  "oe": 63.3
+ },
+ {
+  "w": "management",
+  "s": 80.64,
+  "e": 80.82,
+  "fixed": false,
+  "sent_end": false,
+  "os": 63.3,
+  "oe": 63.48
+ },
+ {
+  "w": "system.",
+  "s": 80.82,
+  "e": 81.24,
+  "fixed": false,
+  "sent_end": true,
+  "os": 63.48,
+  "oe": 63.9
+ },
+ {
+  "w": "So",
+  "s": 81.24,
+  "e": 81.76,
+  "fixed": false,
+  "sent_end": false,
+  "os": 63.9,
+  "oe": 64.16
+ },
+ {
+  "w": "bila",
+  "s": 81.76,
+  "e": 85.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 64.16,
+  "oe": 64.4
+ },
+ {
+  "w": "buka",
+  "s": 85.26,
+  "e": 85.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 64.4,
+  "oe": 64.76
+ },
+ {
+  "w": "sahaja",
+  "s": 85.62,
+  "e": 86.1,
+  "fixed": false,
+  "sent_end": false,
+  "os": 64.76,
+  "oe": 65.24
+ },
+ {
+  "w": "Yuran.my",
+  "s": 86.1,
+  "e": 86.68,
+  "fixed": true,
+  "sent_end": false,
+  "os": 65.24,
+  "oe": 65.82
+ },
+ {
+  "w": "dekat",
+  "s": 86.68,
+  "e": 87.02,
+  "fixed": false,
+  "sent_end": false,
+  "os": 65.82,
+  "oe": 66.16
+ },
+ {
+  "w": "depan",
+  "s": 87.02,
+  "e": 87.72,
+  "fixed": false,
+  "sent_end": false,
+  "os": 66.16,
+  "oe": 66.86
+ },
+ {
+  "w": "pegawai",
+  "s": 87.72,
+  "e": 88.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 66.86,
+  "oe": 67.4
+ },
+ {
+  "w": "ataupun",
+  "s": 88.26,
+  "e": 88.64,
+  "fixed": false,
+  "sent_end": false,
+  "os": 67.4,
+  "oe": 67.78
+ },
+ {
+  "w": "panel",
+  "s": 88.64,
+  "e": 88.96,
+  "fixed": false,
+  "sent_end": false,
+  "os": 67.78,
+  "oe": 68.1
+ },
+ {
+  "w": "JPK,",
+  "s": 88.96,
+  "e": 89.48,
+  "fixed": true,
+  "sent_end": false,
+  "os": 68.1,
+  "oe": 68.62
+ },
+ {
+  "w": "memang",
+  "s": 89.54,
+  "e": 89.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 68.68,
+  "oe": 68.88
+ },
+ {
+  "w": "dia",
+  "s": 89.74,
+  "e": 90.02,
+  "fixed": false,
+  "sent_end": false,
+  "os": 68.88,
+  "oe": 69.16
+ },
+ {
+  "w": "kata",
+  "s": 90.02,
+  "e": 90.22,
+  "fixed": false,
+  "sent_end": false,
+  "os": 69.16,
+  "oe": 69.36
+ },
+ {
+  "w": "ah",
+  "s": 90.22,
+  "e": 90.36,
+  "fixed": false,
+  "sent_end": false,
+  "os": 69.36,
+  "oe": 69.5
+ },
+ {
+  "w": "ok",
+  "s": 90.36,
+  "e": 90.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 69.5,
+  "oe": 69.72
+ },
+ {
+  "w": "cukup",
+  "s": 90.58,
+  "e": 90.92,
+  "fixed": false,
+  "sent_end": false,
+  "os": 69.72,
+  "oe": 70.06
+ },
+ {
+  "w": "dah.",
+  "s": 90.92,
+  "e": 91.02,
+  "fixed": false,
+  "sent_end": true,
+  "os": 70.06,
+  "oe": 70.16
+ },
+ {
+  "w": "So",
+  "s": 91.32,
+  "e": 91.8,
+  "fixed": false,
+  "sent_end": false,
+  "os": 70.26,
+  "oe": 70.28
+ },
+ {
+  "w": "dia",
+  "s": 91.8,
+  "e": 91.94,
+  "fixed": false,
+  "sent_end": false,
+  "os": 70.28,
+  "oe": 70.42
+ },
+ {
+  "w": "dah",
+  "s": 91.94,
+  "e": 92.06,
+  "fixed": false,
+  "sent_end": false,
+  "os": 70.42,
+  "oe": 70.54
+ },
+ {
+  "w": "nampak",
+  "s": 92.06,
+  "e": 92.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 70.54,
+  "oe": 70.96
+ },
+ {
+  "w": "maklumat",
+  "s": 92.48,
+  "e": 93.7,
+  "fixed": false,
+  "sent_end": false,
+  "os": 70.96,
+  "oe": 71.88
+ },
+ {
+  "w": "disiplin",
+  "s": 93.7,
+  "e": 94.16,
+  "fixed": false,
+  "sent_end": false,
+  "os": 71.88,
+  "oe": 72.34
+ },
+ {
+  "w": "pelajar",
+  "s": 94.16,
+  "e": 94.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 72.34,
+  "oe": 72.6
+ },
+ {
+  "w": "dekat",
+  "s": 94.42,
+  "e": 94.56,
+  "fixed": false,
+  "sent_end": false,
+  "os": 72.6,
+  "oe": 72.74
+ },
+ {
+  "w": "situ,",
+  "s": 94.56,
+  "e": 94.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 72.74,
+  "oe": 72.96
+ },
+ {
+  "w": "maklumat",
+  "s": 94.98,
+  "e": 95.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 73.16,
+  "oe": 73.64
+ },
+ {
+  "w": "result",
+  "s": 95.46,
+  "e": 95.66,
+  "fixed": false,
+  "sent_end": false,
+  "os": 73.64,
+  "oe": 73.84
+ },
+ {
+  "w": "keputusan",
+  "s": 95.66,
+  "e": 96.14,
+  "fixed": false,
+  "sent_end": false,
+  "os": 73.84,
+  "oe": 74.32
+ },
+ {
+  "w": "pelajar",
+  "s": 96.14,
+  "e": 96.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 74.32,
+  "oe": 74.64
+ },
+ {
+  "w": "dekat",
+  "s": 96.46,
+  "e": 96.6,
+  "fixed": false,
+  "sent_end": false,
+  "os": 74.64,
+  "oe": 74.78
+ },
+ {
+  "w": "situ,",
+  "s": 96.6,
+  "e": 96.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 74.78,
+  "oe": 74.96
+ },
+ {
+  "w": "maklumat",
+  "s": 96.98,
+  "e": 97.46,
+  "fixed": false,
+  "sent_end": false,
+  "os": 75.16,
+  "oe": 75.64
+ },
+ {
+  "w": "informasi",
+  "s": 97.46,
+  "e": 97.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 75.64,
+  "oe": 76.16
+ },
+ {
+  "w": "dia,",
+  "s": 97.98,
+  "e": 98.14,
+  "fixed": false,
+  "sent_end": true,
+  "os": 76.16,
+  "oe": 76.32
+ },
+ {
+  "w": "atau",
+  "s": 98.3,
+  "e": 98.8,
+  "fixed": false,
+  "sent_end": false,
+  "os": 76.48,
+  "oe": 76.98
+ },
+ {
+  "w": "pinjaman",
+  "s": 98.8,
+  "e": 99.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 76.98,
+  "oe": 77.48
+ },
+ {
+  "w": "pelajar",
+  "s": 99.3,
+  "e": 99.7,
+  "fixed": false,
+  "sent_end": false,
+  "os": 77.48,
+  "oe": 77.88
+ },
+ {
+  "w": "dekat",
+  "s": 99.7,
+  "e": 99.84,
+  "fixed": false,
+  "sent_end": false,
+  "os": 77.88,
+  "oe": 78.02
+ },
+ {
+  "w": "situ.",
+  "s": 99.84,
+  "e": 100.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 78.02,
+  "oe": 78.26
+ },
+ {
+  "w": "Dia",
+  "s": 100.28,
+  "e": 100.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 78.46,
+  "oe": 78.6
+ },
+ {
+  "w": "ada",
+  "s": 100.42,
+  "e": 100.66,
+  "fixed": false,
+  "sent_end": false,
+  "os": 78.6,
+  "oe": 78.84
+ },
+ {
+  "w": "maklumat",
+  "s": 100.66,
+  "e": 101.5,
+  "fixed": false,
+  "sent_end": false,
+  "os": 78.84,
+  "oe": 79.68
+ },
+ {
+  "w": "peribadi",
+  "s": 101.5,
+  "e": 101.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 79.68,
+  "oe": 80.04
+ },
+ {
+  "w": "pelajar",
+  "s": 101.86,
+  "e": 102.24,
+  "fixed": false,
+  "sent_end": false,
+  "os": 80.04,
+  "oe": 80.42
+ },
+ {
+  "w": "pun",
+  "s": 102.24,
+  "e": 102.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 80.42,
+  "oe": 80.6
+ },
+ {
+  "w": "kita",
+  "s": 102.42,
+  "e": 102.6,
+  "fixed": false,
+  "sent_end": false,
+  "os": 80.6,
+  "oe": 80.78
+ },
+ {
+  "w": "boleh",
+  "s": 102.6,
+  "e": 102.74,
+  "fixed": false,
+  "sent_end": false,
+  "os": 80.78,
+  "oe": 80.92
+ },
+ {
+  "w": "access",
+  "s": 102.74,
+  "e": 102.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 80.92,
+  "oe": 81.16
+ },
+ {
+  "w": "at",
+  "s": 102.98,
+  "e": 103.18,
+  "fixed": false,
+  "sent_end": false,
+  "os": 81.16,
+  "oe": 81.36
+ },
+ {
+  "w": "any",
+  "s": 103.18,
+  "e": 103.38,
+  "fixed": true,
+  "sent_end": false,
+  "os": 81.36,
+  "oe": 81.56
+ },
+ {
+  "w": "time.",
+  "s": 103.38,
+  "e": 103.7,
+  "fixed": false,
+  "sent_end": true,
+  "os": 81.56,
+  "oe": 81.88
+ },
+ {
+  "w": "So",
+  "s": 104.12,
+  "e": 104.6,
+  "fixed": false,
+  "sent_end": false,
+  "os": 82.1,
+  "oe": 82.18
+ },
+ {
+  "w": "itu",
+  "s": 104.6,
+  "e": 105.34,
+  "fixed": false,
+  "sent_end": false,
+  "os": 82.18,
+  "oe": 82.92
+ },
+ {
+  "w": "semua",
+  "s": 105.34,
+  "e": 105.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 82.92,
+  "oe": 83.2
+ },
+ {
+  "w": "dah",
+  "s": 105.62,
+  "e": 105.86,
+  "fixed": false,
+  "sent_end": false,
+  "os": 83.2,
+  "oe": 83.44
+ },
+ {
+  "w": "cukup",
+  "s": 105.86,
+  "e": 106.84,
+  "fixed": false,
+  "sent_end": false,
+  "os": 83.44,
+  "oe": 84.42
+ },
+ {
+  "w": "merangkumi",
+  "s": 106.84,
+  "e": 107.42,
+  "fixed": false,
+  "sent_end": false,
+  "os": 84.42,
+  "oe": 85.0
+ },
+ {
+  "w": "apa",
+  "s": 107.42,
+  "e": 107.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 85.0,
+  "oe": 85.16
+ },
+ {
+  "w": "yang",
+  "s": 107.58,
+  "e": 107.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 85.16,
+  "oe": 85.36
+ },
+ {
+  "w": "pihak",
+  "s": 107.78,
+  "e": 107.98,
+  "fixed": false,
+  "sent_end": false,
+  "os": 85.36,
+  "oe": 85.56
+ },
+ {
+  "w": "JPK",
+  "s": 107.98,
+  "e": 108.32,
+  "fixed": true,
+  "sent_end": false,
+  "os": 85.56,
+  "oe": 85.9
+ },
+ {
+  "w": "nak",
+  "s": 108.32,
+  "e": 108.48,
+  "fixed": false,
+  "sent_end": false,
+  "os": 85.9,
+  "oe": 86.06
+ },
+ {
+  "w": "lah.",
+  "s": 108.48,
+  "e": 108.62,
+  "fixed": false,
+  "sent_end": false,
+  "os": 86.06,
+  "oe": 86.2
+ },
+ {
+  "w": "Itu",
+  "s": 108.84,
+  "e": 109.32,
+  "fixed": false,
+  "sent_end": false,
+  "os": 86.24,
+  "oe": 86.58
+ },
+ {
+  "w": "yang",
+  "s": 109.32,
+  "e": 109.52,
+  "fixed": false,
+  "sent_end": false,
+  "os": 86.58,
+  "oe": 86.78
+ },
+ {
+  "w": "kelebihan",
+  "s": 109.52,
+  "e": 110.32,
+  "fixed": true,
+  "sent_end": false,
+  "os": 86.78,
+  "oe": 87.58
+ },
+ {
+  "w": "Yuran.my",
+  "s": 110.32,
+  "e": 110.7,
+  "fixed": true,
+  "sent_end": false,
+  "os": 87.58,
+  "oe": 87.96
+ },
+ {
+  "w": "tersendiri.",
+  "s": 110.8,
+  "e": 110.98,
+  "fixed": true,
+  "sent_end": true,
+  "os": 88.06,
+  "oe": 88.24
+ },
+ {
+  "w": "So",
+  "s": 111.24,
+  "e": 111.44,
+  "fixed": false,
+  "sent_end": false,
+  "os": 88.5,
+  "oe": 88.7
+ },
+ {
+  "w": "dekat",
+  "s": 111.44,
+  "e": 111.6,
+  "fixed": false,
+  "sent_end": false,
+  "os": 88.7,
+  "oe": 88.86
+ },
+ {
+  "w": "sini,",
+  "s": 111.6,
+  "e": 111.82,
+  "fixed": false,
+  "sent_end": false,
+  "os": 88.86,
+  "oe": 89.08
+ },
+ {
+  "w": "memang",
+  "s": 111.98,
+  "e": 112.68,
+  "fixed": false,
+  "sent_end": false,
+  "os": 89.24,
+  "oe": 89.8
+ },
+ {
+  "w": "ada",
+  "s": 112.68,
+  "e": 112.9,
+  "fixed": false,
+  "sent_end": false,
+  "os": 89.8,
+  "oe": 90.02
+ },
+ {
+  "w": "3",
+  "s": 112.9,
+  "e": 113.26,
+  "fixed": false,
+  "sent_end": false,
+  "os": 90.02,
+  "oe": 90.38
+ },
+ {
+  "w": "elemen",
+  "s": 113.26,
+  "e": 115.04,
+  "fixed": false,
+  "sent_end": false,
+  "os": 90.38,
+  "oe": 91.4
+ },
+ {
+  "w": "dekat",
+  "s": 115.04,
+  "e": 115.3,
+  "fixed": false,
+  "sent_end": false,
+  "os": 91.4,
+  "oe": 91.66
+ },
+ {
+  "w": "dalam",
+  "s": 115.3,
+  "e": 115.56,
+  "fixed": false,
+  "sent_end": false,
+  "os": 91.66,
+  "oe": 91.92
+ },
+ {
+  "w": "penilaian",
+  "s": 115.56,
+  "e": 116.12,
+  "fixed": false,
+  "sent_end": false,
+  "os": 91.92,
+  "oe": 92.48
+ },
+ {
+  "w": "tu",
+  "s": 116.12,
+  "e": 116.34,
+  "fixed": false,
+  "sent_end": false,
+  "os": 92.48,
+  "oe": 92.7
+ },
+ {
+  "w": "kami",
+  "s": 116.34,
+  "e": 116.58,
+  "fixed": false,
+  "sent_end": false,
+  "os": 92.7,
+  "oe": 92.94
+ },
+ {
+  "w": "dapat",
+  "s": 116.58,
+  "e": 116.78,
+  "fixed": false,
+  "sent_end": false,
+  "os": 92.94,
+  "oe": 93.14
+ },
+ {
+  "w": "markah",
+  "s": 116.78,
+  "e": 117.2,
+  "fixed": true,
+  "sent_end": false,
+  "os": 93.14,
+  "oe": 93.56
+ },
+ {
+  "w": "penuh.",
+  "s": 117.2,
+  "e": 117.4,
+  "fixed": false,
+  "sent_end": true,
+  "os": 93.56,
+  "oe": 93.76
+ },
+ {
+  "w": "Based",
+  "s": 117.48,
+  "e": 117.84,
+  "fixed": false,
+  "sent_end": false,
+  "os": 93.84,
+  "oe": 94.02
+ },
+ {
+  "w": "on",
+  "s": 117.84,
+  "e": 118.06,
+  "fixed": false,
+  "sent_end": false,
+  "os": 94.02,
+  "oe": 94.24
+ },
+ {
+  "w": "kita",
+  "s": 118.06,
+  "e": 118.56,
+  "fixed": false,
+  "sent_end": false,
+  "os": 94.24,
+  "oe": 94.74
+ },
+ {
+  "w": "buka",
+  "s": 118.56,
+  "e": 118.88,
+  "fixed": false,
+  "sent_end": false,
+  "os": 94.74,
+  "oe": 95.06
+ },
+ {
+  "w": "portal",
+  "s": 118.88,
+  "e": 119.08,
+  "fixed": false,
+  "sent_end": false,
+  "os": 95.06,
+  "oe": 95.26
+ },
+ {
+  "w": "Yuran.my",
+  "s": 119.08,
+  "e": 119.52,
+  "fixed": true,
+  "sent_end": false,
+  "os": 95.26,
+  "oe": 95.7
+ },
+ {
+  "w": "je.",
+  "s": 119.52,
+  "e": 119.64,
+  "fixed": false,
+  "sent_end": true,
+  "os": 95.7,
+  "oe": 95.82
+ }
+]
