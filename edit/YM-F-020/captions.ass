@@ -75,7 +75,6 @@ Dialogue: 1,0:01:04.90,0:01:06.24,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\
 Dialogue: 1,0:01:06.24,0:01:07.86,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29&}Yuran.my{\c&H00FFFFFF&} dekat depan
 Dialogue: 1,0:01:07.86,0:01:08.78,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}pegawai ataupun
 Dialogue: 1,0:01:08.78,0:01:09.68,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}panel {\c&H00E2AB29&}JPK{\c&H00FFFFFF&}
-Dialogue: 1,0:01:09.68,0:01:10.50,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}memang dia kata ah
 Dialogue: 1,0:01:11.96,0:01:13.34,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}maklumat disiplin
 Dialogue: 1,0:01:13.34,0:01:14.11,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}pelajar dekat situ
 Dialogue: 1,0:01:14.16,0:01:14.84,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}maklumat result
@@ -96,7 +95,6 @@ Dialogue: 1,0:01:26.90,0:01:27.24,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\
 Dialogue: 1,0:01:27.24,0:01:28.58,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Itu yang kelebihan
 Dialogue: 1,0:01:28.58,0:01:29.39,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29&}Yuran.my{\c&H00FFFFFF&} tersendiri
 Dialogue: 1,0:01:29.50,0:01:30.23,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}So dekat sini
-Dialogue: 1,0:01:30.24,0:01:32.40,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}memang ada {\c&H00E2AB29&}3{\c&H00FFFFFF&} {\c&H00E2AB29&}elemen{\c&H00FFFFFF&}
+Dialogue: 1,0:01:32.40,0:01:32.92,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}dekat dalam
 Dialogue: 1,0:01:32.92,0:01:33.94,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}penilaian tu kami
-Dialogue: 1,0:01:33.94,0:01:34.84,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}dapat {\c&H00E2AB29&}markah{\c&H00FFFFFF&} {\c&H00E2AB29&}penuh{\c&H00FFFFFF&}
 Dialogue: 1,0:01:36.06,0:01:36.97,Cap,,0,0,0,,{\an2\pos(470,1500)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}portal {\c&H00E2AB29&}Yuran.my{\c&H00FFFFFF&} je

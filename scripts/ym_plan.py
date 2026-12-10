@@ -31,7 +31,7 @@ for k, c in enumerate(chunks):
 
 BIG = [a for a in C["anim"] if a["k"] in ("big", "quote")]
 def hidden(c):   # teks besar / petikan sudah papar perkataan ini
-    return any(a["s"] - 0.05 <= c["s"] < a["e"] for a in BIG)
+    return any(min(c["e"], a["e"]) - max(c["s"], a["s"]) > 0.4 * (c["e"] - c["s"]) for a in BIG)
 
 def ts(x):
     x = max(0, x); return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"

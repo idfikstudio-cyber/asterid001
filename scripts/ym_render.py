@@ -221,7 +221,7 @@ def broll_frame(b, t, bg, cap):
         out[y0:y0 + ch, x0:x0 + cw] = (reg * (1 - mf) + card.astype(np.float32) * mf).astype(np.uint8)
     # tag kecil
     tg = layer(); d = ImageDraw.Draw(tg); f = F("s", 36); tw = f.getlength(b["tag"])
-    yy = 1430 if not portrait else 1380
+    yy = (1000 - ch // 2 - 60) if not portrait else 1310   # atas kad / atas caption (tidak bertindih caption)
     d.rounded_rectangle((L, yy - 40, L + tw + 70, yy + 40), 40, fill=NAVY + (235,)); d.ellipse((L + 24, yy - 9, L + 42, yy + 9), fill=ACC)
     d.text((L + 54, yy), b["tag"], font=f, fill=WHITE, anchor="lm")
     out = comp(out, tg)

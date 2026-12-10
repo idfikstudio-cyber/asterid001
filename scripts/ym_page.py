@@ -73,7 +73,7 @@ for m in mg: L.append(f"   {ts(m[0])}–{ts(m[1])}  {m[2]}: {m[3]}")
 L.append("   SFX: " + ", ".join(f"{ts(x[0])} {x[1].split()[0]}" for x in sfx))
 L.append("   Punch-in: " + ", ".join(f"{ts(z['t'])} {z['m']}" for z in zoom))
 L += ["", "   Warna & audio:"] + [f"   - {a}: {b} ({c})" for a, b, c in G["aud"] + G["grd"]]
-L += ["", "4. CTA", f"   BOFU: pil “{C['cta']}” + end card logo putih, “{C['tagline']}”, {C['email']}.", "",
+L += ["", "4. CTA", f"   {C['tag']}: pil “{C['cta']}” + end card logo putih, “{C['tagline']}”, {C['email']}.", "",
       "5. PERLU SEMAK"] + [f"   - {d[0]}: {d[1]}" for d in G["todo"]] + ["",
       "6. CAPTION TIKTOK + 5 HASHTAG", "   " + G["tt"], "   " + G["hs"]]
 if G.get("log"): L += ["", "7. BARIS LOG (tambah ke 03_LOG/edit-log.csv)", "   " + G["log"]]

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>YM-F-020 Testimoni Meatech Star Rating</title>
+<meta name="claude:search" content="Halaman semakan preview video TikTok Yuran.my: pemain video menegak di kiri, tab di kanan untuk transkrip boleh klik, pelan edit animasi dan B-roll, warna dan audio, status perkara perlu semak, dan caption TikTok. Gaya biru korporat Yuran.my; macam helaian review editor video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: telefon (sticky) di kiri, helaian edit bertab di kanan; bertindan di telefon. Gaya Yuran.my: biru korporat + biru aksen. */
+:root{
+  --bg:#f2f4f9; --surface:#ffffff; --ink:#1d2033; --muted:#596079; --line:#dde1ec; --chip:#eaedf6;
+  --navy:#2a3b8f; --accent:#29abe2; --accent-ink:#0b7fb0; --accent-soft:#d8f0fb;
+  --c-seg:#2a3b8f; --c-mg:#29abe2; --c-sfx:#c8435a; --ok:#1f7a4d; --warn:#b45309;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0d1122; --surface:#151b33; --ink:#e8ebf6; --muted:#9aa2bf; --line:#27304f; --chip:#1d2541;
+  --navy:#9fb0f5; --accent:#4cc3f2; --accent-ink:#7fd5f7; --accent-soft:#163552;
+  --c-seg:#9fb0f5; --c-mg:#4cc3f2; --c-sfx:#ff7d92; --ok:#4ccf8f; --warn:#f0a44b; color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 56px}
+header.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:18px}
+h1{font-weight:800;font-size:clamp(26px,4vw,38px);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em;color:var(--navy)}
+h1 span{color:var(--ink);font-weight:600}
+.status{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.status b{background:var(--accent-soft);color:var(--accent-ink);font-weight:700;padding:2px 10px;border-radius:999px;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.player{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);display:flex;flex-direction:column;gap:10px;max-width:400px;width:100%;margin-inline:auto}
+@media (max-width:860px){.player{position:static}}
+.phone{width:100%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 18px 50px -22px rgba(20,30,90,.55)}
+.phone video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
+.hint{font-size:13px;color:var(--muted);margin:0}
+.panel{min-width:0;display:flex;flex-direction:column;gap:14px}
+.tl{position:relative;height:58px;border-radius:10px;background:var(--surface);border:1px solid var(--line);overflow:hidden;cursor:pointer}
+.tl .seg{position:absolute;top:0;height:22px;border-right:1px solid var(--bg);font:600 11px var(--f-body);color:var(--bg);background:var(--c-seg);padding:4px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl .mg{position:absolute;top:27px;height:10px;border-radius:3px;background:var(--c-mg);opacity:.9}
+.tl .sx{position:absolute;top:42px;width:2px;height:10px;background:var(--c-sfx)}
+.tl .ph{position:absolute;top:0;bottom:0;width:2px;background:var(--c-sfx)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin-top:8px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{width:10px;height:10px;border-radius:3px}
+.tabs{display:flex;gap:2px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.tab{font:600 15px var(--f-body);background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 10px 8px;cursor:pointer}
+.tab[aria-selected="true"]{color:var(--ink);border-color:var(--accent)}
+.tab .n{display:inline-block;min-width:18px;margin-left:4px;padding:0 5px;border-radius:99px;background:var(--warn);color:var(--surface);font-size:11px;font-weight:700;text-align:center}
+:is(.tab,.cap-row,.ev,.tl,.btn,a):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a{color:var(--accent-ink)}
+.pane{min-width:0}
+.pane h2{font-weight:800;font-size:21px;margin:6px 0 6px;color:var(--navy)}
+.pane h3{font-size:16px;margin:18px 0 6px;font-weight:700}
+.pane p,.pane li{max-width:68ch}
+.pane p{margin:0 0 10px}
+.caps,.evs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.cap-row,.ev{display:grid;gap:10px;padding:8px 6px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;align-items:baseline}
+.cap-row{grid-template-columns:64px minmax(0,1fr)}
+.ev{grid-template-columns:64px 110px minmax(0,1fr)}
+@media (max-width:520px){.ev{grid-template-columns:56px minmax(0,1fr)}.ev .k{grid-column:2}}
+.cap-row:hover,.ev:hover{background:var(--chip)}
+.cap-row.on{background:var(--accent-soft)}
+time{font-family:var(--f-mono);font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
+.hl{font-weight:700;color:var(--accent-ink)}
+.fix{background:var(--accent-soft);color:var(--accent-ink);border-radius:4px;padding:0 4px;border-bottom:1px dashed var(--accent)}
+.cap-row .sec{display:block;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.ev .k{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-ink)}
+.ev .k.sfx{color:var(--c-sfx)}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:460px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+td.n{font-family:var(--f-mono);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.list{display:flex;flex-direction:column;gap:10px;padding:0;margin:0;list-style:none}
+.q{border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:10px;padding:10px 14px;background:var(--surface)}
+.q.done{border-left-color:var(--ok)}
+.q b{display:block;margin-bottom:2px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:1px 8px;border-radius:99px;margin-right:6px}
+.tag.w{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.tag.o{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.tt{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px 16px;white-space:pre-wrap;font-size:16px}
+.tt .hs{color:var(--accent-ink);font-weight:600}
+.btn{font:600 15px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer;min-height:40px;margin-top:10px}
+.copied{font-size:14px;color:var(--ok);margin-left:8px}
+.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:6px 0 4px}
+.ab figure{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px 14px}
+.ab figcaption{font-weight:700;margin-bottom:6px}
+.ab figcaption small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.ab audio{width:100%}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>YM-F-020 <span>Testimoni Meatech: kenapa pakai Yuran.my untuk star rating</span></h1>
+    <span class="status"><b>Preview v1</b> TOFU · Wakil Meatech International College (nama belum disahkan) · 10 Dis 2026 · 540×960 · 98.4 saat</span>
+  </header>
+
+  <div class="grid">
+    <section class="player" aria-label="Pemain preview">
+      <div class="phone"><video id="v" controls playsinline preload="metadata" poster="thumb.jpg" src="preview.mp4"></video></div>
+      <p class="hint">Tekan ▶ untuk main dengan bunyi. Klik baris transkrip atau cue pelan edit untuk lompat ke masa itu.</p>
+    </section>
+
+    <section class="panel">
+      <div>
+        <div class="tl" id="tl" role="slider" tabindex="0" aria-label="Garis masa edit" aria-valuemin="0" aria-valuemax="98.4" aria-valuenow="0"></div>
+        <div class="legend">
+          <span><i style="background:var(--c-seg)"></i>Babak</span>
+          <span><i style="background:var(--c-mg)"></i>Animasi / B-roll</span>
+          <span><i style="background:var(--c-sfx)"></i>Sound effect</span>
+        </div>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-p="p-tr" id="tab-tr">Transkrip</button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p-ed" id="tab-ed">Pelan edit</button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p-ga" id="tab-ga">Warna &amp; audio</button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p-q" id="tab-q">Status<span class="n" id="nq"></span></button>
+        <button class="tab" role="tab" aria-selected="false" data-p="p-cp" id="tab-cp">Caption</button>
+      </div>
+
+      <div class="pane" id="p-tr" role="tabpanel">
+        <h2>Transkrip</h2>
+        <p>Whisper large-v3 dengan masa setiap perkataan, ikut masa video preview. Perkataan <span class="hl">biru tebal</span> ialah kata kunci biru dalam video. Perkataan <span class="fix">berlatar biru</span> dibetulkan dari transkrip (hover untuk lihat apa yang Whisper dengar); semua ada dalam tab Status.</p>
+        <div class="caps" id="caps"></div>
+      </div>
+
+      <div class="pane" id="p-ed" role="tabpanel" hidden>
+        <h2>Pelan edit</h2>
+        <p>Rakaman majlis (telefon, tiada mikrofon) 2:03 dipotong kepada 95.9 s isi: senyap > 0.3 s dan ulangan/gagap dibuang, semua ayat yang disebut dikekalkan. Thumbnail 1 s + isi 95.9 s + end card 1.5 s = 98.4 s. Animasi muncul lebih kurang setiap 7 saat, setiap satu tepat pada perkataan yang disebut. Cerita: baru guna separuh features → kenapa Meatech: star rating, 3 elemen → Elemen 1 data staff → Elemen 2 report → Elemen 3 online sepenuhnya → depan panel: “OK, cukup dah” → markah penuh.</p>
+        <h3>Babak</h3>
+        <div class="tbl"><table>
+          <thead><tr><th>Masa</th><th>Babak</th><th>Isi &amp; grafik utama</th></tr></thead>
+          <tbody id="segtbl"></tbody></table></div>
+        <h3>Animasi setiap ±7 saat</h3>
+        <p>Setiap animasi dianjak ke perkataan yang paling hampir supaya ia muncul tepat pada apa yang disebut. Lajur "Jarak" ialah masa sejak animasi sebelumnya.</p>
+        <div class="tbl"><table>
+          <thead><tr><th>Masa</th><th>Jarak</th><th>Animasi</th><th>Pada sebutan</th></tr></thead>
+          <tbody id="beattbl"></tbody></table></div>
+        <h3>Punch-in zoom</h3>
+        <p>Selang-seli 110% (asas) dan 120% (punch-in) pada permulaan ayat, pusat pada muka; mata kekal di sepertiga atas frame.</p>
+        <div class="tbl"><table>
+          <thead><tr><th>Masa video</th><th>Zoom</th></tr></thead>
+          <tbody id="cuttbl"></tbody></table></div>
+        <h3>Semua cue animasi, B-roll dan SFX</h3>
+        <div class="evs" id="evs"></div>
+      </div>
+
+      <div class="pane" id="p-ga" role="tabpanel" hidden>
+        <h2>Warna dan audio</h2>
+        <h3>Dengar: sebelum dan selepas</h3>
+        <p>Rakaman ini tiada mikrofon pada telefon: suara datang dari PA dewan, jadi ada dengung bilik dan gema. Klip 10 saat yang sama (0:24.0–0:34.0 dalam video preview), dimainkan pada kekuatan yang hampir sama:</p>
+        <div class="ab">
+          <figure><figcaption>Asal<small>Audio kamera telefon, dinaikkan ke −14 LUFS supaya adil</small></figcaption><audio controls preload="none" src="audio_asal.mp3"></audio></figure>
+          <figure><figcaption>Selepas dibersihkan<small>Yang digunakan dalam video</small></figcaption><audio controls preload="none" src="audio_bersih.mp3"></audio></figure>
+        </div>
+        <h3>Audio</h3>
+        <div class="tbl"><table>
+          <thead><tr><th>Langkah</th><th>Nilai</th><th>Kesan</th></tr></thead>
+          <tbody id="audtbl"></tbody></table></div>
+        <h3>Colour grade</h3>
+        <div class="tbl"><table>
+          <thead><tr><th>Langkah</th><th>Nilai</th><th>Kesan</th></tr></thead>
+          <tbody id="grdtbl"></tbody></table></div>
+      </div>
+
+      <div class="pane" id="p-q" role="tabpanel" hidden>
+        <h2>Status</h2>
+        <h3>Perlu semak</h3>
+        <ul class="list" id="todo"></ul>
+        <h3>Sudah dibuat</h3>
+        <ul class="list" id="done"></ul>
+      </div>
+
+      <div class="pane" id="p-cp" role="tabpanel" hidden>
+        <h2>Caption TikTok</h2>
+        <div class="tt" id="tt"></div>
+        <button class="btn" id="copy">Salin caption</button><span class="copied" id="copied" hidden>Disalin</span>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+const DATA={"caps": [{"s": 1.06, "e": 10.58, "w": [{"t": "Sekarang", "hl": false, "fix": null}, {"t": "ni", "hl": false, "fix": null}, {"t": "belum", "hl": false, "fix": null}, {"t": "habis", "hl": false, "fix": null}, {"t": "sepenuhnya", "hl": true, "fix": null}, {"t": "apa", "hl": false, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "Encik", "hl": false, "fix": null}, {"t": "Asri", "hl": false, "fix": null}, {"t": "maklumkan", "hl": false, "fix": null}, {"t": "tadi.", "hl": false, "fix": null}, {"t": "Kita", "hl": false, "fix": null}, {"t": "guna", "hl": false, "fix": null}, {"t": "pakai", "hl": false, "fix": null}, {"t": "lah.", "hl": false, "fix": null}, {"t": "Kita", "hl": false, "fix": null}, {"t": "baru", "hl": false, "fix": null}, {"t": "pakai", "hl": false, "fix": null}, {"t": "separuh", "hl": true, "fix": null}, {"t": "sahaja", "hl": false, "fix": null}, {"t": "features", "hl": false, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "ada", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "Yuran.my.", "hl": false, "fix": "MyYuran."}]}, {"s": 10.8, "e": 15.6, "w": [{"t": "Kenapa", "hl": false, "fix": null}, {"t": "Meatech", "hl": false, "fix": null}, {"t": "pakai?", "hl": false, "fix": null}, {"t": "Sebab", "hl": false, "fix": null}, {"t": "main", "hl": false, "fix": null}, {"t": "reason,", "hl": false, "fix": null}, {"t": "star", "hl": true, "fix": null}, {"t": "rating", "hl": true, "fix": null}, {"t": "lah.", "hl": false, "fix": null}, {"t": "Kita", "hl": false, "fix": null}, {"t": "terikat", "hl": false, "fix": null}, {"t": "dengan", "hl": false, "fix": null}, {"t": "star", "hl": true, "fix": null}, {"t": "rating.", "hl": true, "fix": null}]}, {"s": 15.84, "e": 22.74, "w": [{"t": "Tiga", "hl": true, "fix": null}, {"t": "elemen", "hl": true, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "star", "hl": true, "fix": null}, {"t": "rating", "hl": true, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "kami", "hl": false, "fix": null}, {"t": "dah", "hl": false, "fix": null}, {"t": "masukkan.", "hl": false, "fix": null}, {"t": "Kita", "hl": false, "fix": null}, {"t": "akan", "hl": false, "fix": null}, {"t": "masukkan", "hl": false, "fix": null}, {"t": "lagi.", "hl": false, "fix": null}, {"t": "Kita", "hl": false, "fix": null}, {"t": "akan", "hl": false, "fix": null}, {"t": "minta", "hl": false, "fix": null}, {"t": "untuk", "hl": false, "fix": null}, {"t": "Encik", "hl": false, "fix": null}, {"t": "Asri", "hl": false, "fix": null}, {"t": "masukkan", "hl": false, "fix": null}, {"t": "lagi.", "hl": false, "fix": null}]}, {"s": 22.74, "e": 34.78, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "elemen", "hl": true, "fix": null}, {"t": "pertama", "hl": false, "fix": null}, {"t": "of", "hl": false, "fix": null}, {"t": "course", "hl": false, "fix": null}, {"t": "untuk", "hl": false, "fix": null}, {"t": "staff.", "hl": false, "fix": null}, {"t": "Pengurusan", "hl": false, "fix": "Pekerjaan"}, {"t": "data", "hl": false, "fix": null}, {"t": "staff.", "hl": false, "fix": null}, {"t": "Sebabnya", "hl": false, "fix": null}, {"t": "kami", "hl": false, "fix": null}, {"t": "boleh,", "hl": false, "fix": null}, {"t": "Yuran.my", "hl": false, "fix": "MyYuran"}, {"t": "ni", "hl": false, "fix": null}, {"t": "dia", "hl": false, "fix": null}, {"t": "boleh", "hl": false, "fix": null}, {"t": "walaupun", "hl": false, "fix": null}, {"t": "contoh", "hl": false, "fix": null}, {"t": "saya", "hl": false, "fix": null}, {"t": "owner", "hl": false, "fix": "online"}, {"t": "dan", "hl": false, "fix": null}, {"t": "juga", "hl": false, "fix": null}, {"t": "HOD", "hl": false, "fix": null}, {"t": "semua", "hl": false, "fix": null}, {"t": "ada", "hl": false, "fix": null}, {"t": "ID.", "hl": true, "fix": null}]}, {"s": 35.04, "e": 44.62, "w": [{"t": "Tapi", "hl": false, "fix": null}, {"t": "HOD", "hl": false, "fix": null}, {"t": "tak", "hl": false, "fix": null}, {"t": "boleh", "hl": false, "fix": null}, {"t": "nampak", "hl": false, "fix": null}, {"t": "pun", "hl": false, "fix": null}, {"t": "internal", "hl": false, "fix": "interval"}, {"t": "HR", "hl": false, "fix": null}, {"t": "punya", "hl": false, "fix": null}, {"t": "function", "hl": false, "fix": "mention"}, {"t": "lah", "hl": false, "fix": null}, {"t": "kat", "hl": false, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "tu.", "hl": false, "fix": null}, {"t": "Dan", "hl": false, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "keduanya", "hl": false, "fix": null}, {"t": "mempercepatkan", "hl": false, "fix": null}, {"t": "untuk", "hl": false, "fix": null}, {"t": "proses", "hl": false, "fix": null}, {"t": "dapat", "hl": false, "fix": null}, {"t": "report", "hl": true, "fix": null}, {"t": "tu.", "hl": false, "fix": null}]}, {"s": 44.8, "e": 53.56, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "and", "hl": false, "fix": null}, {"t": "then", "hl": false, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "satu", "hl": false, "fix": null}, {"t": "lagi", "hl": false, "fix": null}, {"t": "elemen", "hl": true, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "star", "hl": true, "fix": null}, {"t": "rating", "hl": true, "fix": null}, {"t": "adalah", "hl": false, "fix": null}, {"t": "penggunaan", "hl": false, "fix": null}, {"t": "sistem", "hl": false, "fix": null}, {"t": "pengurusan", "hl": false, "fix": null}, {"t": "pelajar", "hl": false, "fix": null}, {"t": "secara", "hl": false, "fix": null}, {"t": "online", "hl": true, "fix": null}, {"t": "sepenuhnya.", "hl": true, "fix": null}]}, {"s": 53.68, "e": 60.22, "w": [{"t": "Sebab", "hl": false, "fix": null}, {"t": "kalau", "hl": false, "fix": null}, {"t": "kita", "hl": false, "fix": null}, {"t": "pakai", "hl": false, "fix": null}, {"t": "Google", "hl": false, "fix": null}, {"t": "Drive,", "hl": false, "fix": null}, {"t": "kita", "hl": false, "fix": null}, {"t": "pakai", "hl": false, "fix": null}, {"t": "Excel", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "Google", "hl": false, "fix": null}, {"t": "punya", "hl": false, "fix": null}, {"t": "platform,", "hl": false, "fix": null}, {"t": "kami", "hl": false, "fix": null}, {"t": "dah", "hl": false, "fix": null}, {"t": "guna", "hl": false, "fix": null}, {"t": "sebelum", "hl": false, "fix": null}, {"t": "tu.", "hl": false, "fix": null}]}, {"s": 60.46, "e": 64.9, "w": [{"t": "JPK", "hl": false, "fix": "GPK"}, {"t": "tak", "hl": false, "fix": null}, {"t": "mengiktiraf", "hl": false, "fix": "mengedit"}, {"t": "lah", "hl": false, "fix": null}, {"t": "itu", "hl": false, "fix": null}, {"t": "sebagai", "hl": false, "fix": null}, {"t": "online", "hl": true, "fix": null}, {"t": "sepenuhnya.", "hl": true, "fix": null}, {"t": "So", "hl": false, "fix": null}, {"t": "dia", "hl": false, "fix": null}, {"t": "memang", "hl": false, "fix": null}, {"t": "nak", "hl": false, "fix": null}, {"t": "college", "hl": false, "fix": "polish"}, {"t": "management", "hl": false, "fix": null}, {"t": "system.", "hl": false, "fix": null}]}, {"s": 64.9, "e": 71.16, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "bila", "hl": false, "fix": null}, {"t": "buka", "hl": false, "fix": null}, {"t": "sahaja", "hl": false, "fix": null}, {"t": "Yuran.my", "hl": false, "fix": "MyYuran"}, {"t": "dekat", "hl": false, "fix": null}, {"t": "depan", "hl": false, "fix": null}, {"t": "pegawai", "hl": false, "fix": null}, {"t": "ataupun", "hl": false, "fix": null}, {"t": "panel", "hl": false, "fix": null}, {"t": "JPK,", "hl": false, "fix": "GPK,"}, {"t": "memang", "hl": false, "fix": null}, {"t": "dia", "hl": false, "fix": null}, {"t": "kata", "hl": false, "fix": null}, {"t": "ah", "hl": false, "fix": null}, {"t": "ok", "hl": false, "fix": null}, {"t": "cukup", "hl": false, "fix": null}, {"t": "dah.", "hl": false, "fix": null}]}, {"s": 71.26, "e": 77.32, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "dia", "hl": false, "fix": null}, {"t": "dah", "hl": false, "fix": null}, {"t": "nampak", "hl": false, "fix": null}, {"t": "maklumat", "hl": false, "fix": null}, {"t": "disiplin", "hl": false, "fix": null}, {"t": "pelajar", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "situ,", "hl": false, "fix": null}, {"t": "maklumat", "hl": false, "fix": null}, {"t": "result", "hl": false, "fix": null}, {"t": "keputusan", "hl": false, "fix": null}, {"t": "pelajar", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "situ,", "hl": false, "fix": null}, {"t": "maklumat", "hl": false, "fix": null}, {"t": "informasi", "hl": false, "fix": null}, {"t": "dia,", "hl": false, "fix": null}]}, {"s": 77.48, "e": 82.88, "w": [{"t": "atau", "hl": false, "fix": null}, {"t": "pinjaman", "hl": false, "fix": null}, {"t": "pelajar", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "situ.", "hl": false, "fix": null}, {"t": "Dia", "hl": false, "fix": null}, {"t": "ada", "hl": false, "fix": null}, {"t": "maklumat", "hl": false, "fix": null}, {"t": "peribadi", "hl": false, "fix": null}, {"t": "pelajar", "hl": false, "fix": null}, {"t": "pun", "hl": false, "fix": null}, {"t": "kita", "hl": false, "fix": null}, {"t": "boleh", "hl": false, "fix": null}, {"t": "access", "hl": false, "fix": null}, {"t": "at", "hl": false, "fix": null}, {"t": "any", "hl": false, "fix": "easy"}, {"t": "time.", "hl": false, "fix": null}]}, {"s": 83.1, "e": 89.24, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "itu", "hl": false, "fix": null}, {"t": "semua", "hl": false, "fix": null}, {"t": "dah", "hl": false, "fix": null}, {"t": "cukup", "hl": false, "fix": null}, {"t": "merangkumi", "hl": false, "fix": null}, {"t": "apa", "hl": false, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "pihak", "hl": false, "fix": null}, {"t": "JPK", "hl": false, "fix": "GPK"}, {"t": "nak", "hl": false, "fix": null}, {"t": "lah.", "hl": false, "fix": null}, {"t": "Itu", "hl": false, "fix": null}, {"t": "yang", "hl": false, "fix": null}, {"t": "kelebihan", "hl": false, "fix": "mengalami"}, {"t": "Yuran.my", "hl": false, "fix": "MyYuran"}, {"t": "tersendiri.", "hl": false, "fix": "sendiri."}]}, {"s": 89.5, "e": 94.76, "w": [{"t": "So", "hl": false, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "sini,", "hl": false, "fix": null}, {"t": "memang", "hl": false, "fix": null}, {"t": "ada", "hl": false, "fix": null}, {"t": "3", "hl": true, "fix": null}, {"t": "elemen", "hl": true, "fix": null}, {"t": "dekat", "hl": false, "fix": null}, {"t": "dalam", "hl": false, "fix": null}, {"t": "penilaian", "hl": false, "fix": null}, {"t": "tu", "hl": false, "fix": null}, {"t": "kami", "hl": false, "fix": null}, {"t": "dapat", "hl": false, "fix": null}, {"t": "markah", "hl": false, "fix": "maklumat"}, {"t": "penuh.", "hl": true, "fix": null}]}, {"s": 94.84, "e": 96.82, "w": [{"t": "Based", "hl": false, "fix": null}, {"t": "on", "hl": false, "fix": null}, {"t": "kita", "hl": false, "fix": null}, {"t": "buka", "hl": false, "fix": null}, {"t": "portal", "hl": false, "fix": null}, {"t": "Yuran.my", "hl": false, "fix": "MyYuran"}, {"t": "je.", "hl": false, "fix": null}]}], "mg": [[0, 1.0, "Thumbnail", "Chip TESTIMONI + “KENAPA MEATECH” / kotak biru “PAKAI YURAN.MY?” atas frame spokesperson (isi 89.6 s), latar bokeh"], [1.15, 4.6, "Label nama", "“Wakil Meatech International College”"], [7.3, 10.6, "Bar progres", "Kad “Baru guna separuh features”, bar biru aksen terisi separuh (label SEPARUH)"], [13.6, 15.75, "Bintang star rating", "5 bintang biru aksen muncul satu-satu + “STAR RATING”"], [15.8, 17.6, "Teks besar", "“3 ELEMEN”"], [23.1, 40.4, "Tajuk elemen", "Kad putih atas: “ELEMEN 1” + “Data staff”"], [31.4, 35.0, "Kad ID pengguna", "Kad muncul ikut sebutan: Owner · ada ID, HOD · ada ID"], [36.3, 40.3, "Chip kunci", "“HOD tak nampak fungsi internal HR”"], [40.9, 46.3, "Tajuk elemen", "Kad putih atas: “ELEMEN 2” + “Report lebih cepat”"], [42.6, 45.3, "B-roll", "B-ROLL/B-Roll_SistemYuran.my.mp4 @1:55.6 (2.7 s) pada 'mempercepatkan untuk proses dapat report tu' (skrin Report sistem Yuran.my) · tag “Report dalam Yuran.my”"], [46.6, 64.8, "Tajuk elemen", "Kad putih atas: “ELEMEN 3” + “Pengurusan pelajar online”"], [49.3, 52.1, "B-roll", "B-ROLL/Sek-Integrasi-Demo-Yuran.My @0:00.8 (2.8 s) pada 'penggunaan sistem pengurusan pelajar secara online' (log masuk portal Yuran.my; emel diblur) · tag “Sistem online Yuran.my”"], [54.4, 62.9, "Kad perbandingan", "Kad Google Drive / Excel, kemudian ✗ + “Tidak diiktiraf online sepenuhnya”"], [64.0, 65.4, "Chip ✓", "“College management system”"], [65.4, 68.2, "B-roll", "B-ROLL/B-Roll Pantau Yuran.mp4 @0:08.0 (2.8 s) pada 'bila buka sahaja Yuran.my dekat depan pegawai' (dashboard Yuran.my di telefon) · tag “Portal Yuran.my”"], [70.1, 71.9, "Kad petikan", "Panel JPK: “OK, cukup dah.”"], [72.0, 83.0, "Senarai semak", "Kad “Panel nampak dalam Yuran.my”: ✓ Disiplin pelajar, ✓ Keputusan pelajar, ✓ Informasi pelajar, ✓ Pinjaman pelajar, ✓ Maklumat peribadi; nota “Akses bila-bila masa”"], [84.4, 89.3, "Chip ✓", "“Merangkumi keperluan JPK”"], [91.0, 92.6, "Teks besar", "“3 ELEMEN”"], [94.1, 95.6, "Teks besar", "“MARKAH PENUH”"], [95.6, 96.94, "Pil CTA", "“Follow untuk tips urus yuran sekolah”"], [96.9, 98.4, "End card", "Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “Follow untuk tips urus yuran sekolah” + hello@yuran.my"]], "sfx": [[1.15, "pop lembut"], [7.3, "pop lembut"], [13.6, "pop lembut"], [15.8, "pop lembut"], [23.1, "whoosh lembut"], [31.4, "pop lembut"], [32.9, "klik lembut"], [36.3, "pop lembut"], [40.9, "whoosh lembut"], [42.48, "whoosh lembut"], [46.6, "whoosh lembut"], [49.18, "whoosh lembut"], [54.4, "pop lembut"], [55.7, "klik lembut"], [60.8, "bonk lembut (✗)"], [64.0, "pop lembut"], [65.28, "whoosh lembut"], [70.1, "pop lembut"], [72.0, "pop lembut"], [72.9, "klik lembut"], [74.6, "klik lembut"], [76.6, "klik lembut"], [78.0, "klik lembut"], [80.7, "klik lembut"], [84.4, "pop lembut"], [91.0, "pop lembut"], [94.1, "pop lembut"], [94.14999999999999, "ding lembut"], [95.6, "pop lembut"], [96.8, "whoosh lembut"]], "zoom": [{"t": 1.06, "m": "110% (asas)"}, {"t": 10.8, "m": "120% punch-in"}, {"t": 15.84, "m": "110% (asas)"}, {"t": 22.74, "m": "120% punch-in"}, {"t": 35.04, "m": "110% (asas)"}, {"t": 44.8, "m": "120% punch-in"}, {"t": 53.68, "m": "110% (asas)"}, {"t": 60.46, "m": "120% punch-in"}, {"t": 64.9, "m": "110% (asas)"}, {"t": 71.26, "m": "120% punch-in"}, {"t": 77.48, "m": "110% (asas)"}, {"t": 83.1, "m": "120% punch-in"}, {"t": 89.5, "m": "110% (asas)"}, {"t": 94.84, "m": "120% punch-in"}], "dur": 98.4};
+const SEG=[[0, 1.0, "Thumbnail", "Chip TESTIMONI + KENAPA MEATECH / PAKAI YURAN.MY?"], [1.0, 10.8, "Pembuka", "Label wakil Meatech; baru guna separuh features Yuran.my"], [10.8, 22.7, "Kenapa: star rating", "Bintang STAR RATING, teks besar 3 ELEMEN"], [22.7, 40.5, "Elemen 1: data staff", "Owner & HOD ada ID; HOD tak nampak fungsi internal HR"], [40.5, 44.8, "Elemen 2: report", "B-roll skrin Report Yuran.my"], [44.8, 64.9, "Elemen 3: online", "B-roll log masuk portal; Google Drive / Excel ✗ tidak diiktiraf; ✓ college management system"], [64.9, 89.5, "Depan panel JPK", "B-roll dashboard; “OK, cukup dah.”; senarai maklumat pelajar ✓; merangkumi keperluan JPK"], [89.5, 96.9, "Keputusan", "3 ELEMEN, MARKAH PENUH, pil CTA Follow"], [96.9, 98.4, "End card", "Logo putih + Cara MUDAH Urus Yuran + CTA + hello@yuran.my"]];
+const BEATS=[[1.15, "Label nama: “Wakil Meatech International College”", "(awal isi) label nama"], [7.3, "Bar progres: Kad “Baru guna separuh features”, bar biru aksen terisi separuh (label", "“baru pakai separuh sahaja features”"], [13.6, "Bintang star rating: 5 bintang biru aksen muncul satu-satu + “STAR RATING”", "“main reason, star rating”"], [15.8, "Teks besar: “3 ELEMEN”", "“Tiga elemen dalam star rating”"], [23.1, "Tajuk elemen: Kad putih atas", "“elemen pertama… untuk staff”"], [31.4, "Kad ID pengguna: Kad muncul ikut sebutan", "“contoh saya owner dan juga HOD semua ada ID”"], [36.3, "Chip kunci: “HOD tak nampak fungsi internal HR”", "“HOD tak boleh nampak… internal HR”"], [40.9, "Tajuk elemen: Kad putih atas", "“yang keduanya mempercepatkan… report”"], [42.6, "B-roll: Report dalam Yuran.my", "“proses dapat report tu”"], [46.6, "Tajuk elemen: Kad putih atas", "“satu lagi elemen dalam star rating”"], [49.3, "B-roll: Sistem online Yuran.my", "“sistem pengurusan pelajar secara online”"], [54.4, "Kad perbandingan: Kad Google Drive / Excel, kemudian ✗ + “Tidak diiktiraf online sepenuh", "“kalau kita pakai Google Drive… Excel”"], [64.0, "Chip ✓: “College management system”", "“college management system”"], [65.4, "B-roll: Portal Yuran.my", "“bila buka sahaja Yuran.my depan pegawai”"], [70.1, "Kad petikan: Panel JPK", "“dia kata ah ok cukup dah”"], [72.0, "Senarai semak: Kad “Panel nampak dalam Yuran.my”", "“maklumat disiplin… keputusan… pinjaman… peribadi”"], [84.4, "Chip ✓: “Merangkumi keperluan JPK”", "“merangkumi apa yang pihak JPK nak”"], [91.0, "Teks besar: “3 ELEMEN”", "“memang ada 3 elemen”"], [94.1, "Teks besar: “MARKAH PENUH”", "“kami dapat markah penuh”"], [95.6, "Pil CTA: “Follow untuk tips urus yuran sekolah”", "(CTA TOFU, sebelum end card)"]];
+const AUD=[["Asal", "−30.0 LUFS, SNR ±16 dB", "Suara perlahan dan tenggelam dalam dengung dewan (telefon, tiada mikrofon)."], ["High-pass / low-pass", "90 Hz / 11 kHz", "Buang dengung rendah aircond/PA dan desis tinggi."], ["Denoise FFT adaptif", "15 dB, ikut profil bunyi", "Bunyi latar bilik berkurang tanpa suara jadi “robot”."], ["Denoise NLM", "s=3", "Kurangkan desis yang tinggal."], ["EQ", "−4 dB @220 Hz, −2 dB @450 Hz", "Kurangkan bunyi “boomy”/gema dewan."], ["EQ kejelasan", "+3.5 dB @3.2 kHz, +1.5 dB @6.5 kHz", "Konsonan lebih jelas, mudah difahami."], ["Expander lembut", "maks −8 dB", "Ekor gema antara perkataan lebih senyap; tidak dipotong habis."], ["Compressor + de-esser", "3:1", "Suara lebih sekata; bunyi “s” tidak tajam."], ["Selepas bersih", "SNR ±41 dB", "Beza suara dengan bunyi latar naik ±25 dB."], ["SFX", "pop, whoosh, klik, ding lembut", "Ikut kemunculan animasi; dijana sendiri, tiada muzik (MUSIC/ tiada)."], ["Loudness akhir", "−14.2 LUFS, true peak −1.1 dBTP", "Ikut sasaran −14 LUFS / −1 dBTP (diukur pada video preview)."]];
+const GRD=[["Bokeh latar", "MediaPipe, jejari 8", "Latar bilik kabur lembut; spokesperson dan rakan di sebelah tajam (gaya guideline)."], ["Reframe", "110% / 120%", "Ruang siling kosong dikurangkan; muka di sepertiga atas."], ["Kecerahan & kontras", "+0.02, ×1.05", "Lebih terang dan jelas di bawah lampu dewan."], ["Saturasi", "×1.04", "Sedikit sahaja; warna kulit asli kekal (tiada anjakan oren/merah)."], ["B-roll skrin", "tiada grade", "Rakaman skrin Yuran.my kekal warna asal."]];
+const DONE=[["Animasi setiap ±7 saat", "20 animasi + B-roll (label, bar SEPARUH, bintang star rating, 3 ELEMEN, tajuk Elemen 1/2/3, kad ID, kunci HR, Drive/Excel ✗, ✓ college management system, petikan “OK, cukup dah.”, senarai semak, ✓ keperluan JPK, MARKAH PENUH, CTA). Jarak paling jauh antara animasi baharu ±7 s; lihat jadual dalam Pelan edit.", 7.3], ["Audio dijelaskan (tiada mikrofon)", "High-pass/low-pass, denoise FFT adaptif + NLM, EQ buang dengung bilik & tambah kejelasan, expander lembut kurangkan gema antara perkataan, compressor, de-esser, -14 LUFS. Dengar perbandingan dalam tab Warna & audio.", 24.0], ["Potongan", "Senyap > 0.3 s dan ulangan dibuang: 2:03 → 95.9 s isi. Disemak dengan transkrip semula audio yang dipotong (tiada perkataan hilang).", 1.0], ["Thumbnail 1 saat", "Chip TESTIMONI + KENAPA MEATECH / PAKAI YURAN.MY? (dari sebutan “Kenapa Meatech pakai?”). PNG 1080×1920 dieksport.", 0.3], ["B-roll sistem Yuran.my (3)", "Skrin Report, log masuk portal (emel diblur), dashboard telefon (angka agregat sahaja, tiada data individu). Setiap satu < 3 s, suara terus berjalan.", 42.6], ["Caption", "Sepanjang isi, 1–4 perkataan, Inter ExtraBold putih + outline gelap (Inter ganti Acumin Pro), kata kunci biru #29ABE2, dalam safe zone.", 2.0], ["End card", "Logo putih atas biru #2A3B8F (tiada shadow/lutsinar), Cara MUDAH Urus Yuran, CTA TOFU, hello@yuran.my. Tiada logo di awal.", 96.9]];
+const TODO=[["Dengar & sahkan perkataan yang dibetulkan", "Audio bilik kurang jelas; Whisper dengar lain. Caption guna: Yuran.my (dengar “MyYuran”), “Pengurusan data staff” (dengar “Pekerjaan/bekalan”), “contoh saya owner” (dengar “online”), “internal HR punya function” (dengar “interval HR punya mention”), “mengiktiraf” (dengar “mengedit”), “college management system” (dengar “polish”), “at any time” (dengar “at easy time”), “kelebihan Yuran.my tersendiri” (dengar “mengalami MyYuran dekat sendiri”, paling tidak pasti).", 28.4], ["“markah penuh” atau “maklumat penuh”?", "Dua daripada tiga transkrip dengar “maklumat penuh”. Caption & teks besar MARKAH PENUH guna “markah penuh” kerana sesuai dengan “3 elemen dalam penilaian”. Ini dakwaan fakta: sila dengar dan sahkan sebelum siar.", 94.1], ["JPK atau GPK?", "Whisper dengar “GPK” (3 kali). Saya tulis “JPK” (badan yang menilai star rating kolej kemahiran). Sahkan nama badan yang betul.", 60.5], ["Nama & jawatan spokesperson", "Label sekarang “Wakil Meatech International College”. Beri nama dan jawatan untuk label.", 1.15], ["Kebenaran papar nama Meatech", "DNA Yuran.my minta nama pelanggan diblur, tapi testimoni ini perlu nama kolej (hook, label, caption). Sahkan Meatech setuju."], ["Ulangan / gagap yang dibuang", "Bahagian yang Whisper tidak transkrip dianggap ulangan dan dibuang (masa sumber): 0:14.9–0:15.7, 0:48.7–0:50.2, 0:59.2–1:00.1, 1:01.1–1:04.4, 1:10.5–1:11.4, 1:21.8–1:24.5, 1:32.5–1:32.9, 1:53.3–1:54.2. Sila dengar terutama 0:49–0:53 video (“sistem pengurusan pelajar”).", 49.3], ["CTA TOFU (tiada skrip)", "Tiada fail skrip, jadi ikut peraturan: CTA TOFU “Follow untuk tips urus yuran sekolah”. Testimoni lepas (YM-F-011/012) guna BOFU; tukar jika mahu."], ["Durasi 98.4 s", "Melebihi sasaran TOFU 20–45 s. Tiada ayat dibuang selain ulangan. Jika mahu lebih pendek, cadangan: buang pembuka 0:01–0:10.8 dan “Kita akan masukkan lagi…” (±8 s)."], ["Tiada muzik latar", "Folder MUSIC/ tiada dalam Konten › Yuran.my, jadi tiada muzik (peraturan: muzik dari MUSIC/ sahaja). Muat naik muzik jika mahu."], ["Tiada video rujukan gaya", "BRAND/ tiada rujukan-gaya-*.mp4; diteruskan ikut DNA dan gaya YM-F-012/019."], ["Pembersih audio AI tidak digunakan", "Model DeepFilterNet (dari sumber pihak ketiga) disekat oleh semakan keselamatan, jadi guna penapis ffmpeg. Bunyi bilik berkurang banyak tetapi sedikit gema masih ada."], ["Preview MP4 & log belum di Drive", "Alat Drive tidak boleh muat naik video besar atau tulis ganti log. RINGKASAN & THUMB dimuat naik ke _PREVIEW; tambah baris log manual."]];
+const TT="Kenapa Meatech International College pakai Yuran.my? Sebab star rating. Data staff, report lebih cepat dan pengurusan pelajar online sepenuhnya, semua dalam satu portal. Follow untuk tips urus yuran sekolah.";
+const HS="#yuranmy #testimoni #starrating #pengurusankolej #sistemonline";
+
+const $=id=>document.getElementById(id);
+const v=$("v"), D=DATA.dur;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=t=>{t=Math.max(0,t);const m=Math.floor(t/60),s=t-m*60;return m+":"+(s<10?"0":"")+s.toFixed(1)};
+const seek=t=>{v.currentTime=Math.min(Math.max(0,t),D-0.05);};
+
+const tl=$("tl");let h="";
+SEG.forEach(s=>h+=`<div class="seg" style="left:${s[0]/D*100}%;width:${(s[1]-s[0])/D*100}%" title="${esc(s[2])}">${esc(s[2])}</div>`);
+DATA.mg.forEach(m=>h+=`<div class="mg" style="left:${m[0]/D*100}%;width:${Math.max(.5,(m[1]-m[0])/D*100)}%"></div>`);
+DATA.sfx.forEach(x=>h+=`<div class="sx" style="left:${x[0]/D*100}%"></div>`);
+tl.innerHTML=h+'<div class="ph" id="ph"></div>';
+tl.addEventListener("pointerdown",e=>{const r=tl.getBoundingClientRect();seek((e.clientX-r.left)/r.width*D)});
+tl.addEventListener("keydown",e=>{if(e.key==="ArrowRight")seek(v.currentTime+1);if(e.key==="ArrowLeft")seek(v.currentTime-1)});
+
+const segOf=t=>SEG.find(s=>t>=s[0]&&t<s[1])||SEG[SEG.length-1];
+let last="";
+$("caps").innerHTML=DATA.caps.map((c,i)=>{const sg=segOf(c.s)[2];const head=sg!==last?`<span class="sec">${esc(sg)}</span>`:"";last=sg;
+  const txt=c.w.map(w=>w.fix?`<span class="fix" title="Whisper: ${esc(w.fix)}">${esc(w.t)}</span>`:w.hl?`<span class="hl">${esc(w.t)}</span>`:esc(w.t)).join(" ");
+  return `<button class="cap-row" data-t="${c.s}" id="cr${i}"><time>${fmt(c.s)}</time><span>${head}${txt}</span></button>`}).join("");
+
+$("segtbl").innerHTML=SEG.map(s=>`<tr><td class="n"><a href="#" data-t="${s[0]}">${fmt(s[0])}–${fmt(s[1])}</a></td><td>${esc(s[2])}</td><td>${esc(s[3])}</td></tr>`).join("");
+let pb=null;
+$("beattbl").innerHTML=BEATS.map(b=>{const g=pb==null?"–":(b[0]-pb).toFixed(1)+" s";pb=b[0];return `<tr><td class="n"><a href="#" data-t="${b[0]}">${fmt(b[0])}</a></td><td class="n">${g}</td><td>${esc(b[1])}</td><td>${esc(b[2])}</td></tr>`}).join("");
+$("cuttbl").innerHTML=DATA.zoom.map(c=>`<tr><td class="n"><a href="#" data-t="${c.t}">${fmt(c.t)}</a></td><td>${esc(c.m)}</td></tr>`).join("");
+const evs=DATA.mg.map(m=>({t:m[0],k:m[2],d:m[3]+" (hingga "+fmt(m[1])+")",s:false})).concat(DATA.sfx.map(x=>({t:x[0],k:"SFX",d:x[1],s:true}))).sort((a,b)=>a.t-b.t);
+$("evs").innerHTML=evs.map(e=>`<button class="ev" data-t="${e.t}"><time>${fmt(e.t)}</time><span class="k${e.s?" sfx":""}">${esc(e.k)}</span><span>${esc(e.d)}</span></button>`).join("");
+$("audtbl").innerHTML=AUD.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+$("grdtbl").innerHTML=GRD.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+
+const li=(d,cls,tag,lab)=>`<li class="q${cls}"><b><span class="tag ${tag}">${lab}</span>${esc(d[0])}</b>${esc(d[1])}${d[2]!=null?` <a href="#" data-t="${d[2]}">Lihat ${fmt(d[2])}</a>`:""}</li>`;
+$("done").innerHTML=DONE.map(d=>li(d," done","o","Siap")).join("");
+$("todo").innerHTML=TODO.map(d=>li(d,"","w","Perlu semak")).join("");
+$("nq").textContent=TODO.length;
+
+$("tt").innerHTML=esc(TT)+"\n\n<span class=\"hs\">"+esc(HS)+"</span>";
+$("copy").onclick=()=>{const t=TT+"\n\n"+HS;
+  const ok=()=>{$("copied").hidden=false;setTimeout(()=>$("copied").hidden=true,1800)};
+  const sel=()=>{const r=document.createRange();r.selectNodeContents($("tt"));const s=getSelection();s.removeAllRanges();s.addRange(r);};
+  try{navigator.clipboard.writeText(t).then(ok,sel)}catch(e){sel()}};
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b||b===tl)return;e.preventDefault();seek(+b.dataset.t+0.02);});
+
+const TK="YM-F-020-tab";
+document.querySelectorAll(".tab").forEach(tb=>tb.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>{x.setAttribute("aria-selected",x===tb);$(x.dataset.p).hidden=x!==tb});
+  try{localStorage.setItem(TK,tb.id)}catch(e){}});
+try{const k=localStorage.getItem(TK);if(k&&$(k))$(k).click();}catch(e){}
+
+let lastCr=-1;
+function loop(){const t=v.currentTime||0;$("ph").style.left=(t/D*100)+"%";tl.setAttribute("aria-valuenow",t.toFixed(1));
+  const ci=DATA.caps.findIndex(c=>t>=c.s&&t<c.e);
+  if(ci!==lastCr){document.querySelectorAll(".cap-row.on").forEach(x=>x.classList.remove("on"));if(ci>=0)$("cr"+ci).classList.add("on");lastCr=ci;}
+  requestAnimationFrame(loop);}
+loop();
+</script>
+</body>
+</html>

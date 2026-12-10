@@ -1,0 +1,91 @@
+YM-F-020_Testimoni Meatech Star Rating — RINGKASAN PREVIEW v1 (10 Dis 2026)
+Halaman preview: https://claude.ai/artifact/Vt1fCQvYoVBmrx23JhQktX
+Brand: Yuran.my · Spokesperson: Wakil Meatech International College (nama belum disahkan) · Tag: TOFU · Durasi: 98.4 s · 540×960
+
+1. TEKS HOOK / THUMBNAIL
+   TESTIMONI (chip) / KENAPA MEATECH / PAKAI YURAN.MY? (kotak biru #2A3B8F)
+   Frame: spokesperson bercakap (isi 89.6 s). Fail: YM-F-020_Testimoni Meatech Star Rating_THUMB.png
+
+2. CAPTION PENUH (ikut percakapan; masa video preview; [asal: ...] = dibetulkan dari transkrip)
+   [0:01.1] Sekarang ni belum habis sepenuhnya apa yang Encik Asri maklumkan tadi. Kita guna pakai lah. Kita baru pakai separuh sahaja features yang ada dekat Yuran.my. [asal: MyYuran.]
+   [0:10.8] Kenapa Meatech pakai? Sebab main reason, star rating lah. Kita terikat dengan star rating.
+   [0:15.8] Tiga elemen dalam star rating yang kami dah masukkan. Kita akan masukkan lagi. Kita akan minta untuk Encik Asri masukkan lagi.
+   [0:22.7] So elemen pertama of course untuk staff. Pengurusan [asal: Pekerjaan] data staff. Sebabnya kami boleh, Yuran.my [asal: MyYuran] ni dia boleh walaupun contoh saya owner [asal: online] dan juga HOD semua ada ID.
+   [0:35.0] Tapi HOD tak boleh nampak pun internal [asal: interval] HR punya function [asal: mention] lah kat dalam tu. Dan yang keduanya mempercepatkan untuk proses dapat report tu.
+   [0:44.8] So and then dalam satu lagi elemen dalam star rating adalah penggunaan sistem pengurusan pelajar secara online sepenuhnya.
+   [0:53.7] Sebab kalau kita pakai Google Drive, kita pakai Excel dekat dalam Google punya platform, kami dah guna sebelum tu.
+   [1:00.5] JPK [asal: GPK] tak mengiktiraf [asal: mengedit] lah itu sebagai online sepenuhnya. So dia memang nak college [asal: polish] management system.
+   [1:04.9] So bila buka sahaja Yuran.my [asal: MyYuran] dekat depan pegawai ataupun panel JPK, [asal: GPK,] memang dia kata ah ok cukup dah.
+   [1:11.3] So dia dah nampak maklumat disiplin pelajar dekat situ, maklumat result keputusan pelajar dekat situ, maklumat informasi dia,
+   [1:17.5] atau pinjaman pelajar dekat situ. Dia ada maklumat peribadi pelajar pun kita boleh access at any [asal: easy] time.
+   [1:23.1] So itu semua dah cukup merangkumi apa yang pihak JPK [asal: GPK] nak lah. Itu yang kelebihan [asal: mengalami] Yuran.my [asal: MyYuran] tersendiri. [asal: sendiri.]
+   [1:29.5] So dekat sini, memang ada 3 elemen dekat dalam penilaian tu kami dapat markah [asal: maklumat] penuh.
+   [1:34.8] Based on kita buka portal Yuran.my [asal: MyYuran] je.
+
+3. ANIMASI (±7 s), B-ROLL, SFX & ZOOM (masa video preview)
+   0:00.0–0:01.0  Thumbnail: Chip TESTIMONI + “KENAPA MEATECH” / kotak biru “PAKAI YURAN.MY?” atas frame spokesperson (isi 89.6 s), latar bokeh
+   0:01.1–0:04.6  Label nama: “Wakil Meatech International College”
+   0:07.3–0:10.6  Bar progres: Kad “Baru guna separuh features”, bar biru aksen terisi separuh (label SEPARUH)
+   0:13.6–0:15.8  Bintang star rating: 5 bintang biru aksen muncul satu-satu + “STAR RATING”
+   0:15.8–0:17.6  Teks besar: “3 ELEMEN”
+   0:23.1–0:40.4  Tajuk elemen: Kad putih atas: “ELEMEN 1” + “Data staff”
+   0:31.4–0:35.0  Kad ID pengguna: Kad muncul ikut sebutan: Owner · ada ID, HOD · ada ID
+   0:36.3–0:40.3  Chip kunci: “HOD tak nampak fungsi internal HR”
+   0:40.9–0:46.3  Tajuk elemen: Kad putih atas: “ELEMEN 2” + “Report lebih cepat”
+   0:42.6–0:45.3  B-roll: B-ROLL/B-Roll_SistemYuran.my.mp4 @1:55.6 (2.7 s) pada 'mempercepatkan untuk proses dapat report tu' (skrin Report sistem Yuran.my) · tag “Report dalam Yuran.my”
+   0:46.6–1:04.8  Tajuk elemen: Kad putih atas: “ELEMEN 3” + “Pengurusan pelajar online”
+   0:49.3–0:52.1  B-roll: B-ROLL/Sek-Integrasi-Demo-Yuran.My @0:00.8 (2.8 s) pada 'penggunaan sistem pengurusan pelajar secara online' (log masuk portal Yuran.my; emel diblur) · tag “Sistem online Yuran.my”
+   0:54.4–1:02.9  Kad perbandingan: Kad Google Drive / Excel, kemudian ✗ + “Tidak diiktiraf online sepenuhnya”
+   1:04.0–1:05.4  Chip ✓: “College management system”
+   1:05.4–1:08.2  B-roll: B-ROLL/B-Roll Pantau Yuran.mp4 @0:08.0 (2.8 s) pada 'bila buka sahaja Yuran.my dekat depan pegawai' (dashboard Yuran.my di telefon) · tag “Portal Yuran.my”
+   1:10.1–1:11.9  Kad petikan: Panel JPK: “OK, cukup dah.”
+   1:12.0–1:23.0  Senarai semak: Kad “Panel nampak dalam Yuran.my”: ✓ Disiplin pelajar, ✓ Keputusan pelajar, ✓ Informasi pelajar, ✓ Pinjaman pelajar, ✓ Maklumat peribadi; nota “Akses bila-bila masa”
+   1:24.4–1:29.3  Chip ✓: “Merangkumi keperluan JPK”
+   1:31.0–1:32.6  Teks besar: “3 ELEMEN”
+   1:34.1–1:35.6  Teks besar: “MARKAH PENUH”
+   1:35.6–1:36.9  Pil CTA: “Follow untuk tips urus yuran sekolah”
+   1:36.9–1:38.4  End card: Latar biru #2A3B8F + Logo Yuran White + “Cara MUDAH Urus Yuran” + butang “Follow untuk tips urus yuran sekolah” + hello@yuran.my
+   SFX: 0:01.1 pop, 0:07.3 pop, 0:13.6 pop, 0:15.8 pop, 0:23.1 whoosh, 0:31.4 pop, 0:32.9 klik, 0:36.3 pop, 0:40.9 whoosh, 0:42.5 whoosh, 0:46.6 whoosh, 0:49.2 whoosh, 0:54.4 pop, 0:55.7 klik, 1:00.8 bonk, 1:04.0 pop, 1:05.3 whoosh, 1:10.1 pop, 1:12.0 pop, 1:12.9 klik, 1:14.6 klik, 1:16.6 klik, 1:18.0 klik, 1:20.7 klik, 1:24.4 pop, 1:31.0 pop, 1:34.1 pop, 1:34.1 ding, 1:35.6 pop, 1:36.8 whoosh
+   Punch-in: 0:01.1 110% (asas), 0:10.8 120% punch-in, 0:15.8 110% (asas), 0:22.7 120% punch-in, 0:35.0 110% (asas), 0:44.8 120% punch-in, 0:53.7 110% (asas), 1:00.5 120% punch-in, 1:04.9 110% (asas), 1:11.3 120% punch-in, 1:17.5 110% (asas), 1:23.1 120% punch-in, 1:29.5 110% (asas), 1:34.8 120% punch-in
+
+   Warna & audio:
+   - Asal: −30.0 LUFS, SNR ±16 dB (Suara perlahan dan tenggelam dalam dengung dewan (telefon, tiada mikrofon).)
+   - High-pass / low-pass: 90 Hz / 11 kHz (Buang dengung rendah aircond/PA dan desis tinggi.)
+   - Denoise FFT adaptif: 15 dB, ikut profil bunyi (Bunyi latar bilik berkurang tanpa suara jadi “robot”.)
+   - Denoise NLM: s=3 (Kurangkan desis yang tinggal.)
+   - EQ: −4 dB @220 Hz, −2 dB @450 Hz (Kurangkan bunyi “boomy”/gema dewan.)
+   - EQ kejelasan: +3.5 dB @3.2 kHz, +1.5 dB @6.5 kHz (Konsonan lebih jelas, mudah difahami.)
+   - Expander lembut: maks −8 dB (Ekor gema antara perkataan lebih senyap; tidak dipotong habis.)
+   - Compressor + de-esser: 3:1 (Suara lebih sekata; bunyi “s” tidak tajam.)
+   - Selepas bersih: SNR ±41 dB (Beza suara dengan bunyi latar naik ±25 dB.)
+   - SFX: pop, whoosh, klik, ding lembut (Ikut kemunculan animasi; dijana sendiri, tiada muzik (MUSIC/ tiada).)
+   - Loudness akhir: −14.2 LUFS, true peak −1.1 dBTP (Ikut sasaran −14 LUFS / −1 dBTP (diukur pada video preview).)
+   - Bokeh latar: MediaPipe, jejari 8 (Latar bilik kabur lembut; spokesperson dan rakan di sebelah tajam (gaya guideline).)
+   - Reframe: 110% / 120% (Ruang siling kosong dikurangkan; muka di sepertiga atas.)
+   - Kecerahan & kontras: +0.02, ×1.05 (Lebih terang dan jelas di bawah lampu dewan.)
+   - Saturasi: ×1.04 (Sedikit sahaja; warna kulit asli kekal (tiada anjakan oren/merah).)
+   - B-roll skrin: tiada grade (Rakaman skrin Yuran.my kekal warna asal.)
+
+4. CTA
+   TOFU: pil “Follow untuk tips urus yuran sekolah” + end card logo putih, “Cara MUDAH Urus Yuran”, hello@yuran.my.
+
+5. PERLU SEMAK
+   - Dengar & sahkan perkataan yang dibetulkan: Audio bilik kurang jelas; Whisper dengar lain. Caption guna: Yuran.my (dengar “MyYuran”), “Pengurusan data staff” (dengar “Pekerjaan/bekalan”), “contoh saya owner” (dengar “online”), “internal HR punya function” (dengar “interval HR punya mention”), “mengiktiraf” (dengar “mengedit”), “college management system” (dengar “polish”), “at any time” (dengar “at easy time”), “kelebihan Yuran.my tersendiri” (dengar “mengalami MyYuran dekat sendiri”, paling tidak pasti).
+   - “markah penuh” atau “maklumat penuh”?: Dua daripada tiga transkrip dengar “maklumat penuh”. Caption & teks besar MARKAH PENUH guna “markah penuh” kerana sesuai dengan “3 elemen dalam penilaian”. Ini dakwaan fakta: sila dengar dan sahkan sebelum siar.
+   - JPK atau GPK?: Whisper dengar “GPK” (3 kali). Saya tulis “JPK” (badan yang menilai star rating kolej kemahiran). Sahkan nama badan yang betul.
+   - Nama & jawatan spokesperson: Label sekarang “Wakil Meatech International College”. Beri nama dan jawatan untuk label.
+   - Kebenaran papar nama Meatech: DNA Yuran.my minta nama pelanggan diblur, tapi testimoni ini perlu nama kolej (hook, label, caption). Sahkan Meatech setuju.
+   - Ulangan / gagap yang dibuang: Bahagian yang Whisper tidak transkrip dianggap ulangan dan dibuang (masa sumber): 0:14.9–0:15.7, 0:48.7–0:50.2, 0:59.2–1:00.1, 1:01.1–1:04.4, 1:10.5–1:11.4, 1:21.8–1:24.5, 1:32.5–1:32.9, 1:53.3–1:54.2. Sila dengar terutama 0:49–0:53 video (“sistem pengurusan pelajar”).
+   - CTA TOFU (tiada skrip): Tiada fail skrip, jadi ikut peraturan: CTA TOFU “Follow untuk tips urus yuran sekolah”. Testimoni lepas (YM-F-011/012) guna BOFU; tukar jika mahu.
+   - Durasi 98.4 s: Melebihi sasaran TOFU 20–45 s. Tiada ayat dibuang selain ulangan. Jika mahu lebih pendek, cadangan: buang pembuka 0:01–0:10.8 dan “Kita akan masukkan lagi…” (±8 s).
+   - Tiada muzik latar: Folder MUSIC/ tiada dalam Konten › Yuran.my, jadi tiada muzik (peraturan: muzik dari MUSIC/ sahaja). Muat naik muzik jika mahu.
+   - Tiada video rujukan gaya: BRAND/ tiada rujukan-gaya-*.mp4; diteruskan ikut DNA dan gaya YM-F-012/019.
+   - Pembersih audio AI tidak digunakan: Model DeepFilterNet (dari sumber pihak ketiga) disekat oleh semakan keselamatan, jadi guna penapis ffmpeg. Bunyi bilik berkurang banyak tetapi sedikit gema masih ada.
+   - Preview MP4 & log belum di Drive: Alat Drive tidak boleh muat naik video besar atau tulis ganti log. RINGKASAN & THUMB dimuat naik ke _PREVIEW; tambah baris log manual.
+
+6. CAPTION TIKTOK + 5 HASHTAG
+   Kenapa Meatech International College pakai Yuran.my? Sebab star rating. Data staff, report lebih cepat dan pengurusan pelajar online sepenuhnya, semua dalam satu portal. Follow untuk tips urus yuran sekolah.
+   #yuranmy #testimoni #starrating #pengurusankolej #sistemonline
+
+7. BARIS LOG (tambah ke 03_LOG/edit-log.csv)
+   YM-F-020,Testimoni Meatech Star Rating,WAKIL MEATECH,TOFU,98.4,PREVIEW,"Preview v1 10/12/2026 (540x960, https://claude.ai/artifact/Vt1fCQvYoVBmrx23JhQktX). Rakaman majlis tanpa mikrofon (IMG_9911.MOV, 2:03) dipotong ke 95.9 s: senyap >0.3 s & ulangan dibuang. Tiada skrip -> CTA TOFU. Animasi setiap ±7 s (20). B-roll Report, log masuk portal (emel diblur), dashboard telefon. Audio dibersihkan ffmpeg (DeepFilterNet disekat). Tiada MUSIC/ -> tiada muzik. Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.2 LUFS, TP -1.1 dBTP. PERLU SEMAK: perkataan kabur (markah/maklumat penuh, JPK/GPK, owner), nama spokesperson, kebenaran nama Meatech, durasi > 45 s."
