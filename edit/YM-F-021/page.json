@@ -1,12 +1,123 @@
 {
- "id": "YM-F-021", "topik": "Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET", "ver": "DRAF v0",
- "status": "DRAF v0 · belum preview", "tag": "TOFU+BOFU", "tarikh": "14 Dis 2026",
+ "id": "YM-F-021",
+ "topik": "Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET",
+ "ver": "PREVIEW v1",
+ "status": "PREVIEW v1 · tunggu kelulusan Farhan",
+ "tag": "TOFU+BOFU",
+ "tarikh": "14 Dis 2026",
  "intro": "5 klip majlis taklimat (IMG_9881–9885, 38 s, audio asal dibuang) digabung dengan animasi 4 fungsi Yuran.my, 4 B-roll rakaman skrin (≤ 3 s setiap satu), muzik latar dan SFX lembut. Thumbnail 1 s + isi 45 s + end card 1.5 s = 47.5 s. Cerita: suasana taklimat → penceramah → 4 fungsi utama → Fungsi 1–4 (animasi atas footage majlis, kemudian skrin sebenar app/dashboard) → rumusan ✓✓✓✓ → CTA demo → end card.",
- "orig": [[6.5, "IMG_9883 (penceramah), Whisper: “Evolusi teknologi. Sebelum saya cerita evolusi, saya cerita sikit kenalan saya. Saya, Aziz Muhammad, daripada Yuran.my. Pengalaman dan ketuakeran saya daripada…”"], [1.0, "IMG_9881, 9882, 9884, 9885: tiada ucapan jelas (bunyi dewan sahaja; Whisper hanya mengarang ayat palsu)."]],
- "aud": [["Audio asal", "dibuang", "Semua bunyi kamera dari 5 klip dibuang (arahan Farhan)."], ["Muzik latar", "dijana sendiri, 100 BPM, C–G–Am–F", "Korporat ringan & tenang: pad, bass lembut, petikan arpeggio, perkusi lembut mula ±5 s; fade masuk 0.4 s, fade keluar 1.6 s. Tiada sampel luar (MUSIC/ kosong)."], ["SFX", "whoosh, pop, klik, tick, ding lembut", "Ikut animasi: whoosh pada setiap fungsi & B-roll, klik pada tekan butang / tanda ✓, ding pada “Pembayaran berjaya” dan end card. Dijana sendiri."], ["Loudness akhir", "−14.4 LUFS, true peak −1.4 dBTP", "Sasaran −14 LUFS / −1 dBTP (diukur pada video draf)."]],
- "grd": [["Kecerahan & kontras", "+0.025, ×1.06", "Dewan lebih terang dan jelas."], ["Saturasi", "×1.06", "Sedikit sahaja; warna kulit asli kekal (tiada anjakan oren/merah)."], ["Gerak kamera", "zoom perlahan 100→108% / 112→120%", "Klip majlis terasa hidup; penceramah dibesarkan supaya muka di sepertiga atas."], ["B-roll skrin", "tiada grade", "Skrin app & dashboard dalam bingkai telefon atas latar biru #2A3B8F (gaya guideline: kemas, tidak bersepah)."]],
- "done": [["Gabung 5 klip", "IMG_9884 (suasana) → IMG_9883 (penceramah) → IMG_9881 / 9883 / 9885 / 9882 di bawah setiap fungsi → IMG_9883 rumusan. Audio asal dibuang.", 1.0], ["Animasi 4 fungsi", "Pembayaran: invois → tekan “Bayar online” → ✓ Pembayaran berjaya. Resit: kad RESIT + cop DIBAYAR + butang muat turun. Tunggakan: senarai status, SELESAI / TERTUNGGAK, baris tertunggak disorot. Prestasi: graf bar tumbuh + garis trend. Ilustrasi sahaja, tiada angka.", 12.35], ["B-roll Yuran.my (4 × 3 s)", "Apps Yuran.my.MP4 @1:09.3 pilih invois → Make Payment; Apps Yuran.my.MP4 @0:40.3 senarai resit (Payments); B-Roll Pantau Yuran.mp4 @0:51.5 Overdue Invoice Alerts; B-Roll Pantau Yuran.mp4 @2:15.5 dashboard kutipan.", 16.4], ["Thumbnail 1 saat", "Chip TAKLIMAT + “Sistem Yuran.my / untuk TVET” atas frame penceramah (IMG_9883 @0:09). PNG 1080×1920 dieksport.", 0.3], ["Caption", "Sepanjang video, 1–4 perkataan, Inter ExtraBold putih + outline gelap (Inter ganti Acumin Pro), kata kunci biru #29ABE2, dalam safe zone (di atas 20% bawah, tiada teks di jalur kanan 15%).", 1.1], ["CTA & end card", "Pil “Hubungi kami untuk demo sistem Yuran.my” (BOFU) + end card: logo putih atas biru #2A3B8F (tiada shadow/lutsinar), Cara MUDAH Urus Yuran, CTA, hello@yuran.my. Tiada logo di awal.", 44.6]],
- "todo": [["Ini DRAF, belum preview", "Seperti diminta: draf dulu. Selepas komen Farhan, saya betulkan, render preview dan muat naik RINGKASAN + THUMB ke 02_EDITED/_PREVIEW (pautan ini dikekalkan)."], ["Teks atas skrin ditulis sendiri", "Audio dibuang, jadi caption tidak ikut percakapan. Semua teks diambil dari brief (tajuk + 4 fungsi) dan apa yang skrin tunjuk: “Pilih invois, terus bayar”, “Semua resit dalam app”, “Nampak invois tertunggak”, “Terus dari dashboard”, “Semua dalam satu sistem”. Sahkan ayat ini OK.", 16.4], ["Nama penceramah", "Label “Aziz Muhammad · Yuran.my” dari audio IMG_9883 (“Saya, Aziz Muhammad, daripada Yuran.my”). Sahkan ejaan & jawatan. DNA minta label “Farhan · Yuran.my”, tetapi penceramah dalam klip bukan Farhan.", 6.7], ["Nama institusi TVET", "Nama institusi tidak dipapar (tiada dalam bahan). Beri nama jika mahu dimasukkan dalam hook / label."], ["Angka demo dalam B-roll", "Skrin “Sek Integrasi Demo” menunjukkan jumlah invois kecil (RM 1.20 dsb.) dan dashboard RM 21,500 / 68.75% / RM 9,000 / 43 overdue invoices / RM 6,450. Ini data demo, tidak diblur; tiada nama/IC pelajar dipapar. Sahkan OK, atau saya blur angka.", 38.8], ["Muka peserta taklimat", "Peserta kelihatan (kebanyakan dari belakang; beberapa muka kecil dalam IMG_9884 & 9885). Sahkan ada kebenaran.", 2.0], ["Muzik dijana sendiri", "Folder MUSIC/ Yuran.my kosong, jadi muzik korporat ringan dijana sendiri (bebas hak cipta). Muat naik muzik ke MUSIC/ jika mahu ditukar."], ["CTA TOFU+BOFU", "Tiada skrip. Guna CTA BOFU DNA “Hubungi kami untuk demo sistem Yuran.my” + hello@yuran.my (sesuai untuk institusi). Tukar/tambah CTA TOFU “Follow untuk tips urus yuran sekolah” jika mahu.", 44.6], ["Tiada video rujukan gaya", "BRAND/ tiada rujukan-gaya-*.mp4; diteruskan ikut DNA dan gaya YM-F-020 (seperti video Yuran.my sebelum ini)."], ["Bahagian klip tidak diguna", "Footage majlis pendek & sudah ditrim: hanya hujung klip diketepikan: IMG_9884 5.9–8.3 s, IMG_9885 0–0.5 s & 5.0–6.0 s, IMG_9881 4.5–4.7 s. Beritahu jika mahu dimasukkan."]],
+ "orig": [
+  [
+   6.5,
+   "IMG_9883 (penceramah), Whisper: “Evolusi teknologi. Sebelum saya cerita evolusi, saya cerita sikit kenalan saya. Saya, Aziz Muhammad [sebenar: Asri Ahmad], daripada Yuran.my. Pengalaman dan ketuakeran saya daripada…”"
+  ],
+  [
+   1.0,
+   "IMG_9881, 9882, 9884, 9885: tiada ucapan jelas (bunyi dewan sahaja; Whisper hanya mengarang ayat palsu)."
+  ]
+ ],
+ "aud": [
+  [
+   "Audio asal",
+   "dibuang",
+   "Semua bunyi kamera dari 5 klip dibuang (arahan Farhan)."
+  ],
+  [
+   "Muzik latar",
+   "dijana sendiri, 100 BPM, C–G–Am–F",
+   "Korporat ringan & tenang: pad, bass lembut, petikan arpeggio, perkusi lembut mula ±5 s; fade masuk 0.4 s, fade keluar 1.6 s. Tiada sampel luar (MUSIC/ kosong)."
+  ],
+  [
+   "SFX",
+   "whoosh, pop, klik, tick, ding lembut",
+   "Ikut animasi: whoosh pada setiap fungsi & B-roll, klik pada tekan butang / tanda ✓, ding pada “Pembayaran berjaya” dan end card. Dijana sendiri."
+  ],
+  [
+   "Loudness akhir",
+   "−14.4 LUFS, true peak −1.4 dBTP",
+   "Sasaran −14 LUFS / −1 dBTP (diukur pada video draf)."
+  ]
+ ],
+ "grd": [
+  [
+   "Kecerahan & kontras",
+   "+0.025, ×1.06",
+   "Dewan lebih terang dan jelas."
+  ],
+  [
+   "Saturasi",
+   "×1.06",
+   "Sedikit sahaja; warna kulit asli kekal (tiada anjakan oren/merah)."
+  ],
+  [
+   "Gerak kamera",
+   "zoom perlahan 100→108% / 112→120%",
+   "Klip majlis terasa hidup; penceramah dibesarkan supaya muka di sepertiga atas."
+  ],
+  [
+   "B-roll skrin",
+   "tiada grade",
+   "Skrin app & dashboard dalam bingkai telefon atas latar biru #2A3B8F (gaya guideline: kemas, tidak bersepah)."
+  ]
+ ],
+ "done": [
+  [
+   "v1: label nama",
+   "“Asri Ahmad · Founder Yuran.my” (ikut komen Farhan).",
+   6.7
+  ],
+  [
+   "v1: B-roll resit sebenar",
+   "Apps Yuran.my.MP4 @0:44.1 tekan ikon download dalam senarai Payments (1 s) → @0:46.6 PDF resit Yuran.my dijana sistem (2 s), dengan callout resit dibesarkan. Data peribadi diblur. Caption: “Tekan download” / “resit terus keluar”.",
+   23.9
+  ],
+  [
+   "Draf v0 diluluskan selain dua perkara di atas",
+   "Teks atas skrin, muzik dijana sendiri, angka demo dalam dashboard, muka peserta dan CTA BOFU diterima seperti draf."
+  ],
+  [
+   "Gabung 5 klip",
+   "IMG_9884 (suasana) → IMG_9883 (penceramah) → IMG_9881 / 9883 / 9885 / 9882 di bawah setiap fungsi → IMG_9883 rumusan. Audio asal dibuang.",
+   1.0
+  ],
+  [
+   "Animasi 4 fungsi",
+   "Pembayaran: invois → tekan “Bayar online” → ✓ Pembayaran berjaya. Resit: kad RESIT + cop DIBAYAR + butang muat turun. Tunggakan: senarai status, SELESAI / TERTUNGGAK, baris tertunggak disorot. Prestasi: graf bar tumbuh + garis trend. Ilustrasi sahaja, tiada angka.",
+   12.35
+  ],
+  [
+   "Thumbnail 1 saat",
+   "Chip TAKLIMAT + “Sistem Yuran.my / untuk TVET” atas frame penceramah (IMG_9883 @0:09). PNG 1080×1920 dieksport.",
+   0.3
+  ],
+  [
+   "Caption",
+   "Sepanjang video, 1–4 perkataan, Inter ExtraBold putih + outline gelap (Inter ganti Acumin Pro), kata kunci biru #29ABE2, dalam safe zone (di atas 20% bawah, tiada teks di jalur kanan 15%).",
+   1.1
+  ],
+  [
+   "CTA & end card",
+   "Pil “Hubungi kami untuk demo sistem Yuran.my” (BOFU) + end card: logo putih atas biru #2A3B8F (tiada shadow/lutsinar), Cara MUDAH Urus Yuran, CTA, hello@yuran.my. Tiada logo di awal.",
+   44.6
+  ],
+  [
+   "B-roll Yuran.my (4 × 3 s)",
+   "Apps Yuran.my.MP4 @1:09.3 pilih invois → Make Payment; resit sebenar + download (di atas); B-Roll Pantau Yuran.mp4 @0:51.5 Overdue Invoice Alerts; @2:15.5 dashboard kutipan.",
+   16.4
+  ]
+ ],
+ "todo": [
+  [
+   "Semak blur resit",
+   "Resit sebenar (RS/30102026-3213) dipapar dengan nama pembayar, emel, telefon, emel/telefon penerima dan nama + IC pelajar diblur. Nama demo “Sek Integrasi Demo” pada label Paid To turut tertutup. Sahkan cukup.",
+   25.1
+  ],
+  [
+   "Preview MP4 & log belum di Drive",
+   "Alat Drive tidak boleh muat naik video besar atau tulis ganti log. RINGKASAN & THUMB dimuat naik ke _PREVIEW; baris log ada dalam RINGKASAN untuk ditambah manual."
+  ]
+ ],
  "tt": "Taklimat sistem Yuran.my bersama institusi TVET. 4 fungsi utama: pembayaran yuran online, resit secara online, semak tunggakan dan pantau prestasi yuran, semua dalam satu sistem. Hubungi kami untuk demo sistem Yuran.my: hello@yuran.my",
- "hs": "#yuranmy #TVET #sistemyuran #yuranonline #pengurusaninstitusi"
+ "hs": "#yuranmy #TVET #sistemyuran #yuranonline #pengurusaninstitusi",
+ "log": "YM-F-021,Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET,ASRI AHMAD,TOFU+BOFU,47.5,PREVIEW,\"Preview v1 14/12/2026 (540x960, https://claude.ai/artifact/Foa6ehfLeeNGQqqcnq3A3y). Gabung 5 klip majlis taklimat TVET (IMG_9881-9885), audio asal dibuang (arahan Farhan). Animasi 4 fungsi + B-roll Apps Yuran.my (bayar, resit sebenar + download, data peribadi diblur) & Pantau Yuran (overdue, dashboard; angka demo). Muzik dijana sendiri (MUSIC/ kosong). Tiada skrip -> CTA BOFU demo. Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.4 LUFS, TP -1.4 dBTP. v1: label Asri Ahmad Founder, B-roll resit sebenar.\""
 }

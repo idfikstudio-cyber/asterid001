@@ -423,6 +423,10 @@ for sg in segs:
         bw = int(round(sw * 1040 / sh_ / 2) * 2); sz = bw * 1040 * 3
         vf = (f"crop={crop}," if crop else "") + f"scale={bw}:1040"
         pr = reader(path, sg["ss"], n / FPS, vf)
+        ins = sg.get("inset")   # callout: bahagian skrin dibesarkan dari resolusi asal
+        if ins:
+            iw_, ih_ = map(int, ins["crop"].split(":")[:2]); iw = ins["w"]; ih = int(round(ih_ * iw / iw_ / 2) * 2)
+            pri = reader(path, sg["ss"], n / FPS, f"crop={ins['crop']},scale={iw}:{ih}:flags=lanczos"); isz = iw * ih * 3; ilast = None
     last = None
     for k in range(n):
         t = fi / FPS
@@ -437,6 +441,17 @@ for sg in segs:
             fr = np.frombuffer(buf, np.uint8).reshape(1040, bw, 3) if len(buf) == sz else last
             last = fr
             canvas = screen_frame(fr, 1040, 930)
+            if ins:
+                b2 = pri.stdout.read(isz)
+                ifr = np.frombuffer(b2, np.uint8).reshape(ih, iw, 3) if len(b2) == isz else ilast
+                ilast = ifr
+                p = (t - sg["s"] - ins["after"]) / 0.35
+                if p > 0 and ifr is not None:
+                    card, pad = shadow_card(iw + 24, ih + 24, 24, sh=30, alpha=150)
+                    m = Image.new("L", (iw, ih), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, iw - 1, ih - 1], 14, fill=255)
+                    card.paste(Image.fromarray(ifr), (pad + 12, pad + 12), m)
+                    ImageDraw.Draw(card).rounded_rectangle([pad, pad, pad + iw + 23, pad + ih + 23], 24, outline=ACC + (255,), width=6)
+                    place(canvas, card, ins.get("cx", W / 2), ins["cy"], 0.8 + 0.2 * eback(p), clamp(p))
         overlays(t, canvas)
         emit(np.array(canvas.convert("RGB")))
     pr.stdout.close(); pr.wait()
