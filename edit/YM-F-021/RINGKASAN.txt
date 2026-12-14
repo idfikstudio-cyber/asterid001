@@ -1,4 +1,4 @@
-YM-F-021_Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET — RINGKASAN PREVIEW v1 (14 Dis 2026)
+YM-F-021_Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET — RINGKASAN FINAL (14 Dis 2026)
 Brand: Yuran.my · Footage: majlis taklimat TVET (01_RAW/2026-12-14_Farhan_TVET) · Tag: TOFU+BOFU · Durasi: 47.5 s · 540×960
 
 1. TEKS HOOK / THUMBNAIL
@@ -67,12 +67,11 @@ Brand: Yuran.my · Footage: majlis taklimat TVET (01_RAW/2026-12-14_Farhan_TVET)
    BOFU: pil “Hubungi kami untuk demo sistem Yuran.my” + end card logo putih, “Cara MUDAH Urus Yuran”, hello@yuran.my.
 
 5. PERLU SEMAK
-   - Semak blur resit: Resit sebenar (RS/30102026-3213) dipapar dengan nama pembayar, emel, telefon, emel/telefon penerima dan nama + IC pelajar diblur. Nama demo “Sek Integrasi Demo” pada label Paid To turut tertutup. Sahkan cukup.
-   - Preview MP4 & log belum di Drive: Alat Drive tidak boleh muat naik video besar atau tulis ganti log. RINGKASAN & THUMB dimuat naik ke _PREVIEW; baris log ada dalam RINGKASAN untuk ditambah manual.
+   - MP4 final belum di Drive: Alat Drive hanya boleh muat naik ±7 MB; FINAL.mp4 (45.7 MB) dihantar dalam chat Claude. Sila muat naik manual ke 02_EDITED dan tambah baris log ke 03_LOG/edit-log.csv.
 
 6. CAPTION TIKTOK + 5 HASHTAG
    Taklimat sistem Yuran.my bersama institusi TVET. 4 fungsi utama: pembayaran yuran online, resit secara online, semak tunggakan dan pantau prestasi yuran, semua dalam satu sistem. Hubungi kami untuk demo sistem Yuran.my: hello@yuran.my
    #yuranmy #TVET #sistemyuran #yuranonline #pengurusaninstitusi
 
 7. BARIS LOG (tambah ke 03_LOG/edit-log.csv)
-   YM-F-021,Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET,ASRI AHMAD,TOFU+BOFU,47.5,PREVIEW,"Preview v1 14/12/2026 (540x960, https://claude.ai/artifact/Foa6ehfLeeNGQqqcnq3A3y). Gabung 5 klip majlis taklimat TVET (IMG_9881-9885), audio asal dibuang (arahan Farhan). Animasi 4 fungsi + B-roll Apps Yuran.my (bayar, resit sebenar + download, data peribadi diblur) & Pantau Yuran (overdue, dashboard; angka demo). Muzik dijana sendiri (MUSIC/ kosong). Tiada skrip -> CTA BOFU demo. Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.4 LUFS, TP -1.4 dBTP. v1: label Asri Ahmad Founder, B-roll resit sebenar."
+   YM-F-021,Penerangan Taklimat Sistem Yuran.my Untuk Institusi TVET,ASRI AHMAD,TOFU+BOFU,47.5,SIAP,"Final dirender 14/12/2026 selepas Farhan luluskan preview v1 (https://claude.ai/artifact/Foa6ehfLeeNGQqqcnq3A3y). YM-F-021_..._FINAL.mp4: 1080x1920, 30fps, H.264 CRF 19, AAC 192k, -14.4 LUFS, TP -1.4 dBTP + _THUMB.png (THUMB di 02_EDITED; MP4 dihantar dalam chat Claude, perlu dimuat naik manual). Gabung 5 klip majlis taklimat TVET (IMG_9881-9885), audio asal dibuang (arahan Farhan). Animasi 4 fungsi + B-roll Apps Yuran.my (bayar, resit sebenar + download, data peribadi diblur) & Pantau Yuran (overdue, dashboard; angka demo diterima). Label Asri Ahmad Founder Yuran.my. Muzik dijana sendiri (MUSIC/ kosong). Tiada skrip -> CTA BOFU demo. Tiada rujukan-gaya. Font Inter ganti Acumin Pro."
