@@ -77,57 +77,34 @@
   "base": 1.3,
   "punch": 1.45
  },
- "broll": [
-  {
-   "s": 5.7,
-   "e": 8.6,
-   "kind": "screen",
-   "file": "pantau.mp4",
-   "at": 0.5,
-   "src": "B-ROLL/B-Roll Pantau Yuran.mp4 @0:00.5",
-   "why": "“detect rekod-rekod murid yang dah bayar”: dashboard Yuran.my (Overdue Invoice Alerts), angka demo diblur",
-   "blur": [
-    [
-     300,
-     735,
-     520,
-     880
-    ],
-    [
-     300,
-     1095,
-     410,
-     1215
-    ],
-    [
-     300,
-     1440,
-     410,
-     1565
-    ]
-   ],
-   "crop_y": [
-    91,
-    2208
-   ]
-  },
-  {
-   "s": 139.6,
-   "e": 141.95,
-   "kind": "image",
-   "file": "duit_selit.jpeg",
-   "crop": [
-    0,
-    0,
-    415,
-    553
-   ],
-   "src": "B-ROLL/duit selit.jpeg (separuh kiri)",
-   "why": "“kita selit dalam buku, tak buat-buat resit”: gambar hiasan duit bergulung",
-   "tag": "Gambar hiasan"
-  }
- ],
+ "broll": [],
  "cta": "Follow untuk tips urus yuran sekolah",
  "tagline": "Cara MUDAH Urus Yuran",
- "email": "hello@yuran.my"
+ "email": "hello@yuran.my",
+ "anims": [
+  {
+   "s": 5.4,
+   "e": 8.7,
+   "name": "transfer",
+   "why": "“online bank transfer … detect rekod-rekod murid yang dah bayar”: duit dari bank ibu bapa ke akaun sekolah, pop-up “Siapa bayar?”"
+  },
+  {
+   "s": 11.25,
+   "e": 14.3,
+   "name": "sick",
+   "why": "“guru tu cuti lama … satu orang guru kita tu cuti lama”: kartun muslimah sakit di katil (lukisan sendiri), kalendar cuti 1→14 hari"
+  },
+  {
+   "s": 17.45,
+   "e": 20.34,
+   "name": "nodata",
+   "why": "“sebelum dia cuti tu, sampai sekarang kita masih belum ada data”: fail rekod kosong, “Belum ada data”"
+  },
+  {
+   "s": 139.5,
+   "e": 142.6,
+   "name": "book",
+   "why": "“kita selit dalam buku, tak buat-buat resit”: duit diselit dalam buku, tanda soal “Duit siapa ni ye?”"
+  }
+ ]
 }

@@ -42,10 +42,11 @@ SEG.append([round(D - P["end_card"], 2), D, "End card", f"Logo Yuran White + “
 mg = [[0, O, "Thumbnail", f"Hook {P['hook']} (kotak biru #2A3B8F, baris akhir biru aksen #29ABE2)"],
       [P["label"]["s"], P["label"]["e"], "Label", f"Pil biru “{P['label']['text']}”"]]
 for n in P["nums"]: mg.append([n["s"], n["e"], "Teks besar", f"“{n['text']}” (biru aksen, tepat seperti disebut)"])
+for a in P.get("anims", []): mg.append([a["s"], a["e"], "Animasi", f"{a['why']} ({a['e'] - a['s']:.1f} s)"])
 for b in P["broll"]: mg.append([b["s"], b["e"], "B-roll", f"{b['src']} ({b['e'] - b['s']:.1f} s): {b['why']}"])
 mg.append([round(D - P["end_card"], 2), D, "End card", f"Latar biru #2A3B8F, logo putih, “{C['tagline']}”, pil “{C['cta']}”, {C['email']}"])
 mg = sorted([[round(a, 2), round(b, 2), c, d] for a, b, c, d in mg])
-SFXN = {"whoosh": "whoosh lembut", "pop": "pop lembut", "ding": "ding lembut"}
+SFXN = {"whoosh": "whoosh lembut", "pop": "pop lembut", "ding": "ding lembut", "click": "klik", "tick": "tick", "swoosh_down": "swoosh turun"}
 sfx = sorted([[s["t"], f"{SFXN.get(s['f'], s['f'])} ({s['why']})"] for s in P["sfx"]])
 zoom = [{"t": p["out"], "m": f"sumber {fmt(p['src_a'])}–{fmt(p['src_b'])} · zoom {int(round(p['z'] * 100))}%{' (punch-in)' if p['z'] > C['zoom']['base'] else ''}"} for p in pi]
 
@@ -79,5 +80,7 @@ L += ["", "4. CTA", f"   TOFU: end card logo putih, “{C['tagline']}”, “{C[
       "6. CAPTION TIKTOK + 5 HASHTAG", "   " + G["tt"], "   " + G["hs"], "",
       "7. BARIS LOG (tambah ke 03_LOG/edit-log.csv)",
       f"   {C['id']},{C['topik']},{G['spokesperson'].upper()},{C['tag']},{D:.1f},PREVIEW,\"{G['log_note']}\""]
+if G.get("changes"):
+    L += ["", f"Perubahan {G['ver']} (ikut komen Farhan):"] + [f"   - {x}" for x in G["changes"]]
 open(OUT_TXT, "w").write("\n".join(L) + "\n")
 print("ok", len(html))

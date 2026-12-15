@@ -153,8 +153,11 @@ def frame_out(i, z=None):
 
 # ---------- 5. B-roll ----------
 BR = []
-for b in C["broll"]:
+for b in C.get("broll", []):
     b = dict(b); b["os"], b["oe"] = s2o(b["s"]), s2o(b["e"]); BR.append(b)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ym_anim
+AN = [dict(a, os=s2o(a["s"]), oe=s2o(a["e"])) for a in C.get("anims", [])]
 
 def rounded_mask(w, h, r):
     m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), r, fill=255)
@@ -238,6 +241,11 @@ if not REUSE:
                 bf = objs[id(b)].frame(tc - b["os"])
                 a = min(1.0, (tc - b["os"]) / 0.15, (b["oe"] - tc) / 0.15)
                 out = cv2.addWeighted(bf, a, out, 1 - a, 0) if a < 1 else bf
+        for a in AN:
+            if a["os"] <= tc < a["oe"]:
+                af = ym_anim.render(a["name"], tc - a["os"], a["oe"] - a["os"])
+                k = min(1.0, (tc - a["os"]) / 0.15, (a["oe"] - tc) / 0.15)
+                out = cv2.addWeighted(af, k, out, 1 - k, 0) if k < 1 else af
         last = out; enc.stdin.write(out.tobytes())
     for k in range(int(END * FPS)):
         a = min(1.0, k / 6); enc.stdin.write((cv2.addWeighted(ENDC, a, last, 1 - a, 0) if a < 1 else ENDC).tobytes())
@@ -298,7 +306,11 @@ for c in chunks:
     parts = []
     for x in c["w"]:
         tx = clean(x["t"])
-        parts.append(f"{{\\c{AC}}}{tx}{{\\c&H00FFFFFF&}}" if tx.upper() in KEY else tx)
+        on_anim = any(a["os"] - 0.05 <= c["s"] < a["oe"] for a in AN)
+        if tx.upper() in KEY:   # atas latar biru animasi: putih + garis biru aksen supaya kekal jelas
+            parts.append(f"{{\\3c{AC}}}{tx}{{\\3c{DK}}}" if on_anim else f"{{\\c{AC}}}{tx}{{\\c&H00FFFFFF&}}")
+        else:
+            parts.append(tx)
     fs = fit(c["text"], 96, 780)
     ev.append(f"Dialogue: 2,{ts(c['s'] + OFF)},{ts(c['e'] + OFF)},Cap,,0,0,0,,{{\\an2\\pos({CX},1460)\\fs{fs}}}{POP}{' '.join(parts)}")
 L = C["label"]
@@ -345,6 +357,10 @@ with wave.open(mw, "w") as wf:
 SFX = [dict(t=OFF - 0.05, f="whoosh", v=0.12, why="masuk isi")]
 SFX += [dict(t=n["os"] + OFF, f="pop", v=0.18, why=f"teks besar {n['text']}") for n in NUMS]
 SFX += [dict(t=b["os"] + OFF - 0.12, f="whoosh", v=0.14, why="B-roll") for b in BR]
+SFXV = {"whoosh": 0.13, "pop": 0.17, "click": 0.22, "tick": 0.2, "swoosh_down": 0.13}
+for a in AN:
+    for et, f in ym_anim.EVENTS[a["name"]]:
+        SFX.append(dict(t=round(a["os"] + OFF + et - (0.1 if f == "whoosh" and et == 0 else 0), 2), f=f, v=SFXV.get(f, 0.15), why=f"animasi {a['name']}"))
 SFX += [dict(t=OFF + SRC_DUR + 0.05, f="ding", v=0.12, why="end card")]
 
 def lufs(path):
@@ -352,8 +368,11 @@ def lufs(path):
     return float(re.findall(r"I:\s+(-?[0-9.]+) LUFS", r)[-1]), float(re.findall(r"Peak:\s+(-?[0-9.inf]+) dBFS", r)[-1])
 od = int(OFF * 1000)
 voice = f"{TMP}/voice.wav"
+RNN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "models", "std.rnnn")   # RNNoise (arnndn-models, BSD)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", cuta, "-af",
-                f"highpass=f=80,afftdn=nr=10:nf=-40,lowpass=f=12000,adelay={od},apad=whole_dur={TOTAL}",
+                f"highpass=f=90,arnndn=m={RNN}:mix=0.9,afftdn=nr=6:nf=-45,equalizer=f=220:t=q:w=1.2:g=-3,"
+                f"equalizer=f=3200:t=q:w=1.0:g=3.5,equalizer=f=6500:t=q:w=1.5:g=-1.5,"
+                f"acompressor=threshold=-24dB:ratio=3:attack=8:release=120:makeup=4,lowpass=f=11000,adelay={od},apad=whole_dur={TOTAL}",
                 "-ar", str(SR), "-ac", "1", voice], check=True)
 vI, _ = lufs(voice); mI, _ = lufs(mw)
 v_gain = -14.0 - vI; m_gain = (-14.0 - 23.0) - mI          # muzik ±23 dB bawah suara
@@ -388,6 +407,7 @@ plan = dict(offset=OFF, end_card=END, src_dur=SRC_DUR, total=round(TOTAL, 2),
             chunks=[dict(s=round(c["s"] + OFF, 2), e=round(c["e"] + OFF, 2), text=c["text"]) for c in chunks],
             words=[dict(t=w["t"], s=round(w["os"] + OFF, 2), e=round(w["oe"] + OFF, 2), orig=w["orig"], src=w["s"]) for w in kept],
             broll=[dict(s=round(b["os"] + OFF, 2), e=round(b["oe"] + OFF, 2), src=b["src"], why=b["why"]) for b in BR],
+            anims=[dict(s=round(a["os"] + OFF, 2), e=round(a["oe"] + OFF, 2), name=a["name"], why=a["why"]) for a in AN],
             nums=[dict(s=round(n["os"] + OFF, 2), e=round(n["oe"] + OFF, 2), text=n["text"]) for n in NUMS],
             label=dict(s=L["s"] + OFF, e=L["e"] + OFF, text=f"{L['l1']} · {L['l2']}"),
             sfx=[dict(t=round(s["t"], 2), f=s["f"], why=s["why"]) for s in SFX],

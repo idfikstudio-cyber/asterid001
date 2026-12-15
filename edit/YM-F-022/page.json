@@ -1,22 +1,22 @@
 {
- "ver": "v1",
- "status": "Preview v1 · tunggu komen",
+ "ver": "v2",
+ "status": "Preview v2 · tunggu komen",
  "tarikh": "15 Dis 2026",
  "spokesperson": "Ketua Guru KAFA",
- "edit_intro": "Ikut DNA Yuran.my v2. Footage MENTAH: rakaman taklimat 4:36 (satu take, kamera dari jauh, tiada skrip). Tiga bahagian pain factor dipilih ikut tajuk “Kesakitan Pengurusan Sekolah KAFA”: (1) rekod bayaran tak dapat dikesan, (2) resit manual & lupa, (3) penutup “zaman Tok Kadok”. Bahagian penyelesaian, latihan guru dan keputusan pengurusi tidak diguna (TOFU). Senyap > 0.3 s dibuang, padding 0.1 s, tiada potongan tengah perkataan. Thumbnail 1 s + isi 38.7 s + end card 1.5 s = 41.2 s.",
+ "edit_intro": "Ikut DNA Yuran.my v2. v2 (komen Farhan): suara dijernihkan lagi, dan 4 animasi ilustrasi lukisan sendiri ditambah ±setiap 6–7 s (transfer bank → “Siapa bayar?”, guru cuti sakit, rekod kosong, duit diselit dalam buku → “Duit siapa ni ye?”). Footage MENTAH: rakaman taklimat 4:36 (satu take, kamera dari jauh, tiada skrip). Tiga bahagian pain factor dipilih ikut tajuk “Kesakitan Pengurusan Sekolah KAFA”: (1) rekod bayaran tak dapat dikesan, (2) resit manual & lupa, (3) penutup “zaman Tok Kadok”. Bahagian penyelesaian, latihan guru dan keputusan pengurusi tidak diguna (TOFU). Senyap > 0.3 s dibuang, padding 0.1 s, tiada potongan tengah perkataan. Thumbnail 1 s + isi 38.7 s + end card 1.5 s = 41.2 s.",
  "zoom_intro": "Rakaman asal 720×1280 dirakam dari jauh. Frame dipusatkan pada kepala ketua guru (dijejak ikut warna tudung setiap frame, dilicinkan) dan dibesarkan 130% supaya muka di sepertiga atas. Punch-in ke 145% (±112% relatif) setiap 3 potongan; potongan lain kekal 130%.",
  "groups": [
   [
    0,
    1,
    "Pain 1: rekod bayaran",
-   "Susah detect murid yang dah bayar melalui online bank transfer sejak Januari; data hilang bila guru cuti lama. B-roll dashboard Yuran.my pada “detect rekod-rekod”."
+   "Susah detect murid yang dah bayar melalui online bank transfer sejak Januari; data hilang bila guru cuti lama. Animasi: duit bank ibu bapa → akaun sekolah + pop-up “Siapa bayar?”; muslimah sakit di katil (kalendar cuti 1→14 hari); fail rekod kosong “Belum ada data”."
   ],
   [
    2,
    4,
    "Pain 2: resit manual",
-   "Tulis resit satu hal, lupa, selit dalam buku, tak buat resit; habis bulan mak budak minta resit, rupanya dah bayar. Gambar hiasan duit pada “selit dalam buku”."
+   "Tulis resit satu hal, lupa, selit dalam buku, tak buat resit; habis bulan mak budak minta resit, rupanya dah bayar. Animasi: duit diselit dalam buku, buku tutup, “?” + “Duit siapa ni ye?”."
   ],
   [
    5,
@@ -37,6 +37,21 @@
    29.4
   ],
   [
+   "Teks dalam animasi",
+   "Teks yang tidak disebut ketua guru: “Siapa bayar?” dan “Duit siapa ni ye?” (arahan Farhan), serta label kecil “Ibu bapa”, “Akaun sekolah”, “Rekod bayaran?”, “BUKU REKOD”, kalendar “CUTI … hari”. Sahkan OK.",
+   7.0
+  ],
+  [
+   "B-roll v1 dibuang",
+   "Dashboard Yuran.my (pada “detect rekod-rekod”) dan gambar duit selit diganti animasi transfer & buku. Kata jika mahu dashboard dikekalkan.",
+   null
+  ],
+  [
+   "Audio: kesan denoise",
+   "Penapis RNNoise kuat (90%) membuang bunyi bilik; semak tiada bunyi “robot” atau hujung perkataan terpotong, terutama 0:27–0:32.",
+   28.0
+  ],
+  [
    "Pilihan potongan",
    "Diguna: 0:00–0:20, 2:13–2:15, 2:18–2:28, 2:31–2:38 (masa sumber). Tidak diguna: “paling susah bulan 1 & 2, 9 item, sistem jam” (0:44–1:02), “JAIS cari murid B40”, “guru dah tak payah tulis resit” (1:55–2:12). Boleh ditambah (durasi jadi ±50–60 s, melebihi TOFU 45 s).",
    null
@@ -55,11 +70,6 @@
    "Kualiti gambar",
    "Sumber 720p dirakam dari jauh lalu dibesarkan 130–145% untuk 9:16; gambar agak lembut walaupun sudah ditajamkan.",
    3.0
-  ],
-  [
-   "B-roll “duit selit”",
-   "Gambar B-ROLL/duit selit.jpeg (separuh kiri: duit bergulung) diguna sebagai gambar hiasan pada “kita selit dalam buku”; tag “Gambar hiasan” dipapar.",
-   25.0
   ],
   [
    "Fail ke Drive",
@@ -89,9 +99,9 @@
    33.4
   ],
   [
-   "B-roll & privasi",
-   "Dashboard Yuran.my (demo) dalam bingkai telefon atas latar biru; angka demo diblur. Tiada data pelanggan sebenar.",
-   6.7
+   "Animasi (v2)",
+   "4 animasi flat 2D lukisan sendiri dalam kad putih atas latar biru brand, 2.9–3.3 s setiap satu, suara terus berjalan: 0:06.4 transfer → Siapa bayar?, 0:12.0 muslimah sakit (berbeza dari gambar rujukan: tudung hijau, tuala ais di dahi, termometer, kalendar cuti), 0:18.2 rekod kosong, 0:24.4 duit dalam buku → Duit siapa ni ye?",
+   6.4
   ],
   [
    "End card & CTA TOFU",
@@ -100,7 +110,7 @@
   ],
   [
    "Audio",
-   "Denoise ringan, -14.2 LUFS, true peak -4.2 dBTP.",
+   "v2: RNNoise + denoise ringan, EQ kejelasan suara (−3 dB 220 Hz, +3.5 dB 3.2 kHz), compressor 3:1. Nisbah suara/bunyi latar naik ±9 dB → ±26 dB. Akhir -14.4 LUFS, true peak -4.3 dBTP.",
    null
   ]
  ],
@@ -136,14 +146,34 @@
    "Audio",
    [
     [
-     "High-pass 80 Hz + denoise ringan",
-     "nr 10 dB",
-     "Buang dengung bilik/aircond tanpa rosakkan suara."
+     "High-pass 90 Hz",
+     "90 Hz",
+     "Buang dengung rendah."
     ],
     [
-     "Suara",
-     "-14 LUFS",
-     "Suara asal -35.8 LUFS dinaikkan."
+     "RNNoise (arnndn)",
+     "campuran 90%",
+     "Buang bunyi bilik/aircond & gema latar; suara kekal semula jadi."
+    ],
+    [
+     "Denoise FFT ringan",
+     "6 dB",
+     "Kemas baki desis."
+    ],
+    [
+     "EQ kejelasan",
+     "−3 dB @220 Hz, +3.5 dB @3.2 kHz, −1.5 dB @6.5 kHz",
+     "Kurang “bergema/berbalam”, sebutan lebih jelas, tidak tajam."
+    ],
+    [
+     "Compressor",
+     "3:1, −24 dB",
+     "Suara sekata, perkataan perlahan lebih jelas."
+    ],
+    [
+     "Hasil",
+     "SNR ±9 → ±26 dB",
+     "Diukur: lantai bunyi −39 → −49 dB."
     ],
     [
      "Muzik latar",
@@ -152,17 +182,23 @@
     ],
     [
      "SFX",
-     "whoosh, pop, ding",
-     "Lembut: masuk isi, B-roll, teks 2026, end card."
+     "klik, whoosh, pop, tick, ding",
+     "Lembut, ikut animasi: klik Bayar, duit terbang, pop tanda soal, buku tutup."
     ],
     [
      "Akhir",
-     "-14.2 LUFS / TP -4.2 dBTP",
-     "Sasaran -14 LUFS / ≤ -1 dBTP."
+     "-14.4 LUFS / TP -4.3 dBTP",
+     "Sasaran −14 LUFS / ≤ −1 dBTP."
     ]
    ]
   ]
  ],
- "log_note": "Preview v1 15/12/2026 (540x960, https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv). Footage MENTAH IMG_0626.MOV (taklimat 4:36, ketua guru KAFA Masjid Kolej Islam Malaya); 3 pain point dipilih (rekod bayaran, resit manual, zaman kadok), 38.7s isi. Tiada skrip -> tajuk & TOFU dari arahan Farhan. B-roll Pantau Yuran (angka demo diblur) + duit selit.jpeg (gambar hiasan). Muzik dijana sendiri (MUSIC/ tiada). Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.2 LUFS, TP -4.2 dBTP. PERLU SEMAK: label nama sekolah, caption 'mak budak minta resit'.",
- "artifact": "https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv"
+ "log_note": "Preview v2 15/12/2026 (540x960, https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv). Footage MENTAH IMG_0626.MOV (taklimat 4:36, ketua guru KAFA Masjid Kolej Islam Malaya); 3 pain point dipilih (rekod bayaran, resit manual, zaman kadok), 38.7s isi. Tiada skrip -> tajuk & TOFU dari arahan Farhan. v2: suara dijernihkan (RNNoise+EQ+compressor); 4 animasi lukisan sendiri (transfer->Siapa bayar?, guru cuti sakit, rekod kosong, duit dalam buku->Duit siapa ni ye?) ganti B-roll v1. Muzik dijana sendiri (MUSIC/ tiada). Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.4 LUFS, TP -4.3 dBTP. PERLU SEMAK: label nama sekolah, caption 'mak budak minta resit'.",
+ "artifact": "https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv",
+ "changes": [
+  "Suara dijernihkan lagi (RNNoise + EQ + compressor)",
+  "4 animasi lukisan sendiri ±setiap 6–7 s",
+  "Dashboard & gambar duit selit (v1) diganti animasi",
+  "Kata kunci caption atas animasi: putih bergaris biru supaya jelas"
+ ]
 }

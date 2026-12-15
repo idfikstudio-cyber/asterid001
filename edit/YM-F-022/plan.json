@@ -1072,18 +1072,31 @@
    "src": 157.96
   }
  ],
- "broll": [
+ "broll": [],
+ "anims": [
   {
-   "s": 6.7,
-   "e": 9.6,
-   "src": "B-ROLL/B-Roll Pantau Yuran.mp4 @0:00.5",
-   "why": "“detect rekod-rekod murid yang dah bayar”: dashboard Yuran.my (Overdue Invoice Alerts), angka demo diblur"
+   "s": 6.4,
+   "e": 9.7,
+   "name": "transfer",
+   "why": "“online bank transfer … detect rekod-rekod murid yang dah bayar”: duit dari bank ibu bapa ke akaun sekolah, pop-up “Siapa bayar?”"
   },
   {
-   "s": 24.52,
-   "e": 26.75,
-   "src": "B-ROLL/duit selit.jpeg (separuh kiri)",
-   "why": "“kita selit dalam buku, tak buat-buat resit”: gambar hiasan duit bergulung"
+   "s": 11.95,
+   "e": 15.0,
+   "name": "sick",
+   "why": "“guru tu cuti lama … satu orang guru kita tu cuti lama”: kartun muslimah sakit di katil (lukisan sendiri), kalendar cuti 1→14 hari"
+  },
+  {
+   "s": 18.15,
+   "e": 21.04,
+   "name": "nodata",
+   "why": "“sebelum dia cuti tu, sampai sekarang kita masih belum ada data”: fail rekod kosong, “Belum ada data”"
+  },
+  {
+   "s": 24.42,
+   "e": 27.4,
+   "name": "book",
+   "why": "“kita selit dalam buku, tak buat-buat resit”: duit diselit dalam buku, tanda soal “Duit siapa ni ye?”"
   }
  ],
  "nums": [
@@ -1110,14 +1123,84 @@
    "why": "teks besar 2026"
   },
   {
-   "t": 6.58,
-   "f": "whoosh",
-   "why": "B-roll"
+   "t": 6.55,
+   "f": "click",
+   "why": "animasi transfer"
   },
   {
-   "t": 24.4,
+   "t": 6.85,
    "f": "whoosh",
-   "why": "B-roll"
+   "why": "animasi transfer"
+  },
+  {
+   "t": 8.2,
+   "f": "pop",
+   "why": "animasi transfer"
+  },
+  {
+   "t": 8.4,
+   "f": "pop",
+   "why": "animasi transfer"
+  },
+  {
+   "t": 8.52,
+   "f": "pop",
+   "why": "animasi transfer"
+  },
+  {
+   "t": 8.64,
+   "f": "pop",
+   "why": "animasi transfer"
+  },
+  {
+   "t": 11.85,
+   "f": "whoosh",
+   "why": "animasi sick"
+  },
+  {
+   "t": 18.05,
+   "f": "whoosh",
+   "why": "animasi nodata"
+  },
+  {
+   "t": 18.75,
+   "f": "swoosh_down",
+   "why": "animasi nodata"
+  },
+  {
+   "t": 19.75,
+   "f": "pop",
+   "why": "animasi nodata"
+  },
+  {
+   "t": 20.05,
+   "f": "pop",
+   "why": "animasi nodata"
+  },
+  {
+   "t": 24.52,
+   "f": "whoosh",
+   "why": "animasi book"
+  },
+  {
+   "t": 25.67,
+   "f": "tick",
+   "why": "animasi book"
+  },
+  {
+   "t": 26.02,
+   "f": "click",
+   "why": "animasi book"
+  },
+  {
+   "t": 26.17,
+   "f": "pop",
+   "why": "animasi book"
+  },
+  {
+   "t": 26.42,
+   "f": "pop",
+   "why": "animasi book"
   },
   {
    "t": 39.79,
@@ -1128,9 +1211,9 @@
  "thumb_src": 146.7,
  "hook": "KESAKITAN / PENGURUSAN / SEKOLAH KAFA",
  "audio": {
-  "voice_lufs_raw": -35.8,
+  "voice_lufs_raw": -27.2,
   "music_gain_db": -16.5,
-  "lufs": -14.2,
-  "true_peak": -4.2
+  "lufs": -14.4,
+  "true_peak": -4.3
  }
 }
