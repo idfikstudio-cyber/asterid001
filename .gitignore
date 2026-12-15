@@ -2,3 +2,4 @@
 *.mov
 *.wav.tmp
 __pycache__/
+final/
