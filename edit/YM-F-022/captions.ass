@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,96,&H00FFFFFF,&H00FFFFFF,&H00201F23,&H96000000,0,0,0,0,100,100,0,0,1,8,3,2,60,220,500,1
+Style: Label1,Inter Bold,58,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H00000000,0,0,0,0,100,100,0,0,3,14,0,7,70,220,240,1
+Style: Label2,Inter SemiBold,42,&H00FFFFFF,&H00FFFFFF,&H00201F23,&H00000000,0,0,0,0,100,100,0,0,3,10,0,7,70,220,240,1
+Style: Tag,Inter SemiBold,40,&H00FFFFFF,&H00FFFFFF,&H00201F23,&H00000000,0,0,0,0,100,100,0,0,3,10,0,7,70,220,240,1
+Style: Num,Inter Black,230,&H00E2AB29,&H00FFFFFF,&H00FFFFFF,&H64000000,0,0,0,0,100,100,0,0,1,12,5,5,60,220,0,1
+Style: Hook,Inter Black,128,&H00FFFFFF,&H00FFFFFF,&H008F3B2A,&H00000000,0,0,0,0,100,100,0,0,3,22,0,2,60,220,0,1
+Style: HookK,Inter Black,128,&H00FFFFFF,&H00FFFFFF,&H00E2AB29,&H00000000,0,0,0,0,100,100,0,0,3,22,0,2,60,220,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.00,0:00:02.18,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Di online bank
+Dialogue: 2,0:00:02.18,0:00:04.44,Cap,,0,0,0,,{\an2\pos(470,1460)\fs93}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}transfer pun kita
+Dialogue: 2,0:00:04.44,0:00:04.82,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}menghadapi
+Dialogue: 2,0:00:04.82,0:00:06.10,Cap,,0,0,0,,{\an2\pos(470,1460)\fs85}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kesukaran sampai
+Dialogue: 2,0:00:06.10,0:00:06.78,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}sekarang untuk
+Dialogue: 2,0:00:06.78,0:00:08.30,Cap,,0,0,0,,{\an2\pos(470,1460)\fs80}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}detect{\c&H00FFFFFF&} {\c&H00E2AB29}rekod-rekod{\c&H00FFFFFF&}
+Dialogue: 2,0:00:08.30,0:00:08.74,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}murid yang dah
+Dialogue: 2,0:00:08.74,0:00:09.36,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}bayar{\c&H00FFFFFF&} daripada
+Dialogue: 2,0:00:09.36,0:00:10.26,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}bulan {\c&H00E2AB29}Januari{\c&H00FFFFFF&}
+Dialogue: 2,0:00:10.26,0:00:11.02,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Tetapi sekali
+Dialogue: 2,0:00:11.02,0:00:11.54,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kalau misalnya
+Dialogue: 2,0:00:11.54,0:00:12.26,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}guru tu {\c&H00E2AB29}cuti{\c&H00FFFFFF&}
+Dialogue: 2,0:00:12.26,0:00:12.62,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}lama{\c&H00FFFFFF&}
+Dialogue: 2,0:00:12.62,0:00:13.60,Cap,,0,0,0,,{\an2\pos(470,1460)\fs84}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}macam satu orang
+Dialogue: 2,0:00:13.60,0:00:14.16,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}guru kita tu
+Dialogue: 2,0:00:14.16,0:00:14.78,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}cuti{\c&H00FFFFFF&} {\c&H00E2AB29}lama{\c&H00FFFFFF&}
+Dialogue: 2,0:00:14.78,0:00:15.28,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}So kita tak
+Dialogue: 2,0:00:15.28,0:00:16.56,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}tahu data-data
+Dialogue: 2,0:00:16.56,0:00:17.46,Cap,,0,0,0,,{\an2\pos(470,1460)\fs87}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}yang budak {\c&H00E2AB29}bayar{\c&H00FFFFFF&}
+Dialogue: 2,0:00:17.46,0:00:18.20,Cap,,0,0,0,,{\an2\pos(470,1460)\fs88}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}pada dia sebelum
+Dialogue: 2,0:00:18.20,0:00:18.78,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}dia {\c&H00E2AB29}cuti{\c&H00FFFFFF&} tu
+Dialogue: 2,0:00:18.78,0:00:19.64,Cap,,0,0,0,,{\an2\pos(470,1460)\fs90}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}sampai sekarang
+Dialogue: 2,0:00:19.64,0:00:20.54,Cap,,0,0,0,,{\an2\pos(470,1460)\fs91}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}kita masih {\c&H00E2AB29}belum{\c&H00FFFFFF&}
+Dialogue: 2,0:00:20.54,0:00:21.14,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ada {\c&H00E2AB29}data{\c&H00FFFFFF&}
+Dialogue: 2,0:00:21.14,0:00:22.12,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Jadi kat situ
+Dialogue: 2,0:00:22.12,0:00:22.88,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}nak tulis {\c&H00E2AB29}resit{\c&H00FFFFFF&}
+Dialogue: 2,0:00:22.88,0:00:23.40,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}satu hal
+Dialogue: 2,0:00:23.40,0:00:24.10,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Lepas tu kita
+Dialogue: 2,0:00:24.10,0:00:24.58,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}lupa{\c&H00FFFFFF&}
+Dialogue: 2,0:00:24.58,0:00:25.38,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Kita {\c&H00E2AB29}selit{\c&H00FFFFFF&} dalam
+Dialogue: 2,0:00:25.38,0:00:26.00,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}buku{\c&H00FFFFFF&}
+Dialogue: 2,0:00:26.00,0:00:26.94,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Tak buat-buat
+Dialogue: 2,0:00:26.94,0:00:27.54,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}resit{\c&H00FFFFFF&}
+Dialogue: 2,0:00:27.54,0:00:28.48,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Habis bulan
+Dialogue: 2,0:00:28.48,0:00:29.70,Cap,,0,0,0,,{\an2\pos(470,1460)\fs90}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Mak budak minta
+Dialogue: 2,0:00:29.70,0:00:30.12,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H00E2AB29}resit{\c&H00FFFFFF&}
+Dialogue: 2,0:00:30.12,0:00:31.04,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Kita dah {\c&H00E2AB29}lupa{\c&H00FFFFFF&}
+Dialogue: 2,0:00:31.04,0:00:31.84,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Oh rupanya dia
+Dialogue: 2,0:00:31.84,0:00:32.48,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}dah {\c&H00E2AB29}bayar{\c&H00FFFFFF&}
+Dialogue: 2,0:00:32.48,0:00:33.28,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Sekarang ni kita
+Dialogue: 2,0:00:33.28,0:00:35.24,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}dah 2026 kan
+Dialogue: 2,0:00:35.24,0:00:36.06,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Takkan kita nak
+Dialogue: 2,0:00:36.06,0:00:36.90,Cap,,0,0,0,,{\an2\pos(470,1460)\fs82}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}masih guna sistem
+Dialogue: 2,0:00:36.90,0:00:37.90,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}yang orang kata
+Dialogue: 2,0:00:37.90,0:00:38.66,Cap,,0,0,0,,{\an2\pos(470,1460)\fs89}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}masih lagi {\c&H00E2AB29}zaman{\c&H00FFFFFF&}
+Dialogue: 2,0:00:38.66,0:00:39.92,Cap,,0,0,0,,{\an2\pos(470,1460)\fs96}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}atau {\c&H00E2AB29}kadok{\c&H00FFFFFF&} tu
+Dialogue: 3,0:00:01.10,0:00:04.40,Label1,,0,0,0,,{\an7\pos(70,230)\fad(200,250)}Ketua Guru
+Dialogue: 3,0:00:01.10,0:00:04.40,Label2,,0,0,0,,{\an7\pos(70,336)\fad(200,250)}Sekolah KAFA Masjid Kolej Islam Malaya
+Dialogue: 3,0:00:24.52,0:00:26.75,Tag,,0,0,0,,{\an7\pos(70,230)\fad(150,150)}Gambar hiasan
+Dialogue: 4,0:00:33.40,0:00:34.65,Num,,0,0,0,,{\an5\pos(470,1150)\fad(80,150)\fscx70\fscy70\t(0,120,\fscx100\fscy100)}2026
+Dialogue: 5,0:00:00.00,0:00:01.00,Hook,,0,0,0,,{\an2\pos(470,1140)\fs128}KESAKITAN
+Dialogue: 5,0:00:00.00,0:00:01.00,Hook,,0,0,0,,{\an2\pos(470,1310)\fs112}PENGURUSAN
+Dialogue: 5,0:00:00.00,0:00:01.00,HookK,,0,0,0,,{\an2\pos(470,1480)\fs101}SEKOLAH KAFA

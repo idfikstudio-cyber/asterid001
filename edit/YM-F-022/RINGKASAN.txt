@@ -1,0 +1,94 @@
+YM-F-022_Kesakitan Pengurusan Sekolah KAFA — RINGKASAN PREVIEW v1 (15 Dis 2026)
+Brand: Yuran.my · Footage: 01_RAW/2026-12-2026_KAFARespon/IMG_0626.MOV · Spokesperson: Ketua Guru KAFA · Tag: TOFU · Durasi: 41.2 s · 540×960
+
+1. TEKS HOOK / THUMBNAIL
+   KESAKITAN / PENGURUSAN / SEKOLAH KAFA — frame ketua guru @2:26.7 (sumber)
+
+2. CAPTION PENUH (ikut percakapan; *biru* = highlight)
+   [0:01.00] Di online bank
+   [0:02.18] transfer pun kita
+   [0:04.44] menghadapi
+   [0:04.82] kesukaran sampai
+   [0:06.10] sekarang untuk
+   [0:06.78] *detect* *rekod-rekod*
+   [0:08.30] murid yang dah
+   [0:08.74] *bayar* daripada
+   [0:09.36] bulan *Januari*
+   [0:10.26] Tetapi sekali
+   [0:11.02] kalau misalnya
+   [0:11.54] guru tu *cuti*
+   [0:12.26] *lama*
+   [0:12.62] macam satu orang
+   [0:13.60] guru kita tu
+   [0:14.16] *cuti* *lama*
+   [0:14.78] So kita tak
+   [0:15.28] tahu data-data
+   [0:16.56] yang budak *bayar*
+   [0:17.46] pada dia sebelum
+   [0:18.20] dia *cuti* tu
+   [0:18.78] sampai sekarang
+   [0:19.64] kita masih *belum*
+   [0:20.54] ada *data*
+   [0:21.14] Jadi kat situ
+   [0:22.12] nak tulis *resit*
+   [0:22.88] satu hal
+   [0:23.40] Lepas tu kita
+   [0:24.10] *lupa*
+   [0:24.58] Kita *selit* dalam
+   [0:25.38] *buku*
+   [0:26.00] Tak buat-buat
+   [0:26.94] *resit*
+   [0:27.54] Habis bulan
+   [0:28.48] Mak budak minta
+   [0:29.70] *resit*
+   [0:30.12] Kita dah *lupa*
+   [0:31.04] Oh rupanya dia
+   [0:31.84] dah *bayar*
+   [0:32.48] Sekarang ni kita
+   [0:33.28] dah 2026 kan
+   [0:35.24] Takkan kita nak
+   [0:36.06] masih guna sistem
+   [0:36.90] yang orang kata
+   [0:37.90] masih lagi *zaman*
+   [0:38.66] atau *kadok* tu
+
+3. ANIMASI, B-ROLL & SFX (masa video)
+   0:00.00–0:01.00 Thumbnail: Hook KESAKITAN / PENGURUSAN / SEKOLAH KAFA (kotak biru #2A3B8F, baris akhir biru aksen #29ABE2)
+   0:01.10–0:04.40 Label: Pil biru “Ketua Guru · Sekolah KAFA Masjid Kolej Islam Malaya”
+   0:06.70–0:09.60 B-roll: B-ROLL/B-Roll Pantau Yuran.mp4 @0:00.5 (2.9 s): “detect rekod-rekod murid yang dah bayar”: dashboard Yuran.my (Overdue Invoice Alerts), angka demo diblur
+   0:24.52–0:26.75 B-roll: B-ROLL/duit selit.jpeg (separuh kiri) (2.2 s): “kita selit dalam buku, tak buat-buat resit”: gambar hiasan duit bergulung
+   0:33.40–0:34.65 Teks besar: “2026” (biru aksen, tepat seperti disebut)
+   0:39.74–0:41.24 End card: Latar biru #2A3B8F, logo putih, “Cara MUDAH Urus Yuran”, pil “Follow untuk tips urus yuran sekolah”, hello@yuran.my
+   SFX: 0:00.95 whoosh lembut (masuk isi), 0:06.58 whoosh lembut (B-roll), 0:24.40 whoosh lembut (B-roll), 0:33.40 pop lembut (teks besar 2026), 0:39.79 ding lembut (end card)
+   Potongan: 0:01.00 sumber 0:00.0–0:09.2 · zoom 130%; 0:10.16 sumber 0:09.5–0:20.3 · zoom 130%; 0:21.04 sumber 2:13.1–2:15.4 · zoom 145% (punch-in); 0:23.38 sumber 2:18.5–2:21.0 · zoom 130%; 0:25.90 sumber 2:21.1–2:22.6 · zoom 130%; 0:27.44 sumber 2:23.0–2:28.0 · zoom 145% (punch-in); 0:32.38 sumber 2:30.7–2:33.4 · zoom 130%; 0:35.14 sumber 2:33.6–2:38.2 · zoom 130%
+
+   Warna & audio:
+   - Kecerahan: +0.02 (Bilik taklimat lebih terang.)
+   - Kontras: ×1.05 (Gambar lebih jelas.)
+   - Saturasi: ×1.04 (Sedikit; tiada anjakan hue, warna kulit asli kekal.)
+   - Tajam: unsharp 0.45 (Kurangkan kesan lembut dari pembesaran 720p.)
+   - High-pass 80 Hz + denoise ringan: nr 10 dB (Buang dengung bilik/aircond tanpa rosakkan suara.)
+   - Suara: -14 LUFS (Suara asal -35.8 LUFS dinaikkan.)
+   - Muzik latar: ±23 dB bawah suara (Dijana sendiri (MUSIC/ tiada), ducking bila bercakap.)
+   - SFX: whoosh, pop, ding (Lembut: masuk isi, B-roll, teks 2026, end card.)
+   - Akhir: -14.2 LUFS / TP -4.2 dBTP (Sasaran -14 LUFS / ≤ -1 dBTP.)
+
+4. CTA
+   TOFU: end card logo putih, “Cara MUDAH Urus Yuran”, “Follow untuk tips urus yuran sekolah”, hello@yuran.my.
+
+5. PERLU SEMAK
+   - Label & nama sekolah: Label ditulis “Ketua Guru · Sekolah KAFA Masjid Kolej Islam Malaya” (arahan Farhan: “KAFAI” dianggap salah taip KAFA). DNA Yuran.my minta nama sekolah pelanggan diblur; di sini dipapar atas arahan Farhan. Sahkan ejaan dan pelanggan izin.
+   - Caption “Mak budak minta resit”: Audio kurang jelas. Transkrip pertama dengar “Mak U dah minta risik”, dengar semula “mak budak minta”. Semak sebutan sebenar.
+   - Pilihan potongan: Diguna: 0:00–0:20, 2:13–2:15, 2:18–2:28, 2:31–2:38 (masa sumber). Tidak diguna: “paling susah bulan 1 & 2, 9 item, sistem jam” (0:44–1:02), “JAIS cari murid B40”, “guru dah tak payah tulis resit” (1:55–2:12). Boleh ditambah (durasi jadi ±50–60 s, melebihi TOFU 45 s).
+   - Tiada video rujukan gaya: BRAND/ Yuran.my tiada rujukan-gaya-*.mp4. Diteruskan ikut DNA & gaya YM sebelum ini (seperti YM-F-003).
+   - Muzik latar: Folder MUSIC/ tiada. Muzik dijana sendiri (pad + arpeggio lembut C–G–Am–F), ±23 dB bawah suara dengan ducking, seperti YM-F-021. Kata jika mahu dibuang.
+   - Kualiti gambar: Sumber 720p dirakam dari jauh lalu dibesarkan 130–145% untuk 9:16; gambar agak lembut walaupun sudah ditajamkan.
+   - B-roll “duit selit”: Gambar B-ROLL/duit selit.jpeg (separuh kiri: duit bergulung) diguna sebagai gambar hiasan pada “kita selit dalam buku”; tag “Gambar hiasan” dipapar.
+   - Fail ke Drive: Alat Drive tidak boleh muat naik video besar. RINGKASAN & THUMB dimuat naik ke _PREVIEW; preview MP4 ada dalam halaman Artifact ini.
+
+6. CAPTION TIKTOK + 5 HASHTAG
+   Luahan ketua guru sekolah KAFA: susah nak semak murid mana dah bayar yuran, data hilang bila guru cuti, resit manual sampai terlupa. Sekarang dah 2026, takkan masih guna sistem zaman Tok Kadok? Follow untuk tips urus yuran sekolah.
+   #sekolahKAFA #yuransekolah #ketuaguru #pengurusansekolah #yuranmy
+
+7. BARIS LOG (tambah ke 03_LOG/edit-log.csv)
+   YM-F-022,Kesakitan Pengurusan Sekolah KAFA,KETUA GURU KAFA,TOFU,41.2,PREVIEW,"Preview v1 15/12/2026 (540x960, https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv). Footage MENTAH IMG_0626.MOV (taklimat 4:36, ketua guru KAFA Masjid Kolej Islam Malaya); 3 pain point dipilih (rekod bayaran, resit manual, zaman kadok), 38.7s isi. Tiada skrip -> tajuk & TOFU dari arahan Farhan. B-roll Pantau Yuran (angka demo diblur) + duit selit.jpeg (gambar hiasan). Muzik dijana sendiri (MUSIC/ tiada). Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.2 LUFS, TP -4.2 dBTP. PERLU SEMAK: label nama sekolah, caption 'mak budak minta resit'."

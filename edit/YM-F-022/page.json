@@ -1,0 +1,168 @@
+{
+ "ver": "v1",
+ "status": "Preview v1 · tunggu komen",
+ "tarikh": "15 Dis 2026",
+ "spokesperson": "Ketua Guru KAFA",
+ "edit_intro": "Ikut DNA Yuran.my v2. Footage MENTAH: rakaman taklimat 4:36 (satu take, kamera dari jauh, tiada skrip). Tiga bahagian pain factor dipilih ikut tajuk “Kesakitan Pengurusan Sekolah KAFA”: (1) rekod bayaran tak dapat dikesan, (2) resit manual & lupa, (3) penutup “zaman Tok Kadok”. Bahagian penyelesaian, latihan guru dan keputusan pengurusi tidak diguna (TOFU). Senyap > 0.3 s dibuang, padding 0.1 s, tiada potongan tengah perkataan. Thumbnail 1 s + isi 38.7 s + end card 1.5 s = 41.2 s.",
+ "zoom_intro": "Rakaman asal 720×1280 dirakam dari jauh. Frame dipusatkan pada kepala ketua guru (dijejak ikut warna tudung setiap frame, dilicinkan) dan dibesarkan 130% supaya muka di sepertiga atas. Punch-in ke 145% (±112% relatif) setiap 3 potongan; potongan lain kekal 130%.",
+ "groups": [
+  [
+   0,
+   1,
+   "Pain 1: rekod bayaran",
+   "Susah detect murid yang dah bayar melalui online bank transfer sejak Januari; data hilang bila guru cuti lama. B-roll dashboard Yuran.my pada “detect rekod-rekod”."
+  ],
+  [
+   2,
+   4,
+   "Pain 2: resit manual",
+   "Tulis resit satu hal, lupa, selit dalam buku, tak buat resit; habis bulan mak budak minta resit, rupanya dah bayar. Gambar hiasan duit pada “selit dalam buku”."
+  ],
+  [
+   5,
+   5,
+   "Penutup",
+   "“Sekarang ni kita dah 2026” (teks besar 2026) → “takkan masih guna sistem zaman atau kadok tu”."
+  ]
+ ],
+ "todo": [
+  [
+   "Label & nama sekolah",
+   "Label ditulis “Ketua Guru · Sekolah KAFA Masjid Kolej Islam Malaya” (arahan Farhan: “KAFAI” dianggap salah taip KAFA). DNA Yuran.my minta nama sekolah pelanggan diblur; di sini dipapar atas arahan Farhan. Sahkan ejaan dan pelanggan izin.",
+   1.2
+  ],
+  [
+   "Caption “Mak budak minta resit”",
+   "Audio kurang jelas. Transkrip pertama dengar “Mak U dah minta risik”, dengar semula “mak budak minta”. Semak sebutan sebenar.",
+   29.4
+  ],
+  [
+   "Pilihan potongan",
+   "Diguna: 0:00–0:20, 2:13–2:15, 2:18–2:28, 2:31–2:38 (masa sumber). Tidak diguna: “paling susah bulan 1 & 2, 9 item, sistem jam” (0:44–1:02), “JAIS cari murid B40”, “guru dah tak payah tulis resit” (1:55–2:12). Boleh ditambah (durasi jadi ±50–60 s, melebihi TOFU 45 s).",
+   null
+  ],
+  [
+   "Tiada video rujukan gaya",
+   "BRAND/ Yuran.my tiada rujukan-gaya-*.mp4. Diteruskan ikut DNA & gaya YM sebelum ini (seperti YM-F-003).",
+   null
+  ],
+  [
+   "Muzik latar",
+   "Folder MUSIC/ tiada. Muzik dijana sendiri (pad + arpeggio lembut C–G–Am–F), ±23 dB bawah suara dengan ducking, seperti YM-F-021. Kata jika mahu dibuang.",
+   null
+  ],
+  [
+   "Kualiti gambar",
+   "Sumber 720p dirakam dari jauh lalu dibesarkan 130–145% untuk 9:16; gambar agak lembut walaupun sudah ditajamkan.",
+   3.0
+  ],
+  [
+   "B-roll “duit selit”",
+   "Gambar B-ROLL/duit selit.jpeg (separuh kiri: duit bergulung) diguna sebagai gambar hiasan pada “kita selit dalam buku”; tag “Gambar hiasan” dipapar.",
+   25.0
+  ],
+  [
+   "Fail ke Drive",
+   "Alat Drive tidak boleh muat naik video besar. RINGKASAN & THUMB dimuat naik ke _PREVIEW; preview MP4 ada dalam halaman Artifact ini.",
+   null
+  ]
+ ],
+ "done": [
+  [
+   "Thumbnail 1 s",
+   "Hook “KESAKITAN / PENGURUSAN / SEKOLAH KAFA” (tajuk Farhan) atas frame ketua guru; PNG berasingan.",
+   0.3
+  ],
+  [
+   "Potongan",
+   "8 potongan dari transkrip; take tiada ulangan; senyap > 0.3 s dibuang.",
+   1.0
+  ],
+  [
+   "Caption",
+   "1–3 perkataan sebaris, ikut sebutan; “risik” → resit, “jaman” → zaman. Kata kunci biru aksen #29ABE2. Dalam safe zone (bawah 20% & kanan 15% kosong).",
+   1.0
+  ],
+  [
+   "Angka",
+   "“2026” dipapar besar 1.25 s tepat seperti disebut.",
+   33.4
+  ],
+  [
+   "B-roll & privasi",
+   "Dashboard Yuran.my (demo) dalam bingkai telefon atas latar biru; angka demo diblur. Tiada data pelanggan sebenar.",
+   6.7
+  ],
+  [
+   "End card & CTA TOFU",
+   "Logo Yuran White atas biru #2A3B8F, “Cara MUDAH Urus Yuran”, “Follow untuk tips urus yuran sekolah”, hello@yuran.my. Tiada logo di awal; tiada aset Fi-k/Aster.",
+   39.84
+  ],
+  [
+   "Audio",
+   "Denoise ringan, -14.2 LUFS, true peak -4.2 dBTP.",
+   null
+  ]
+ ],
+ "tt": "Luahan ketua guru sekolah KAFA: susah nak semak murid mana dah bayar yuran, data hilang bila guru cuti, resit manual sampai terlupa. Sekarang dah 2026, takkan masih guna sistem zaman Tok Kadok? Follow untuk tips urus yuran sekolah.",
+ "hs": "#sekolahKAFA #yuransekolah #ketuaguru #pengurusansekolah #yuranmy",
+ "ga": [
+  [
+   "Colour grade",
+   [
+    [
+     "Kecerahan",
+     "+0.02",
+     "Bilik taklimat lebih terang."
+    ],
+    [
+     "Kontras",
+     "×1.05",
+     "Gambar lebih jelas."
+    ],
+    [
+     "Saturasi",
+     "×1.04",
+     "Sedikit; tiada anjakan hue, warna kulit asli kekal."
+    ],
+    [
+     "Tajam",
+     "unsharp 0.45",
+     "Kurangkan kesan lembut dari pembesaran 720p."
+    ]
+   ]
+  ],
+  [
+   "Audio",
+   [
+    [
+     "High-pass 80 Hz + denoise ringan",
+     "nr 10 dB",
+     "Buang dengung bilik/aircond tanpa rosakkan suara."
+    ],
+    [
+     "Suara",
+     "-14 LUFS",
+     "Suara asal -35.8 LUFS dinaikkan."
+    ],
+    [
+     "Muzik latar",
+     "±23 dB bawah suara",
+     "Dijana sendiri (MUSIC/ tiada), ducking bila bercakap."
+    ],
+    [
+     "SFX",
+     "whoosh, pop, ding",
+     "Lembut: masuk isi, B-roll, teks 2026, end card."
+    ],
+    [
+     "Akhir",
+     "-14.2 LUFS / TP -4.2 dBTP",
+     "Sasaran -14 LUFS / ≤ -1 dBTP."
+    ]
+   ]
+  ]
+ ],
+ "log_note": "Preview v1 15/12/2026 (540x960, https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv). Footage MENTAH IMG_0626.MOV (taklimat 4:36, ketua guru KAFA Masjid Kolej Islam Malaya); 3 pain point dipilih (rekod bayaran, resit manual, zaman kadok), 38.7s isi. Tiada skrip -> tajuk & TOFU dari arahan Farhan. B-roll Pantau Yuran (angka demo diblur) + duit selit.jpeg (gambar hiasan). Muzik dijana sendiri (MUSIC/ tiada). Tiada rujukan-gaya. Font Inter ganti Acumin Pro. -14.2 LUFS, TP -4.2 dBTP. PERLU SEMAK: label nama sekolah, caption 'mak budak minta resit'.",
+ "artifact": "https://claude.ai/artifact/FWANqsrnr2UTPHPFqYfGCv"
+}

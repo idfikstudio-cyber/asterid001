@@ -1,0 +1,1136 @@
+{
+ "offset": 1.0,
+ "end_card": 1.5,
+ "src_dur": 38.74,
+ "total": 41.24,
+ "pieces": [
+  {
+   "src_a": 0,
+   "src_b": 9.16,
+   "out": 1.0,
+   "z": 1.3,
+   "text": "Di online bank transfer pun kita menghadapi kesukaran sampai sekarang untuk detect rekod-rekod murid yang dah bayar daripada bulan Januari."
+  },
+  {
+   "src_a": 9.46,
+   "src_b": 20.34,
+   "out": 10.16,
+   "z": 1.3,
+   "text": "Tetapi sekali kalau misalnya guru tu cuti lama, macam satu orang guru kita tu cuti lama. So kita tak tahu data-data yang budak bayar pada dia sebelum dia cuti tu, sampai sekarang kita masih belum ada data."
+  },
+  {
+   "src_a": 133.06,
+   "src_b": 135.4,
+   "out": 21.04,
+   "z": 1.45,
+   "text": "Jadi kat situ nak tulis resit satu hal."
+  },
+  {
+   "src_a": 138.46,
+   "src_b": 140.98,
+   "out": 23.38,
+   "z": 1.3,
+   "text": "Lepas tu kita lupa. Kita selit dalam buku."
+  },
+  {
+   "src_a": 141.1,
+   "src_b": 142.64,
+   "out": 25.9,
+   "z": 1.3,
+   "text": "Tak buat-buat resit."
+  },
+  {
+   "src_a": 143.02,
+   "src_b": 147.96,
+   "out": 27.44,
+   "z": 1.45,
+   "text": "Habis bulan, Mak budak minta resit. Kita dah lupa. Oh rupanya dia dah bayar."
+  },
+  {
+   "src_a": 150.68,
+   "src_b": 153.44,
+   "out": 32.38,
+   "z": 1.3,
+   "text": "Sekarang ni kita dah 2026 kan."
+  },
+  {
+   "src_a": 153.6,
+   "src_b": 158.2,
+   "out": 35.14,
+   "z": 1.3,
+   "text": "Takkan kita nak masih guna sistem yang orang kata masih lagi zaman atau kadok tu."
+  }
+ ],
+ "chunks": [
+  {
+   "s": 1.0,
+   "e": 2.18,
+   "text": "Di online bank"
+  },
+  {
+   "s": 2.18,
+   "e": 4.44,
+   "text": "transfer pun kita"
+  },
+  {
+   "s": 4.44,
+   "e": 4.82,
+   "text": "menghadapi"
+  },
+  {
+   "s": 4.82,
+   "e": 6.1,
+   "text": "kesukaran sampai"
+  },
+  {
+   "s": 6.1,
+   "e": 6.78,
+   "text": "sekarang untuk"
+  },
+  {
+   "s": 6.78,
+   "e": 8.3,
+   "text": "detect rekod-rekod"
+  },
+  {
+   "s": 8.3,
+   "e": 8.74,
+   "text": "murid yang dah"
+  },
+  {
+   "s": 8.74,
+   "e": 9.36,
+   "text": "bayar daripada"
+  },
+  {
+   "s": 9.36,
+   "e": 10.26,
+   "text": "bulan Januari"
+  },
+  {
+   "s": 10.26,
+   "e": 11.02,
+   "text": "Tetapi sekali"
+  },
+  {
+   "s": 11.02,
+   "e": 11.54,
+   "text": "kalau misalnya"
+  },
+  {
+   "s": 11.54,
+   "e": 12.26,
+   "text": "guru tu cuti"
+  },
+  {
+   "s": 12.26,
+   "e": 12.62,
+   "text": "lama"
+  },
+  {
+   "s": 12.62,
+   "e": 13.6,
+   "text": "macam satu orang"
+  },
+  {
+   "s": 13.6,
+   "e": 14.16,
+   "text": "guru kita tu"
+  },
+  {
+   "s": 14.16,
+   "e": 14.78,
+   "text": "cuti lama"
+  },
+  {
+   "s": 14.78,
+   "e": 15.28,
+   "text": "So kita tak"
+  },
+  {
+   "s": 15.28,
+   "e": 16.56,
+   "text": "tahu data-data"
+  },
+  {
+   "s": 16.56,
+   "e": 17.46,
+   "text": "yang budak bayar"
+  },
+  {
+   "s": 17.46,
+   "e": 18.2,
+   "text": "pada dia sebelum"
+  },
+  {
+   "s": 18.2,
+   "e": 18.78,
+   "text": "dia cuti tu"
+  },
+  {
+   "s": 18.78,
+   "e": 19.64,
+   "text": "sampai sekarang"
+  },
+  {
+   "s": 19.64,
+   "e": 20.54,
+   "text": "kita masih belum"
+  },
+  {
+   "s": 20.54,
+   "e": 21.14,
+   "text": "ada data"
+  },
+  {
+   "s": 21.14,
+   "e": 22.12,
+   "text": "Jadi kat situ"
+  },
+  {
+   "s": 22.12,
+   "e": 22.88,
+   "text": "nak tulis resit"
+  },
+  {
+   "s": 22.88,
+   "e": 23.4,
+   "text": "satu hal"
+  },
+  {
+   "s": 23.4,
+   "e": 24.1,
+   "text": "Lepas tu kita"
+  },
+  {
+   "s": 24.1,
+   "e": 24.58,
+   "text": "lupa"
+  },
+  {
+   "s": 24.58,
+   "e": 25.38,
+   "text": "Kita selit dalam"
+  },
+  {
+   "s": 25.38,
+   "e": 26.0,
+   "text": "buku"
+  },
+  {
+   "s": 26.0,
+   "e": 26.94,
+   "text": "Tak buat-buat"
+  },
+  {
+   "s": 26.94,
+   "e": 27.54,
+   "text": "resit"
+  },
+  {
+   "s": 27.54,
+   "e": 28.48,
+   "text": "Habis bulan"
+  },
+  {
+   "s": 28.48,
+   "e": 29.7,
+   "text": "Mak budak minta"
+  },
+  {
+   "s": 29.7,
+   "e": 30.12,
+   "text": "resit"
+  },
+  {
+   "s": 30.12,
+   "e": 31.04,
+   "text": "Kita dah lupa"
+  },
+  {
+   "s": 31.04,
+   "e": 31.84,
+   "text": "Oh rupanya dia"
+  },
+  {
+   "s": 31.84,
+   "e": 32.48,
+   "text": "dah bayar"
+  },
+  {
+   "s": 32.48,
+   "e": 33.28,
+   "text": "Sekarang ni kita"
+  },
+  {
+   "s": 33.28,
+   "e": 35.24,
+   "text": "dah 2026 kan"
+  },
+  {
+   "s": 35.24,
+   "e": 36.06,
+   "text": "Takkan kita nak"
+  },
+  {
+   "s": 36.06,
+   "e": 36.9,
+   "text": "masih guna sistem"
+  },
+  {
+   "s": 36.9,
+   "e": 37.9,
+   "text": "yang orang kata"
+  },
+  {
+   "s": 37.9,
+   "e": 38.66,
+   "text": "masih lagi zaman"
+  },
+  {
+   "s": 38.66,
+   "e": 39.92,
+   "text": "atau kadok tu"
+  }
+ ],
+ "words": [
+  {
+   "t": "Di",
+   "s": 1.0,
+   "e": 1.56,
+   "orig": null,
+   "src": 0.0
+  },
+  {
+   "t": "online",
+   "s": 1.56,
+   "e": 1.72,
+   "orig": null,
+   "src": 0.56
+  },
+  {
+   "t": "bank",
+   "s": 1.72,
+   "e": 2.18,
+   "orig": null,
+   "src": 0.72
+  },
+  {
+   "t": "transfer",
+   "s": 2.18,
+   "e": 2.86,
+   "orig": null,
+   "src": 1.18
+  },
+  {
+   "t": "pun",
+   "s": 2.86,
+   "e": 4.08,
+   "orig": null,
+   "src": 1.86
+  },
+  {
+   "t": "kita",
+   "s": 4.08,
+   "e": 4.44,
+   "orig": null,
+   "src": 3.08
+  },
+  {
+   "t": "menghadapi",
+   "s": 4.44,
+   "e": 4.82,
+   "orig": null,
+   "src": 3.44
+  },
+  {
+   "t": "kesukaran",
+   "s": 4.82,
+   "e": 5.34,
+   "orig": null,
+   "src": 3.82
+  },
+  {
+   "t": "sampai",
+   "s": 5.34,
+   "e": 6.1,
+   "orig": null,
+   "src": 4.34
+  },
+  {
+   "t": "sekarang",
+   "s": 6.1,
+   "e": 6.44,
+   "orig": null,
+   "src": 5.1
+  },
+  {
+   "t": "untuk",
+   "s": 6.44,
+   "e": 6.78,
+   "orig": null,
+   "src": 5.44
+  },
+  {
+   "t": "detect",
+   "s": 6.78,
+   "e": 7.06,
+   "orig": null,
+   "src": 5.78
+  },
+  {
+   "t": "rekod-rekod",
+   "s": 7.06,
+   "e": 8.3,
+   "orig": null,
+   "src": 6.06
+  },
+  {
+   "t": "murid",
+   "s": 8.3,
+   "e": 8.54,
+   "orig": null,
+   "src": 7.3
+  },
+  {
+   "t": "yang",
+   "s": 8.54,
+   "e": 8.66,
+   "orig": null,
+   "src": 7.54
+  },
+  {
+   "t": "dah",
+   "s": 8.66,
+   "e": 8.74,
+   "orig": null,
+   "src": 7.66
+  },
+  {
+   "t": "bayar",
+   "s": 8.74,
+   "e": 9.04,
+   "orig": null,
+   "src": 7.74
+  },
+  {
+   "t": "daripada",
+   "s": 9.04,
+   "e": 9.36,
+   "orig": null,
+   "src": 8.04
+  },
+  {
+   "t": "bulan",
+   "s": 9.36,
+   "e": 9.54,
+   "orig": null,
+   "src": 8.36
+  },
+  {
+   "t": "Januari.",
+   "s": 9.54,
+   "e": 10.04,
+   "orig": null,
+   "src": 8.54
+  },
+  {
+   "t": "Tetapi",
+   "s": 10.26,
+   "e": 10.74,
+   "orig": null,
+   "src": 9.56
+  },
+  {
+   "t": "sekali",
+   "s": 10.74,
+   "e": 11.02,
+   "orig": null,
+   "src": 10.04
+  },
+  {
+   "t": "kalau",
+   "s": 11.02,
+   "e": 11.18,
+   "orig": null,
+   "src": 10.32
+  },
+  {
+   "t": "misalnya",
+   "s": 11.18,
+   "e": 11.54,
+   "orig": null,
+   "src": 10.48
+  },
+  {
+   "t": "guru",
+   "s": 11.54,
+   "e": 11.84,
+   "orig": null,
+   "src": 10.84
+  },
+  {
+   "t": "tu",
+   "s": 11.84,
+   "e": 11.98,
+   "orig": null,
+   "src": 11.14
+  },
+  {
+   "t": "cuti",
+   "s": 11.98,
+   "e": 12.26,
+   "orig": null,
+   "src": 11.28
+  },
+  {
+   "t": "lama,",
+   "s": 12.26,
+   "e": 12.44,
+   "orig": null,
+   "src": 11.56
+  },
+  {
+   "t": "macam",
+   "s": 12.62,
+   "e": 13.22,
+   "orig": null,
+   "src": 11.92
+  },
+  {
+   "t": "satu",
+   "s": 13.22,
+   "e": 13.46,
+   "orig": null,
+   "src": 12.52
+  },
+  {
+   "t": "orang",
+   "s": 13.46,
+   "e": 13.6,
+   "orig": null,
+   "src": 12.76
+  },
+  {
+   "t": "guru",
+   "s": 13.6,
+   "e": 13.82,
+   "orig": null,
+   "src": 12.9
+  },
+  {
+   "t": "kita",
+   "s": 13.82,
+   "e": 14.02,
+   "orig": null,
+   "src": 13.12
+  },
+  {
+   "t": "tu",
+   "s": 14.02,
+   "e": 14.16,
+   "orig": null,
+   "src": 13.32
+  },
+  {
+   "t": "cuti",
+   "s": 14.16,
+   "e": 14.46,
+   "orig": null,
+   "src": 13.46
+  },
+  {
+   "t": "lama.",
+   "s": 14.46,
+   "e": 14.64,
+   "orig": null,
+   "src": 13.76
+  },
+  {
+   "t": "So",
+   "s": 14.78,
+   "e": 14.88,
+   "orig": null,
+   "src": 14.08
+  },
+  {
+   "t": "kita",
+   "s": 14.88,
+   "e": 15.08,
+   "orig": null,
+   "src": 14.18
+  },
+  {
+   "t": "tak",
+   "s": 15.08,
+   "e": 15.28,
+   "orig": null,
+   "src": 14.38
+  },
+  {
+   "t": "tahu",
+   "s": 15.28,
+   "e": 15.54,
+   "orig": null,
+   "src": 14.58
+  },
+  {
+   "t": "data-data",
+   "s": 15.54,
+   "e": 16.56,
+   "orig": null,
+   "src": 14.84
+  },
+  {
+   "t": "yang",
+   "s": 16.56,
+   "e": 16.76,
+   "orig": null,
+   "src": 15.86
+  },
+  {
+   "t": "budak",
+   "s": 16.76,
+   "e": 17.1,
+   "orig": null,
+   "src": 16.06
+  },
+  {
+   "t": "bayar",
+   "s": 17.1,
+   "e": 17.46,
+   "orig": null,
+   "src": 16.4
+  },
+  {
+   "t": "pada",
+   "s": 17.46,
+   "e": 17.62,
+   "orig": null,
+   "src": 16.76
+  },
+  {
+   "t": "dia",
+   "s": 17.62,
+   "e": 17.88,
+   "orig": null,
+   "src": 16.92
+  },
+  {
+   "t": "sebelum",
+   "s": 17.88,
+   "e": 18.2,
+   "orig": null,
+   "src": 17.18
+  },
+  {
+   "t": "dia",
+   "s": 18.2,
+   "e": 18.28,
+   "orig": null,
+   "src": 17.5
+  },
+  {
+   "t": "cuti",
+   "s": 18.28,
+   "e": 18.62,
+   "orig": null,
+   "src": 17.58
+  },
+  {
+   "t": "tu,",
+   "s": 18.62,
+   "e": 18.72,
+   "orig": null,
+   "src": 17.92
+  },
+  {
+   "t": "sampai",
+   "s": 18.78,
+   "e": 19.36,
+   "orig": null,
+   "src": 18.08
+  },
+  {
+   "t": "sekarang",
+   "s": 19.36,
+   "e": 19.64,
+   "orig": null,
+   "src": 18.66
+  },
+  {
+   "t": "kita",
+   "s": 19.64,
+   "e": 19.84,
+   "orig": null,
+   "src": 18.94
+  },
+  {
+   "t": "masih",
+   "s": 19.84,
+   "e": 20.1,
+   "orig": null,
+   "src": 19.14
+  },
+  {
+   "t": "belum",
+   "s": 20.1,
+   "e": 20.54,
+   "orig": null,
+   "src": 19.4
+  },
+  {
+   "t": "ada",
+   "s": 20.54,
+   "e": 20.7,
+   "orig": null,
+   "src": 19.84
+  },
+  {
+   "t": "data.",
+   "s": 20.7,
+   "e": 20.92,
+   "orig": null,
+   "src": 20.0
+  },
+  {
+   "t": "Jadi",
+   "s": 21.14,
+   "e": 21.7,
+   "orig": null,
+   "src": 133.16
+  },
+  {
+   "t": "kat",
+   "s": 21.7,
+   "e": 21.9,
+   "orig": null,
+   "src": 133.72
+  },
+  {
+   "t": "situ",
+   "s": 21.9,
+   "e": 22.12,
+   "orig": null,
+   "src": 133.92
+  },
+  {
+   "t": "nak",
+   "s": 22.12,
+   "e": 22.28,
+   "orig": null,
+   "src": 134.14
+  },
+  {
+   "t": "tulis",
+   "s": 22.28,
+   "e": 22.56,
+   "orig": null,
+   "src": 134.3
+  },
+  {
+   "t": "resit",
+   "s": 22.56,
+   "e": 22.88,
+   "orig": "risik",
+   "src": 134.58
+  },
+  {
+   "t": "satu",
+   "s": 22.88,
+   "e": 23.0,
+   "orig": null,
+   "src": 134.9
+  },
+  {
+   "t": "hal.",
+   "s": 23.0,
+   "e": 23.3,
+   "orig": null,
+   "src": 135.02
+  },
+  {
+   "t": "Lepas",
+   "s": 23.4,
+   "e": 23.92,
+   "orig": null,
+   "src": 138.48
+  },
+  {
+   "t": "tu",
+   "s": 23.92,
+   "e": 23.96,
+   "orig": null,
+   "src": 139.0
+  },
+  {
+   "t": "kita",
+   "s": 23.96,
+   "e": 24.1,
+   "orig": null,
+   "src": 139.04
+  },
+  {
+   "t": "lupa.",
+   "s": 24.1,
+   "e": 24.52,
+   "orig": null,
+   "src": 139.18
+  },
+  {
+   "t": "Kita",
+   "s": 24.58,
+   "e": 24.92,
+   "orig": null,
+   "src": 139.66
+  },
+  {
+   "t": "selit",
+   "s": 24.92,
+   "e": 25.24,
+   "orig": null,
+   "src": 140.0
+  },
+  {
+   "t": "dalam",
+   "s": 25.24,
+   "e": 25.38,
+   "orig": null,
+   "src": 140.32
+  },
+  {
+   "t": "buku.",
+   "s": 25.38,
+   "e": 25.78,
+   "orig": null,
+   "src": 140.46
+  },
+  {
+   "t": "Tak",
+   "s": 26.0,
+   "e": 26.56,
+   "orig": null,
+   "src": 141.2
+  },
+  {
+   "t": "buat-buat",
+   "s": 26.56,
+   "e": 26.94,
+   "orig": null,
+   "src": 141.76
+  },
+  {
+   "t": "resit.",
+   "s": 26.94,
+   "e": 27.32,
+   "orig": "risik.",
+   "src": 142.14
+  },
+  {
+   "t": "Habis",
+   "s": 27.54,
+   "e": 28.1,
+   "orig": null,
+   "src": 143.12
+  },
+  {
+   "t": "bulan,",
+   "s": 28.1,
+   "e": 28.48,
+   "orig": "bulan?",
+   "src": 143.68
+  },
+  {
+   "t": "Mak",
+   "s": 28.48,
+   "e": 29.14,
+   "orig": null,
+   "src": 144.06
+  },
+  {
+   "t": "budak",
+   "s": 29.14,
+   "e": 29.3,
+   "orig": "U",
+   "src": 144.72
+  },
+  {
+   "t": "minta",
+   "s": 29.44,
+   "e": 29.7,
+   "orig": null,
+   "src": 145.02
+  },
+  {
+   "t": "resit.",
+   "s": 29.7,
+   "e": 30.12,
+   "orig": "risik.",
+   "src": 145.28
+  },
+  {
+   "t": "Kita",
+   "s": 30.12,
+   "e": 30.42,
+   "orig": null,
+   "src": 145.7
+  },
+  {
+   "t": "dah",
+   "s": 30.42,
+   "e": 30.62,
+   "orig": null,
+   "src": 146.0
+  },
+  {
+   "t": "lupa.",
+   "s": 30.62,
+   "e": 30.94,
+   "orig": null,
+   "src": 146.2
+  },
+  {
+   "t": "Oh",
+   "s": 31.04,
+   "e": 31.26,
+   "orig": null,
+   "src": 146.62
+  },
+  {
+   "t": "rupanya",
+   "s": 31.26,
+   "e": 31.7,
+   "orig": null,
+   "src": 146.84
+  },
+  {
+   "t": "dia",
+   "s": 31.7,
+   "e": 31.84,
+   "orig": null,
+   "src": 147.28
+  },
+  {
+   "t": "dah",
+   "s": 31.84,
+   "e": 31.98,
+   "orig": null,
+   "src": 147.42
+  },
+  {
+   "t": "bayar.",
+   "s": 31.98,
+   "e": 32.26,
+   "orig": null,
+   "src": 147.56
+  },
+  {
+   "t": "Sekarang",
+   "s": 32.48,
+   "e": 32.96,
+   "orig": null,
+   "src": 150.78
+  },
+  {
+   "t": "ni",
+   "s": 32.96,
+   "e": 33.08,
+   "orig": null,
+   "src": 151.26
+  },
+  {
+   "t": "kita",
+   "s": 33.08,
+   "e": 33.28,
+   "orig": null,
+   "src": 151.38
+  },
+  {
+   "t": "dah",
+   "s": 33.28,
+   "e": 33.46,
+   "orig": null,
+   "src": 151.58
+  },
+  {
+   "t": "2026",
+   "s": 33.46,
+   "e": 34.42,
+   "orig": null,
+   "src": 151.76
+  },
+  {
+   "t": "kan.",
+   "s": 34.42,
+   "e": 35.02,
+   "orig": null,
+   "src": 152.72
+  },
+  {
+   "t": "Takkan",
+   "s": 35.24,
+   "e": 35.72,
+   "orig": null,
+   "src": 153.7
+  },
+  {
+   "t": "kita",
+   "s": 35.72,
+   "e": 35.88,
+   "orig": null,
+   "src": 154.18
+  },
+  {
+   "t": "nak",
+   "s": 35.88,
+   "e": 36.06,
+   "orig": null,
+   "src": 154.34
+  },
+  {
+   "t": "masih",
+   "s": 36.06,
+   "e": 36.3,
+   "orig": null,
+   "src": 154.52
+  },
+  {
+   "t": "guna",
+   "s": 36.3,
+   "e": 36.6,
+   "orig": null,
+   "src": 154.76
+  },
+  {
+   "t": "sistem",
+   "s": 36.6,
+   "e": 36.9,
+   "orig": null,
+   "src": 155.06
+  },
+  {
+   "t": "yang",
+   "s": 36.9,
+   "e": 37.22,
+   "orig": null,
+   "src": 155.36
+  },
+  {
+   "t": "orang",
+   "s": 37.22,
+   "e": 37.76,
+   "orig": null,
+   "src": 155.68
+  },
+  {
+   "t": "kata",
+   "s": 37.76,
+   "e": 37.9,
+   "orig": null,
+   "src": 156.22
+  },
+  {
+   "t": "masih",
+   "s": 37.9,
+   "e": 38.2,
+   "orig": null,
+   "src": 156.36
+  },
+  {
+   "t": "lagi",
+   "s": 38.2,
+   "e": 38.42,
+   "orig": null,
+   "src": 156.66
+  },
+  {
+   "t": "zaman",
+   "s": 38.42,
+   "e": 38.66,
+   "orig": "jaman",
+   "src": 156.88
+  },
+  {
+   "t": "atau",
+   "s": 38.66,
+   "e": 39.08,
+   "orig": null,
+   "src": 157.12
+  },
+  {
+   "t": "kadok",
+   "s": 39.08,
+   "e": 39.5,
+   "orig": null,
+   "src": 157.54
+  },
+  {
+   "t": "tu.",
+   "s": 39.5,
+   "e": 39.62,
+   "orig": null,
+   "src": 157.96
+  }
+ ],
+ "broll": [
+  {
+   "s": 6.7,
+   "e": 9.6,
+   "src": "B-ROLL/B-Roll Pantau Yuran.mp4 @0:00.5",
+   "why": "“detect rekod-rekod murid yang dah bayar”: dashboard Yuran.my (Overdue Invoice Alerts), angka demo diblur"
+  },
+  {
+   "s": 24.52,
+   "e": 26.75,
+   "src": "B-ROLL/duit selit.jpeg (separuh kiri)",
+   "why": "“kita selit dalam buku, tak buat-buat resit”: gambar hiasan duit bergulung"
+  }
+ ],
+ "nums": [
+  {
+   "s": 33.4,
+   "e": 34.65,
+   "text": "2026"
+  }
+ ],
+ "label": {
+  "s": 1.1,
+  "e": 4.4,
+  "text": "Ketua Guru · Sekolah KAFA Masjid Kolej Islam Malaya"
+ },
+ "sfx": [
+  {
+   "t": 0.95,
+   "f": "whoosh",
+   "why": "masuk isi"
+  },
+  {
+   "t": 33.4,
+   "f": "pop",
+   "why": "teks besar 2026"
+  },
+  {
+   "t": 6.58,
+   "f": "whoosh",
+   "why": "B-roll"
+  },
+  {
+   "t": 24.4,
+   "f": "whoosh",
+   "why": "B-roll"
+  },
+  {
+   "t": 39.79,
+   "f": "ding",
+   "why": "end card"
+  }
+ ],
+ "thumb_src": 146.7,
+ "hook": "KESAKITAN / PENGURUSAN / SEKOLAH KAFA",
+ "audio": {
+  "voice_lufs_raw": -35.8,
+  "music_gain_db": -16.5,
+  "lufs": -14.2,
+  "true_peak": -4.2
+ }
+}
