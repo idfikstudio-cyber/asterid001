@@ -1,0 +1,24 @@
+{
+  "name": "pov-guru-kafa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video animasi TikTok Yuran.my: POV Guru KAFA (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render PovGuruKafa out/pov-guru-kafa.mp4",
+    "stills": "node scripts/stills.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media-utils": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
